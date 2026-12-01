@@ -46,7 +46,7 @@ const advanceNotes = {
 };
 function timeSummary(L, r) {
   const note = advanceNotes[r.slug]?.[L.lang];
-  if (!note) return `${total(r)} min`;
+  if (!note) return `${num(total(r) / 60)}${L.hours}`;
   return L.lang === 'en'
     ? `${total(r)} min prep + cook. ${note}`
     : `${total(r)} min de preparación y cocción. ${note}`;
@@ -108,6 +108,7 @@ function recipePage(L, r) {
   const ld = { '@context': 'https://schema.org', '@type': 'Recipe', name: title, description: desc, inLanguage: L.lang,
     recipeCuisine: L.cuisine, recipeCategory: cat, keywords: [...(isEn ? [r.title] : [r.en.title]), ...r.tags].join(', '),
     author: { '@type': 'Organization', name: 'Origin España', url: ORIGIN },
+    // Overnight or minimum waits have no single elapsed duration. The steps and ingredients retain the wait instructions.
     prepTime: iso(r.prepMinutes), cookTime: iso(r.cookMinutes), ...(advanceNotes[r.slug] ? {} : { totalTime: iso(total(r)) }), recipeYield: `${r.servings} ${L.servings}`,
     recipeIngredient: ingredients,
     recipeInstructions: steps.map((s, n) => ({ '@type': 'HowToStep', position: n + 1, name: s.name, text: s.text })) };
