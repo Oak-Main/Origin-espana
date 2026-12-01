@@ -19,7 +19,38 @@ if (!/^\d{4}-\d{2}-\d{2}$/.test(TODAY) || !Number.isFinite(buildDate.getTime()) 
 }
 const es = JSON.parse(readFileSync(new URL('./recipes.json', import.meta.url), 'utf8'));
 const en = JSON.parse(readFileSync(new URL('./recipes.en.json', import.meta.url), 'utf8'));
-for (const r of es) r.en = en[r.slug];
+for (const r of es) {
+  r.en = en[r.slug];
+  if (!Array.isArray(r.en?.ingredients) || r.en.ingredients.length !== r.ingredients.length || r.en.ingredients.some(line => !line.trim())) {
+    throw new Error('Incomplete English ingredients for ' + r.slug);
+  }
+}
+
+const advanceNotes = {
+  "fabada-asturiana": {
+    "en": "Soak the beans for 12 hours beforehand and rest the finished stew for at least 30 minutes.",
+    "es": "Deja las fabes en remojo 12 horas antes y el guiso en reposo al menos 30 minutos al final."
+  },
+  "caldo-gallego": {
+    "en": "Soak the beans the night before.",
+    "es": "Pon las alubias en remojo la víspera."
+  },
+  "crema-catalana": {
+    "en": "Chill the custards for at least 3 hours before finishing.",
+    "es": "Enfría la crema al menos 3 horas antes de terminarla."
+  },
+  "gazpacho-andaluz": {
+    "en": "Allow at least 2 hours for chilling before serving.",
+    "es": "Deja enfriar el gazpacho al menos 2 horas antes de servir."
+  }
+};
+function timeSummary(L, r) {
+  const note = advanceNotes[r.slug]?.[L.lang];
+  if (!note) return `${total(r)} min`;
+  return L.lang === 'en'
+    ? `${total(r)} min prep + cook. ${note}`
+    : `${total(r)} min de preparación y cocción. ${note}`;
+}
 const T = {
   en: { lang: 'en', site: 'Origin España', tag: 'Traditional Spanish cooking, from grandma\'s recipe to your table', kicker: 'Recipes of a lifetime', home: 'Home', recipes: 'Recipes', all: 'All recipes', regions: 'Regions', ingredients: 'Ingredients', method: 'Method', grandma: 'Grandma\'s note', prep: 'Prep', cook: 'Cook', total: 'Total', servings: 'servings', hours: 'h', search: 'Search recipes', searchBody: 'The interactive search is on its way. Meanwhile, the full recipe index works just as well.', goIndex: 'Go to the index →', nf: '404 — This page got burnt', nfBody: 'Like a clove of garlic left too long on the fire. Head back to the home page or the recipe index.', fundamentals: 'Essential recipes', byRegion: 'By region', count: (n, rg) => `${n} traditional recipes from ${rg} regions`, switch: 'Español', locale: 'en_EN', cuisine: 'Spanish', descHome: 'Authentic recipes from all over Spain: rice dishes, stews, tortillas and desserts, explained step by step.', descList: 'Complete index of traditional Spanish recipes: by region, category and cooking time.', descSearch: 'Search traditional Spanish recipes.' },
   es: { lang: 'es', site: 'Origin España', tag: 'Cocina tradicional española, de la receta de la abuela a tu mesa', kicker: 'Recetas de toda la vida', home: 'Inicio', recipes: 'Recetas', all: 'Todas las recetas', regions: 'Regiones', ingredients: 'Ingredientes', method: 'Elaboración', grandma: 'Nota de la abuela', prep: 'Preparación', cook: 'Cocción', total: 'Total', servings: 'raciones', hours: ' h', search: 'Buscar recetas', searchBody: 'El buscador interactivo está de camino. Mientras tanto, el índice completo de recetas sirve igual.', goIndex: 'Ir al índice →', nf: '404 — Esta página se nos ha quemado', nfBody: 'Como un ajo pasado de fuego. Vuelve al inicio o al índice de recetas.', fundamentals: 'Recetas fundamentales', byRegion: 'Por región', count: (n, rg) => `${n} recetas tradicionales, de ${rg} regiones`, switch: 'English', locale: 'es_ES', cuisine: 'Española', descHome: 'Recetas auténticas de toda España: arroces, guisos, tortillas y postres, explicados paso a paso.', descList: 'Índice completo de recetas tradicionales españolas: por región, categoría y tiempo de cocción.', descSearch: 'Buscador de recetas tradicionales españolas.' },
@@ -69,6 +100,7 @@ function recipePage(L, r) {
   const sub = isEn ? r.en.subtitle : r.subtitle;
   const desc = isEn ? r.en.description : r.description;
   const steps = isEn ? r.en.steps : r.steps;
+  const ingredients = isEn ? r.en.ingredients : r.ingredients.map(i => [i.qty, i.item].filter(Boolean).join(' '));
   const note = isEn ? r.en.note : r.note;
   const cat = isEn ? r.en.category : r.category;
   const path = routes[L.lang].recipe(r.slug);
@@ -76,8 +108,8 @@ function recipePage(L, r) {
   const ld = { '@context': 'https://schema.org', '@type': 'Recipe', name: title, description: desc, inLanguage: L.lang,
     recipeCuisine: L.cuisine, recipeCategory: cat, keywords: [...(isEn ? [r.title] : [r.en.title]), ...r.tags].join(', '),
     author: { '@type': 'Organization', name: 'Origin España', url: ORIGIN },
-    prepTime: iso(r.prepMinutes), cookTime: iso(r.cookMinutes), totalTime: iso(total(r)), recipeYield: `${r.servings} ${L.servings}`,
-    recipeIngredient: r.ingredients.map((i) => `${i.qty} ${i.item}`.trim()),
+    prepTime: iso(r.prepMinutes), cookTime: iso(r.cookMinutes), ...(advanceNotes[r.slug] ? {} : { totalTime: iso(total(r)) }), recipeYield: `${r.servings} ${L.servings}`,
+    recipeIngredient: ingredients,
     recipeInstructions: steps.map((s, n) => ({ '@type': 'HowToStep', position: n + 1, name: s.name, text: s.text })) };
   const crumbs = { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
     { '@type': 'ListItem', position: 1, name: L.home, item: `${ORIGIN}${routes[L.lang].home}` },
@@ -89,9 +121,9 @@ ${header(L, altPath)}
   <p class="kicker">${esc(r.region)} · ${esc(cat)}</p>
   <h1>${esc(title)}</h1>
   <p class="lede">${esc(sub)}</p>
-  <div class="facts"><span class="fact">${L.prep}: ${r.prepMinutes} min</span><span class="fact">${L.cook}: ${r.cookMinutes} min</span><span class="fact">${L.total}: ${num(total(r) / 60)}${L.hours}</span><span class="fact">${r.servings} ${L.servings}</span></div>
+  <div class="facts"><span class="fact">${L.prep}: ${r.prepMinutes} min</span><span class="fact">${L.cook}: ${r.cookMinutes} min</span><span class="fact">${advanceNotes[r.slug] ? '' : L.total + ': '}${esc(timeSummary(L, r))}</span><span class="fact">${r.servings} ${L.servings}</span></div>
   <div class="cols">
-    <div><h2>${L.ingredients}</h2><ul class="ingredients">${r.ingredients.map((i) => `<li>${esc(`${i.qty ? i.qty + ' ' : ''}${i.item}`.trim())}</li>`).join('')}</ul></div>
+    <div><h2>${L.ingredients}</h2><ul class="ingredients">${ingredients.map(line => `<li>${esc(line)}</li>`).join('')}</ul></div>
     <div><h2>${L.method}</h2><ol class="steps">${steps.map((s) => `<li><strong>${esc(s.name)}.</strong> ${esc(s.text)}</li>`).join('')}</ol>${note ? `<div class="note"><strong>${L.grandma}.</strong> ${esc(note)}</div>` : ''}</div>
   </div>
 </main>
@@ -100,7 +132,7 @@ ${footer(L)}
 }
 
 const card = (L, r) => { const isEn = L.lang === 'en'; const t = isEn ? r.en.title : r.title; const s = isEn ? r.en.subtitle : r.subtitle;
-  return `<a class="card" href="${routes[L.lang].recipe(r.slug)}"><h3>${esc(t)}</h3><p class="sub">${esc(s)}</p><p class="meta"><span class="region">${esc(r.region)}</span> · ${num(total(r) / 60)}${L.hours}</p></a>`; };
+  return `<a class="card" href="${routes[L.lang].recipe(r.slug)}"><h3>${esc(t)}</h3><p class="sub">${esc(s)}</p><p class="meta"><span class="region">${esc(r.region)}</span> · ${esc(timeSummary(L, r))}</p></a>`; };
 
 function homePage(L) {
   const regions = [...new Set(es.map((r) => r.region))];

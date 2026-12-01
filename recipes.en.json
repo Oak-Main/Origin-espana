@@ -1,5 +1,17 @@
 {
   "alcachofas-guisadas-de-la-abuela": {
+    "ingredients": [
+      "8 fresh artichokes",
+      "1 lemon, for the artichoke water",
+      "4 tablespoons extra-virgin olive oil",
+      "4 cloves garlic, sliced",
+      "80 g serrano ham, diced",
+      "1 teaspoon sweet pimentón de la Vera",
+      "1 tablespoon flour",
+      "200 ml chicken broth or water",
+      "1 bay leaf",
+      "Salt to taste"
+    ],
     "title": "Grandma's Braised Artichokes",
     "subtitle": "The humble stew that fills the kitchen with the smell of home",
     "description": "Fresh artichokes braised slowly with garlic, smoked pimentón de la Vera and a little jamón until tender and silky. Grandma's recipe, exactly as it was made on any ordinary Thursday.",
@@ -14,6 +26,20 @@
     ]
   },
   "paella-valenciana": {
+    "ingredients": [
+      "400 g bomba rice",
+      "600 g chicken, cut into pieces",
+      "400 g rabbit, cut into pieces",
+      "150 g garrofón (large flat white beans)",
+      "200 g flat green beans (ferraura)",
+      "1 ripe tomato, grated",
+      "100 ml extra-virgin olive oil",
+      "1 teaspoon sweet paprika",
+      "Strands of toasted saffron",
+      "1.2 litres water (a little under three times the volume of the rice)",
+      "1 sprig fresh rosemary",
+      "Salt to taste"
+    ],
     "title": "Paella Valenciana",
     "subtitle": "Sunday's rice, with the rules made clear",
     "description": "The real paella: chicken, rabbit, garrofón beans and flat green beans, bomba rice and saffron. No chorizo, no rushing, and the socarrat crust as the final reward.",
@@ -29,6 +55,13 @@
     ]
   },
   "tortilla-de-patatas": {
+    "ingredients": [
+      "5 large eggs",
+      "700 g potatoes suitable for frying",
+      "1 medium onion",
+      "250 ml olive oil, mild or virgin",
+      "Coarse salt to taste"
+    ],
     "title": "Spanish Potato Tortilla",
     "subtitle": "Thick, runny in the middle, golden outside",
     "description": "The classic Spanish tortilla: potatoes confited slowly in olive oil, egg, and the confident flip. With onion, as this house rules.",
@@ -43,6 +76,16 @@
     ]
   },
   "gazpacho-andaluz": {
+    "ingredients": [
+      "1 kg very ripe tomatoes",
+      "1 medium cucumber",
+      "1 Italian green pepper",
+      "100 g day-old bread, crusts removed",
+      "100 ml extra-virgin olive oil",
+      "2 tablespoons wine vinegar",
+      "1 clove garlic (optional)",
+      "Salt to taste"
+    ],
     "title": "Andalusian Gazpacho",
     "subtitle": "Liquid summer, of ripe tomato and yesterday's bread",
     "description": "Tomato, cucumber, pepper, bread, olive oil and vinegar: the authentic Andalusian gazpacho, blended smooth and served properly cold. Not a fashionable soup — a way to survive August.",
@@ -56,6 +99,17 @@
     ]
   },
   "fabada-asturiana": {
+    "ingredients": [
+      "500 g Asturian fabes or other large white beans",
+      "2 Asturian chorizo sausages",
+      "2 Asturian morcilla blood sausages",
+      "300 g lacón (cured pork shoulder) or salted pork belly",
+      "1 small onion",
+      "2 cloves garlic",
+      "1 bay leaf",
+      "A splash of olive oil",
+      "Salt to taste, allowing for the salt in the cured meats"
+    ],
     "title": "Asturian Fabada",
     "subtitle": "The bean stew with compango, for days of serious eating",
     "description": "Asturian fabes simmered slowly with compango — chorizo, morcilla blood sausage and lacón — until the beans are meltingly tender and the broth thickens on its own.",
@@ -70,6 +124,14 @@
     ]
   },
   "salmorejo-cordobes": {
+    "ingredients": [
+      "800 g very ripe plum tomatoes",
+      "200 g telera bread or the soft centre of day-old bread",
+      "120 ml extra-virgin olive oil",
+      "1 tablespoon Montilla vinegar or wine vinegar",
+      "Salt to taste",
+      "Chopped serrano ham and grated hard-boiled egg, to serve"
+    ],
     "title": "Cordoban Salmorejo",
     "subtitle": "Thick, emulsified, topped with jamón and egg",
     "description": "Gazpacho's Cordoban cousin: more bread, much thicker, no cucumber or pepper, crowned with serrano ham and hard-boiled egg. A textbook tomato cream.",
@@ -83,6 +145,16 @@
     ]
   },
   "pisto-manchego": {
+    "ingredients": [
+      "4 ripe tomatoes, grated",
+      "2 green peppers",
+      "1 medium courgette (zucchini)",
+      "1 large onion",
+      "5 tablespoons extra-virgin olive oil",
+      "1 teaspoon sugar (optional, if the tomatoes taste acidic)",
+      "Salt to taste",
+      "Fried eggs, to serve"
+    ],
     "title": "Pisto Manchego",
     "subtitle": "La Mancha's ratatouille, with a fried egg on top",
     "description": "Tomato, pepper, zucchini and onion, diced and cooked slowly. The honest Manchego pisto, served with a fried egg or bread crumbs.",
@@ -96,6 +168,15 @@
     ]
   },
   "caldo-gallego": {
+    "ingredients": [
+      "300 g white beans, soaked the night before",
+      "1 ham bone or a piece of pork mask (face meat)",
+      "150 g fresh Galician pork fat (unto)",
+      "1 bunch turnip greens (grelos or nabizas)",
+      "3 potatoes",
+      "1 cooking chorizo (optional)",
+      "Salt to taste"
+    ],
     "title": "Galician Broth (Caldo Gallego)",
     "subtitle": "The bone-and-grelos broth that restores you",
     "description": "The honest Galician caldo: lard, ham bone, white beans, turnip greens and potato. A winter dish eaten by the spoonful beside the hearth.",
@@ -109,6 +190,14 @@
     ]
   },
   "escalivada-catalana": {
+    "ingredients": [
+      "3 red roasting peppers",
+      "2 aubergines (eggplants)",
+      "2 onions",
+      "2 ripe tomatoes",
+      "A generous amount of extra-virgin olive oil",
+      "Salt to taste"
+    ],
     "title": "Catalan Escalivada",
     "subtitle": "Vegetables roasted over direct heat, dressed with nothing else",
     "description": "Peppers, eggplant, onion and tomato roasted over a flame or in the oven, peeled into strips and dressed only with olive oil and salt. Escalivada is the Catalan summer on a plate.",
@@ -122,6 +211,14 @@
     ]
   },
   "crema-catalana": {
+    "ingredients": [
+      "1 litre whole milk",
+      "6 egg yolks",
+      "150 g sugar, plus more for the burnt topping",
+      "40 g cornstarch",
+      "1 cinnamon stick",
+      "Zest of 1 lemon, without the white pith"
+    ],
     "title": "Crema Catalana",
     "subtitle": "The burnt custard done with the iron, since Sant Josep",
     "description": "Milk cream with cinnamon and lemon, thickened with cornstarch and covered with sugar burnt to order with the iron or a blowtorch. The fiesta mayor dessert.",
