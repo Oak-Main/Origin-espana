@@ -8,5 +8,9 @@ routes = [
   { pattern = "originespana.com/*", zone_id = "daac16301b4922bb6e7e930ed25025fc" },
 ]
 
+[[kv_namespaces]]
+binding = "AEO_MD_KV"
+id = "acdfe3e449874e9482758b647bac0559"
+
 [observability]
 enabled = true

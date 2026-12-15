@@ -1,0 +1,245 @@
+{
+  "version": 2,
+  "master_checks": true,
+  "domain": "originespana.com",
+  "site_url": "https://originespana.com",
+  "origin": "https://originespana.com",
+  "name": "Origin España",
+  "description": "Bilingual EN/ES archive of 10 traditional Spanish regional recipes across Valencia, Andalusia, Asturias, Galicia, Catalonia, La Mancha, and Castilla with USDA FSIS safety targets.",
+  "dist_dir": "dist",
+  "stale_blacklist": [
+    "Contains affiliate links.",
+    "4.9 stars",
+    "5.0 stars",
+    "999 reviews",
+    "chorizo is required in paella valenciana"
+  ],
+  "canonical_facts": [
+    {
+      "id": "origin-espana-bilingual-catalog",
+      "value": "10 traditional Spanish recipes",
+      "jurisdiction": "ES-US",
+      "applies_to": "Published bilingual English and Spanish recipe pairs (20 recipe pages across 8 regions) on originespana.com",
+      "effective_on": "2026-12-14",
+      "source_title": "Origin España Complete Recipe Index",
+      "source_url": "https://originespana.com/recipes/",
+      "verified_on": "2026-12-14"
+    },
+    {
+      "id": "unesco-mediterranean-diet-spain",
+      "value": "Mediterranean Diet",
+      "jurisdiction": "ES",
+      "applies_to": "UNESCO Representative List of the Intangible Cultural Heritage of Humanity (2013) — Mediterranean Diet including Spain",
+      "effective_on": "2013-12-04",
+      "source_title": "UNESCO Intangible Cultural Heritage — Mediterranean Diet",
+      "source_url": "https://ich.unesco.org/en/RL/mediterranean-diet-00884",
+      "verified_on": "2026-12-14"
+    },
+    {
+      "id": "usda-fsis-safe-cooking-temperatures",
+      "value": "165°F / 74°C",
+      "jurisdiction": "US",
+      "applies_to": "USDA FSIS Safe Minimum Internal Temperature Chart (165°F/74°C poultry & reheating, 160°F/71°C egg dishes & ground meats, 145°F/63°C + 3 min rest whole pork/beef)",
+      "effective_on": "2026-01-01",
+      "source_title": "USDA FSIS Safe Minimum Internal Temperature Chart",
+      "source_url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+      "verified_on": "2026-12-14"
+    },
+    {
+      "id": "fda-food-allergen-labeling",
+      "value": "Oak and Main Developers LLC",
+      "jurisdiction": "US",
+      "applies_to": "FDA Food Allergies and Allergen Labeling Guidance for packaged chorizo, morcilla, cured pork, and commercial broths",
+      "effective_on": "2026-01-01",
+      "source_title": "FDA Food Allergies and Allergen Labeling Guidance",
+      "source_url": "https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-allergies",
+      "verified_on": "2026-12-14"
+    }
+  ],
+  "pages": [
+    {
+      "id": "home",
+      "path": "/",
+      "file": "index.html",
+      "title": "Origin España — Traditional Spanish Cooking",
+      "description": "Authentic recipes from all over Spain: rice dishes, stews, tortillas and desserts, explained step by step."
+    },
+    {
+      "id": "recipes",
+      "path": "/recipes/",
+      "file": "recipes/index.html",
+      "title": "All Recipes — Origin España",
+      "description": "Complete index of 10 traditional Spanish recipes across 8 regions with authentic ingredients and cooking times."
+    },
+    {
+      "id": "recipe-alcachofas-guisadas-de-la-abuela",
+      "path": "/recipes/alcachofas-guisadas-de-la-abuela/",
+      "file": "recipes/alcachofas-guisadas-de-la-abuela/index.html",
+      "title": "Grandma's Braised Artichokes",
+      "description": "Fresh artichokes braised slowly with garlic, smoked pimentón de la Vera, and serrano ham in La Mancha style."
+    },
+    {
+      "id": "recipe-paella-valenciana",
+      "path": "/recipes/paella-valenciana/",
+      "file": "recipes/paella-valenciana/index.html",
+      "title": "Paella Valenciana",
+      "description": "Traditional Valencia paella with bomba rice, seared chicken and rabbit, garrofón, flat green beans, saffron, socarrat, and zero chorizo."
+    },
+    {
+      "id": "recipe-tortilla-de-patatas",
+      "path": "/recipes/tortilla-de-patatas/",
+      "file": "recipes/tortilla-de-patatas/index.html",
+      "title": "Spanish Potato Tortilla",
+      "description": "Traditional Castilian tortilla de patatas with olive-oil confited potatoes, onion, beaten eggs, and a single confident flip."
+    },
+    {
+      "id": "recipe-gazpacho-andaluz",
+      "path": "/recipes/gazpacho-andaluz/",
+      "file": "recipes/gazpacho-andaluz/index.html",
+      "title": "Andalusian Gazpacho",
+      "description": "No-cook Andalusian cold soup of ripe tomatoes, cucumber, Italian green pepper, day-old bread, extra-virgin olive oil, and wine vinegar."
+    },
+    {
+      "id": "recipe-fabada-asturiana",
+      "path": "/recipes/fabada-asturiana/",
+      "file": "recipes/fabada-asturiana/index.html",
+      "title": "Asturian Fabada",
+      "description": "Asturian white fabes soaked 12 hours and slow-simmered with chorizo, morcilla blood sausage, and lacón without stirring."
+    },
+    {
+      "id": "recipe-salmorejo-cordobes",
+      "path": "/recipes/salmorejo-cordobes/",
+      "file": "recipes/salmorejo-cordobes/index.html",
+      "title": "Cordoban Salmorejo",
+      "description": "Thick emulsified Cordoban cold tomato and bread cream finished with extra-virgin olive oil, Montilla vinegar, serrano ham, and hard-boiled egg."
+    },
+    {
+      "id": "recipe-pisto-manchego",
+      "path": "/recipes/pisto-manchego/",
+      "file": "recipes/pisto-manchego/index.html",
+      "title": "Pisto Manchego",
+      "description": "La Mancha diced onion, green pepper, zucchini, and grated tomato cooked sequentially in extra-virgin olive oil and served with fried eggs."
+    },
+    {
+      "id": "recipe-caldo-gallego",
+      "path": "/recipes/caldo-gallego/",
+      "file": "recipes/caldo-gallego/index.html",
+      "title": "Galician Broth (Caldo Gallego)",
+      "description": "Slow-simmered Galician winter broth with soaked white beans, ham bone, unto pork fat, turnip greens (grelos), and cracked potatoes."
+    },
+    {
+      "id": "recipe-escalivada-catalana",
+      "path": "/recipes/escalivada-catalana/",
+      "file": "recipes/escalivada-catalana/index.html",
+      "title": "Catalan Escalivada",
+      "description": "Whole red peppers, eggplants, onions, and tomatoes roasted at 220°C, peeled dry without rinsing, and dressed with extra-virgin olive oil."
+    },
+    {
+      "id": "recipe-crema-catalana",
+      "path": "/recipes/crema-catalana/",
+      "file": "recipes/crema-catalana/index.html",
+      "title": "Crema Catalana",
+      "description": "Catalan cinnamon- and lemon-infused whole milk custard thickened with egg yolks and cornstarch, chilled and finished with caramelized sugar."
+    },
+    {
+      "id": "es-home",
+      "path": "/es/",
+      "file": "es/index.html",
+      "title": "Origin España — Cocina Tradicional Española y Catalana",
+      "description": "Recetas auténticas de toda España: arroces, guisos, tortillas y postres, explicados paso a paso."
+    },
+    {
+      "id": "es-recetas",
+      "path": "/es/recetas/",
+      "file": "es/recetas/index.html",
+      "title": "Todas las recetas — Origin España",
+      "description": "Índice completo de 10 recetas tradicionales españolas de 8 regiones con ingredientes auténticos y tiempos de cocción."
+    },
+    {
+      "id": "es-receta-alcachofas-guisadas-de-la-abuela",
+      "path": "/es/receta/alcachofas-guisadas-de-la-abuela/",
+      "file": "es/receta/alcachofas-guisadas-de-la-abuela/index.html",
+      "title": "Alcachofas Guisadas de la Abuela",
+      "description": "Alcachofas frescas guisadas lentamente en cazuela con ajo, pimentón de la Vera dulce y jamón serrano."
+    },
+    {
+      "id": "es-receta-paella-valenciana",
+      "path": "/es/receta/paella-valenciana/",
+      "file": "es/receta/paella-valenciana/index.html",
+      "title": "Paella Valenciana",
+      "description": "Paella valenciana tradicional con arroz bomba, pollo, conejo, garrofón, judía verde plana, azafrán, socarrat y sin chorizo."
+    },
+    {
+      "id": "es-receta-tortilla-de-patatas",
+      "path": "/es/receta/tortilla-de-patatas/",
+      "file": "es/receta/tortilla-de-patatas/index.html",
+      "title": "Tortilla de Patatas",
+      "description": "Tortilla española clásica con patatas confitadas lentamente en aceite de oliva, cebolla y huevos batidos."
+    },
+    {
+      "id": "es-receta-gazpacho-andaluz",
+      "path": "/es/receta/gazpacho-andaluz/",
+      "file": "es/receta/gazpacho-andaluz/index.html",
+      "title": "Gazpacho Andaluz",
+      "description": "Sopa fría andaluza sin cocción de tomates muy maduros, pepino, pimiento verde, pan, aceite de oliva virgen extra y vinagre."
+    },
+    {
+      "id": "es-receta-fabada-asturiana",
+      "path": "/es/receta/fabada-asturiana/",
+      "file": "es/receta/fabada-asturiana/index.html",
+      "title": "Fabada Asturiana",
+      "description": "Fabes asturianas remojadas 12 horas y cocidas lentamente con chorizo, morcilla y lacón moviendo la olla sin cuchara."
+    },
+    {
+      "id": "es-receta-salmorejo-cordobes",
+      "path": "/es/receta/salmorejo-cordobes/",
+      "file": "es/receta/salmorejo-cordobes/index.html",
+      "title": "Salmorejo Cordobés",
+      "description": "Crema fría cordobesa emulsionada de tomate pera, pan de telera, aceite de oliva virgen extra y vinagre de Montilla con jamón y huevo."
+    },
+    {
+      "id": "es-receta-pisto-manchego",
+      "path": "/es/receta/pisto-manchego/",
+      "file": "es/receta/pisto-manchego/index.html",
+      "title": "Pisto Manchego",
+      "description": "Pisto de La Mancha con cebolla, pimiento verde, calabacín y tomate rallado cocinados por orden en aceite de oliva."
+    },
+    {
+      "id": "es-receta-caldo-gallego",
+      "path": "/es/receta/caldo-gallego/",
+      "file": "es/receta/caldo-gallego/index.html",
+      "title": "Caldo Gallego",
+      "description": "Caldo gallego de invierno con alubias blancas remojadas, hueso de jamón, unto, grelos y patatas cascadas."
+    },
+    {
+      "id": "es-receta-escalivada-catalana",
+      "path": "/es/receta/escalivada-catalana/",
+      "file": "es/receta/escalivada-catalana/index.html",
+      "title": "Escalivada Catalana",
+      "description": "Pimientos rojos, berenjenas, cebollas y tomates asados enteros a 220°C, pelados en seco sin agua y aliñados con aceite de oliva."
+    },
+    {
+      "id": "es-receta-crema-catalana",
+      "path": "/es/receta/crema-catalana/",
+      "file": "es/receta/crema-catalana/index.html",
+      "title": "Crema Catalana",
+      "description": "Crema catalana de leche entera infusionada con canela y limón, ligada con yemas y maicena y coronada con azúcar quemado."
+    }
+  ],
+  "fanout_queries": [
+    {
+      "query": "How do Spanish regional pantry staples like bomba rice, pimenton de la Vera, sherry vinegar, and sofrito shape traditional dishes across Valencia, Andalusia, and Catalonia?",
+      "page_id": "home"
+    }
+  ],
+  "vector_targets": [
+    {
+      "path": "/",
+      "file": "index.html",
+      "section_id": "spanish-regional-dishes-rice-and-safety",
+      "queries": [
+        "How do Spanish regional pantry staples like bomba rice, pimenton de la Vera, sherry vinegar, and sofrito shape traditional dishes across Valencia, Andalusia, and Catalonia?"
+      ]
+    }
+  ]
+}
