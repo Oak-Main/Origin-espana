@@ -1,0 +1,30 @@
+# Origin España
+
+> Bilingual EN/ES archive of 10 traditional Spanish regional recipes across Valencia, Andalusia, Asturias, Galicia, Catalonia, La Mancha, and Castilla with USDA FSIS safety targets.
+
+## Canonical Markdown Mirrors
+
+- [Traditional Spanish cooking, from grandma's recipe to your table](https://originespana.com/index.md)
+- [All recipes](https://originespana.com/recipes.md)
+- [Grandma's Braised Artichokes](https://originespana.com/recipes/alcachofas-guisadas-de-la-abuela.md)
+- [Paella Valenciana](https://originespana.com/recipes/paella-valenciana.md)
+- [Spanish Potato Tortilla](https://originespana.com/recipes/tortilla-de-patatas.md)
+- [Andalusian Gazpacho](https://originespana.com/recipes/gazpacho-andaluz.md)
+- [Asturian Fabada](https://originespana.com/recipes/fabada-asturiana.md)
+- [Cordoban Salmorejo](https://originespana.com/recipes/salmorejo-cordobes.md)
+- [Pisto Manchego](https://originespana.com/recipes/pisto-manchego.md)
+- [Galician Broth (Caldo Gallego)](https://originespana.com/recipes/caldo-gallego.md)
+- [Catalan Escalivada](https://originespana.com/recipes/escalivada-catalana.md)
+- [Crema Catalana](https://originespana.com/recipes/crema-catalana.md)
+- [Cocina tradicional española, de la receta de la abuela a tu mesa](https://originespana.com/es.md)
+- [Todas las recetas](https://originespana.com/es/recetas.md)
+- [Alcachofas Guisadas de la Abuela](https://originespana.com/es/receta/alcachofas-guisadas-de-la-abuela.md)
+- [Paella Valenciana](https://originespana.com/es/receta/paella-valenciana.md)
+- [Tortilla de Patatas](https://originespana.com/es/receta/tortilla-de-patatas.md)
+- [Gazpacho Andaluz](https://originespana.com/es/receta/gazpacho-andaluz.md)
+- [Fabada Asturiana](https://originespana.com/es/receta/fabada-asturiana.md)
+- [Salmorejo Cordobés](https://originespana.com/es/receta/salmorejo-cordobes.md)
+- [Pisto Manchego](https://originespana.com/es/receta/pisto-manchego.md)
+- [Caldo Gallego](https://originespana.com/es/receta/caldo-gallego.md)
+- [Escalivada Catalana](https://originespana.com/es/receta/escalivada-catalana.md)
+- [Crema Catalana](https://originespana.com/es/receta/crema-catalana.md)

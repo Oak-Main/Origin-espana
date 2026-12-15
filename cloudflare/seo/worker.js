@@ -1,18 +1,20 @@
-// originespana-seo — zone worker for originespana.com (2026-10-04, GscOps batch C).
+// originespana-seo — zone worker for originespana.com (GscOps + Wave 3 Master AEO Edge AX).
 //
-// CONTEXT: production (originespana.pages.dev, another account) was rebuilt
-// 2026-09-21 from a stale 10-recipe source; the 84-page Spanish-default site
-// that GSC ranks (/receta/<slug>, e.g. albondigas-en-salsa 217i/28d) now
-// 404s. The lost content is not web-recoverable (Wayback empty). This worker
-// stops the bleed and upgrades the live pages:
-//   1. /receta/<slug> where <slug> is one of the 10 live recipes -> 301 to
-//      /es/receta/<slug>/ (same content, new bilingual layout). All other
-//      /receta/* -> 301 /es/recetas/ (index soft-landing).
-//   2. SEO injection on the live money pages (paella valenciana ES + EN,
-//      tortilla de patatas, gazpacho andaluz): exact-query title, answer-led
-//      meta description, FAQPage JSON-LD + visible answer block after the H1.
-// Everything else: pure passthrough to origin. DNS is proxied (CNAME to
-// originespana.pages.dev), so this route fires on every request.
+// Responsibilities:
+//   1. Strict Zero-Telemetry Mode: /_aeo/attribution returns HTTP 405 Method Not Allowed
+//      with Cache-Control: no-store and X-Robots-Tag: noindex (zero D1 / zero AEO_DB).
+//   2. Dead legacy /receta/<slug> URLs from the pre-rebuild site -> 301 to live equivalents
+//      (/recipes/<slug>/ for the 10 live recipes, /recipes/ for all other slugs).
+//   3. Native Edge AX Markdown mirrors from AEO_MD_KV:
+//      - Direct GET/HEAD /llms.txt, /*.md, /aeo/*.md (404 on unknown .md)
+//      - RFC 9110 quality-aware Accept: text/markdown negotiation (mdQ > 0 && mdQ >= htmlQ)
+//      - Link alternate text/markdown + Vary: Accept preservation on HTTP 200 HTML mirrored routes
+//   4. Preserved SEO_OVERRIDES on live money pages (with EN override on /recipes/paella-valenciana/
+//      and ES override on /es/receta/paella-valenciana/).
+
+const CANONICAL_ORIGIN = 'https://originespana.com';
+const CANONICAL_HOST = 'originespana.com';
+const SAFE_MD_PATH = /^\/(?:[a-z0-9]+(?:-[a-z0-9]+)*\/)*[a-z0-9]+(?:-[a-z0-9]+)*\.md$/;
 
 const LIVE_SLUGS = new Set([
   'alcachofas-guisadas-de-la-abuela', 'paella-valenciana', 'tortilla-de-patatas',
@@ -21,7 +23,7 @@ const LIVE_SLUGS = new Set([
 ]);
 
 const SEO_OVERRIDES = {
-  '/recipes/paella-valenciana/': {
+  '/es/receta/paella-valenciana/': {
     title: 'Paella Valenciana — Receta Tradicional (Arroz, Pollo y Conejo)',
     desc: 'La paella valenciana original: arroz bomba, pollo y conejo, judía verde y garrofón, azafrán y aceite. Receta tradicional paso a paso.',
     answer: 'La paella valenciana es el arroz original de Valencia: arroz bomba con pollo y conejo sofrito, judía verde plana y garrofón, azafrán y aceite de oliva, cocinado en paella hasta que el fondo se tuesta en el socarrat. Sin chorizo — la receta tradicional lo excluye.',
@@ -71,38 +73,223 @@ function seoInjection(o) {
     + '</section>';
   return '<div id="gscops-answer" style="margin:1.1rem 0 0;max-width:46rem"><p style="line-height:1.65">' + escText(o.answer) + '</p></div>' + faq;
 }
+
 function faqJsonLd(o) {
   return '<script type="application/ld+json" id="gscops-faqpage">' + JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: o.faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }).replace(/<\//g, '<\\/') + '</script>';
 }
+
 function applySeo(html, o) {
   html = html.replace(/<title>[^<]*<\/title>/, '<title>' + escAttr(o.title) + '<\/title>');
   html = html.replace(/(<meta\s+name=["']description["'][^>]*?content=["'])[^"']*(["'])/i, '$1' + escAttr(o.desc) + '$2');
   html = html.replace(/(<meta\s+property=["']og:description["'][^>]*?content=["'])[^"']*(["'])/i, '$1' + escAttr(o.desc) + '$2');
   html = html.replace(/(<meta\s+name=["']twitter:description["'][^>]*?content=["'])[^"']*(["'])/i, '$1' + escAttr(o.desc) + '$2');
-  const h1 = html.match(/<h1[^>]*>[\s\S]*?<\/h1>/);
-  if (h1) html = html.replace(h1[0], h1[0] + seoInjection(o));
-  html = html.replace(/<\/head>/i, faqJsonLd(o) + '</head>');
+  const hasFaq = /"@type"\s*:\s*"FAQPage"/i.test(html) || html.includes('id="gscops-faqpage"');
+  if (!hasFaq) {
+    const h1 = html.match(/<h1[^>]*>[\s\S]*?<\/h1>/);
+    if (h1 && !html.includes('id="gscops-answer"')) {
+      html = html.replace(h1[0], h1[0] + seoInjection(o));
+    }
+    html = html.replace(/<\/head>/i, faqJsonLd(o) + '</head>');
+  }
   return html;
 }
 
+export function canonicalMdPathFor(pathname) {
+  const clean = (pathname || '/').replace(/\/+$/, '') || '/';
+  if (clean === '/') return '/index.md';
+  if (clean.endsWith('.md')) return clean;
+  return `${clean}.md`;
+}
+
+export function isMirroredRoute(pathname) {
+  const clean = (pathname || '/').replace(/\/+$/, '') || '/';
+  if (clean === '/' || clean === '/recipes' || clean === '/es' || clean === '/es/recetas') {
+    return true;
+  }
+  const enMatch = clean.match(/^\/recipes\/([^/]+)$/);
+  if (enMatch) return LIVE_SLUGS.has(enMatch[1]);
+  const esMatch = clean.match(/^\/es\/receta\/([^/]+)$/);
+  if (esMatch) return LIVE_SLUGS.has(esMatch[1]);
+  return false;
+}
+
+export function parseAcceptQuality(acceptHeader, targetType) {
+  if (!acceptHeader) return null;
+  const target = targetType.toLowerCase();
+  let best = null;
+  for (const rawPart of acceptHeader.split(',')) {
+    const part = rawPart.trim();
+    if (!part) continue;
+    const [mediaRaw, ...params] = part.split(';').map((s) => s.trim());
+    if (mediaRaw.toLowerCase() !== target) continue;
+    let q = 1;
+    for (const param of params) {
+      const m = /^q\s*=\s*([0-9.]+)$/i.exec(param);
+      if (m) {
+        const parsed = Number(m[1]);
+        q = Number.isFinite(parsed) && parsed >= 0 && parsed <= 1 ? parsed : 0;
+        break;
+      }
+    }
+    if (best === null || q > best) best = q;
+  }
+  return best;
+}
+
+export function prefersMarkdown(acceptHeader) {
+  const mdQ = parseAcceptQuality(acceptHeader, 'text/markdown');
+  if (mdQ === null || mdQ <= 0) return false;
+  const htmlQ = parseAcceptQuality(acceptHeader, 'text/html') ?? 0;
+  return mdQ >= htmlQ;
+}
+
+function appendVaryAccept(headers) {
+  const existing = headers.get('vary');
+  if (!existing) {
+    headers.set('vary', 'Accept');
+    return;
+  }
+  const tokens = existing.split(',').map((t) => t.trim().toLowerCase()).filter(Boolean);
+  if (tokens.includes('*') || tokens.includes('accept')) return;
+  headers.set('vary', `${existing}, Accept`);
+}
+
+function noStoreHeaders(extra = {}) {
+  return {
+    'cache-control': 'no-store',
+    'x-robots-tag': 'noindex',
+    'x-content-type-options': 'nosniff',
+    ...extra,
+  };
+}
+
+function markdownResponse(request, body) {
+  const sensitive = request.headers.has('cookie') || request.headers.has('authorization');
+  return new Response(request.method === 'HEAD' ? null : body, {
+    status: 200,
+    headers: {
+      'content-type': 'text/markdown; charset=utf-8',
+      'x-robots-tag': 'noindex',
+      'x-content-type-options': 'nosniff',
+      'vary': 'Accept',
+      'cache-control': sensitive ? 'no-store' : 'public, max-age=300',
+    },
+  });
+}
+
+async function lookupKvMarkdown(env, hostname, lookupPath) {
+  const kv = env?.AEO_MD_KV;
+  if (!kv || typeof kv.get !== 'function') return null;
+  const normalizedPath = lookupPath.startsWith('/') ? lookupPath : `/${lookupPath}`;
+  if (normalizedPath.includes('..')) return null;
+
+  const lowerHost = (hostname || CANONICAL_HOST).toLowerCase();
+  const apexHost = lowerHost.replace(/^www\./, '');
+  const hosts = new Set([CANONICAL_HOST, lowerHost, apexHost]);
+
+  for (const h of hosts) {
+    const val = await kv.get(`${h}${normalizedPath}`);
+    if (typeof val === 'string') return val;
+  }
+  return null;
+}
+
 export default {
-  async fetch(request) {
+  async fetch(request, env) {
     const url = new URL(request.url);
     const p = url.pathname;
-    // 1) Dead /receta/* URLs from the pre-rebuild site: 301 to live equivalents.
+    const cleanPath = p.replace(/\/+$/, '') || '/';
+
+    // 1) Strict Zero-Telemetry Mode: disable /_aeo/attribution with HTTP 405 (zero D1 / AEO_DB).
+    if (cleanPath === '/_aeo/attribution') {
+      return new Response(
+        request.method === 'HEAD' ? null : JSON.stringify({ error: 'Method Not Allowed', telemetry: 'disabled' }),
+        {
+          status: 405,
+          headers: noStoreHeaders({
+            'content-type': 'application/json; charset=utf-8',
+            'allow': '',
+          }),
+        },
+      );
+    }
+
+    // 2) Dead /receta/* URLs from the pre-rebuild site: 301 to live equivalents.
     const m = p.match(/^\/receta\/([^/]+)\/?$/);
     if (m) {
       const slug = m[1];
       const dest = LIVE_SLUGS.has(slug) ? '/recipes/' + slug + '/' : '/recipes/';
       return Response.redirect(new URL(dest, url.origin).toString(), 301);
     }
-    // 2) SEO injection on live money pages; passthrough for everything else.
-    const o = SEO_OVERRIDES[p];
+
+    const isRead = request.method === 'GET' || request.method === 'HEAD';
+    const isLlms = p === '/llms.txt';
+    const isMdRoute = p.endsWith('.md') && p.length > 3;
+
+    // 3) Direct Agent Experience (AX) routes: /llms.txt, /*.md, /aeo/*.md served from AEO_MD_KV.
+    if (isLlms || isMdRoute) {
+      if (!isRead) {
+        return new Response(null, {
+          status: 405,
+          headers: noStoreHeaders({ 'allow': 'GET, HEAD' }),
+        });
+      }
+      if (isMdRoute && !SAFE_MD_PATH.test(p)) {
+        return new Response(request.method === 'HEAD' ? null : 'Markdown mirror not found.\n', {
+          status: 404,
+          headers: noStoreHeaders({ 'content-type': 'text/plain; charset=utf-8', 'vary': 'Accept' }),
+        });
+      }
+      const md = await lookupKvMarkdown(env, url.hostname, p);
+      if (md !== null) {
+        return markdownResponse(request, md);
+      }
+      return new Response(request.method === 'HEAD' ? null : 'Markdown mirror not found.\n', {
+        status: 404,
+        headers: noStoreHeaders({ 'content-type': 'text/plain; charset=utf-8', 'vary': 'Accept' }),
+      });
+    }
+
+    // 4) RFC 9110 Accept: text/markdown content negotiation on compiled mirrored routes.
+    const mdPath = canonicalMdPathFor(p);
+    if (isRead && prefersMarkdown(request.headers.get('accept'))) {
+      if (SAFE_MD_PATH.test(mdPath)) {
+        const negotiated = await lookupKvMarkdown(env, url.hostname, mdPath);
+        if (negotiated !== null) {
+          return markdownResponse(request, negotiated);
+        }
+      }
+    }
+
+    // 5) Proxy to origin, apply preserved SEO_OVERRIDES, and append Link + Vary: Accept on mirrored HTML.
     const res = await fetch(request);
-    if (!o) return res;
-    const ct = res.headers.get('content-type') || '';
+    const ct = (res.headers.get('content-type') || '').toLowerCase();
     if (!ct.includes('text/html')) return res;
+
+    const headers = new Headers(res.headers);
+    if (res.status === 200) {
+      let hasMirror = isMirroredRoute(p);
+      if (hasMirror && env?.AEO_MD_KV && typeof env.AEO_MD_KV.get === 'function') {
+        hasMirror = (await lookupKvMarkdown(env, url.hostname, mdPath)) !== null;
+      }
+      if (hasMirror) {
+        const altLink = `<${CANONICAL_ORIGIN}${mdPath}>; rel="alternate"; type="text/markdown"`;
+        const existingLink = headers.get('link') || '';
+        if (!existingLink.includes(altLink)) {
+          headers.append('link', altLink);
+        }
+        appendVaryAccept(headers);
+      }
+    }
+
+    const o = SEO_OVERRIDES[p];
+    if (!o) {
+      return new Response(res.body, { status: res.status, statusText: res.statusText, headers });
+    }
+
     const html = await res.text();
-    return new Response(applySeo(html, o), { status: res.status, statusText: res.statusText, headers: res.headers });
+    headers.delete('content-length');
+    headers.delete('etag');
+    return new Response(applySeo(html, o), { status: res.status, statusText: res.statusText, headers });
   },
 };

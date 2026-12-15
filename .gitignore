@@ -1,1 +1,4 @@
 node_modules/
+dist/_aeo_kv/
+__pycache__/
+*.pyc

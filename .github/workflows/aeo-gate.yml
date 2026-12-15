@@ -1,0 +1,142 @@
+name: AEO Gate
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: aeo-gate-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  aeo-gate:
+    name: Build, Legal, Worker AX Tests, Mirrors & CITABLE Lint
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install Python AEO lint dependencies
+        run: python3 -m pip install --no-cache-dir beautifulsoup4 httpx
+
+      - name: Verify legal tokens fail-closed check
+        run: node scripts/legal-build.mjs --check-only
+
+      - name: Verify committed dist and sitemap parity gates
+        run: |
+          bash scripts/verify-sitemap.sh
+          python3 scripts/test-verify-sitemap.py
+
+      - name: Syntax-check and run Cloudflare Worker AX unit tests
+        run: |
+          node --check cloudflare/seo/worker.js
+          node --test cloudflare/seo/worker.test.mjs
+
+      - name: Verify cloudflare/seo/wrangler.toml Strict Zero-Telemetry Mode
+        run: |
+          python3 - <<'PY'
+          import tomllib
+          from pathlib import Path
+
+          raw = Path("cloudflare/seo/wrangler.toml").read_text(encoding="utf-8")
+          cfg = tomllib.loads(raw)
+          assert cfg.get("name") == "originespana-seo", f"Unexpected worker name: {cfg.get('name')}"
+          routes = cfg.get("routes") or []
+          assert any(
+              r.get("pattern") == "originespana.com/*"
+              and r.get("zone_id") == "daac16301b4922bb6e7e930ed25025fc"
+              for r in routes
+          ), f"Missing originespana.com route: {routes}"
+          kvs = cfg.get("kv_namespaces") or []
+          assert any(
+              k.get("binding") == "AEO_MD_KV"
+              and k.get("id") == "acdfe3e449874e9482758b647bac0559"
+              for k in kvs
+          ), f"Missing AEO_MD_KV binding: {kvs}"
+          assert "d1_databases" not in cfg, "Zero-telemetry violation: d1_databases found in wrangler.toml"
+          assert "AEO_DB" not in raw, "Zero-telemetry violation: AEO_DB found in wrangler.toml"
+          print("wrangler.toml Strict Zero-Telemetry check PASSED")
+          PY
+
+      - name: Build static site
+        run: node build.mjs
+
+      - name: Compile CITABLE Markdown mirrors, llms.txt, and kv_upload.json
+        run: python3 scripts/compile_md_mirrors.py --config aeo.config.json --dist-dir dist
+
+      - name: Run Master AEO DOM build linter
+        run: python3 scripts/aeo_build_linter.py --config aeo.config.json --build-dir dist --mode master
+
+      - name: Verify byte-exact AX parity, schema hygiene, privacy, and KV bundle
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          import subprocess
+
+          # Ensure compile_md_mirrors.py left committed dist/*.md and dist/llms.txt identical to build.mjs
+          diff = subprocess.run(["git", "diff", "--exit-code", "--", "dist/"], capture_output=True, text=True)
+          assert diff.returncode == 0, f"Committed dist differs after compile_md_mirrors.py:\n{diff.stdout[:500]}"
+
+          dist = Path("dist").resolve()
+          for md_forbidden in ["404.md", "search.md", "es/buscar.md"]:
+              assert not (dist / md_forbidden).exists(), f"Forbidden Markdown mirror exists: {md_forbidden}"
+
+          html_files = sorted(
+              p for p in dist.rglob("*.html")
+              if p.name != "404.html" and "_aeo_kv" not in p.parts
+          )
+          assert len(html_files) == 26, f"Expected 26 indexable HTML files, got {len(html_files)}"
+
+          for html_path in html_files:
+              rel = html_path.relative_to(dist).as_posix()
+              raw = html_path.read_text(encoding="utf-8")
+              lower = raw.lower()
+              assert "aggregaterating" not in lower, f"Forbidden aggregateRating in {rel}"
+              assert "nutritioninformation" not in lower, f"Forbidden NutritionInformation in {rel}"
+              assert "toolautosubmit" not in lower, f"Forbidden toolautosubmit in {rel}"
+              assert "googletagmanager.com/gtag" not in lower, f"Forbidden gtag in {rel}"
+              assert "google-analytics.com" not in lower, f"Forbidden google-analytics in {rel}"
+              assert "utm_" not in lower, f"Forbidden UTM parameter in {rel}"
+
+          llms = (dist / "llms.txt").read_bytes()
+          assert 0 < len(llms) < 4096, f"llms.txt byte size out of bounds: {len(llms)}"
+          assert b"utm_" not in llms.lower(), "UTM parameter found in llms.txt"
+
+          kv_entries = json.loads((dist / "_aeo_kv" / "kv_upload.json").read_text(encoding="utf-8"))
+          assert len(kv_entries) == 49, f"Expected 49 KV entries (24 pages x 2 + llms.txt), got {len(kv_entries)}"
+          assert all(e["key"].startswith("originespana.com/") for e in kv_entries), "Unexpected KV key prefix"
+          print(f"AEO guardrails PASSED (html={len(html_files)}, llms.txt={len(llms)} bytes, kv_entries={len(kv_entries)})")
+          PY
+
+      - name: Run Gemini cosine similarity gate (when GEMINI_API_KEY is configured)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python3 scripts/aeo_cosine_gate.py --config aeo.config.json --dist-dir dist
+
+      - name: Upload AEO KV upload bundle
+        uses: actions/upload-artifact@v4
+        with:
+          name: originespana-aeo-kv-upload
+          path: |
+            dist/_aeo_kv/kv_upload.json
+            dist/llms.txt
+          if-no-files-found: error
