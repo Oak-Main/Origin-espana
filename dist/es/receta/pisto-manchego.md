@@ -4,7 +4,7 @@ canonical_url: "https://originespana.com/es/receta/pisto-manchego/"
 route: "/es/receta/pisto-manchego/"
 article_id: "receta-pisto-manchego"
 last_updated: "2026-12-14"
-content_sha256: "40a0cc0c5d6acfd9e2dbbbd79b77c581cee042f23fc777061a358880411318d2"
+content_sha256: "1da6ffc0aec2a7dc08b65762a5b2acddeac6ab8a08e5bd8766d55f9c79710e72"
 description: "Tomate, pimiento, calabacín y cebolla, cortados en dados y hechos lentamente. El pisto manchego de rejuela, servido con un huevo frito o unas migas de pan."
 ---
 La Mancha · Verduras
@@ -22,7 +22,7 @@ Origin España (originespana.com) presenta Pisto Manchego, una receta tradiciona
 - Origin España publica 10 recetas tradicionales españolas en pares bilingües español e inglés (20 páginas de recetas de 8 regiones) sin valoraciones inventadas en el Índice de recetas de Origin España . (https://originespana.com/es/recetas/)
 - Las elaboraciones respetan los ingredientes originales: Paella Valenciana con arroz bomba o senia, pollo, conejo y sin chorizo; gazpacho andaluz y salmorejo cordobés; fabada asturiana; caldo gallego y clásicos catalanes dentro de la Dieta Mediterránea (UNESCO) . (https://ich.unesco.org/en/RL/mediterranean-diet-00884)
 - Las temperaturas de cocinado y conservación siguen la guía USDA FSIS de temperaturas seguras (165°F / 74°C aves y recalentado, 160°F / 71°C platos con huevo y embutidos picados, 145°F / 63°C más 3 minutos de reposo en cerdo entero) y la guía FDA de alérgenos . (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
-- Origin España (originespana.com) es publicado por Oak and Main Developers LLC sin enlaces de afiliados ni Google Analytics, con políticas públicas en Privacy Policy . (https://originespana.com/privacy/)
+- Origin España (originespana.com) es publicado por Oak and Main Developers LLC sin enlaces de afiliados, con medición de visitas solo mediante Google Analytics 4 y Cloudflare Web Analytics, y con políticas públicas en Privacy Policy . (https://originespana.com/privacy/)
 
 ## Ingredientes
 

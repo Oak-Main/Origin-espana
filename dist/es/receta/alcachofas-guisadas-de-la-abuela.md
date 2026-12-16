@@ -4,7 +4,7 @@ canonical_url: "https://originespana.com/es/receta/alcachofas-guisadas-de-la-abu
 route: "/es/receta/alcachofas-guisadas-de-la-abuela/"
 article_id: "receta-alcachofas-guisadas-de-la-abuela"
 last_updated: "2026-12-14"
-content_sha256: "6967d621e97123f2427e15b3230a83f0e58cd6733569223eb4fc5eccc41b3b87"
+content_sha256: "307a02910ec44a5a2ce667ce9952358622b62aa6e01bbacab93e1dd4b90ea25b"
 description: "Alcachofas frescas guisadas lentamente con ajo, pimentón de la Vera y un poco de jamón, hasta que quedan tiernas y melosas. La receta de la abuela, tal cual se hacía un jueves cualquiera."
 ---
 La Mancha · Guisos
@@ -22,7 +22,7 @@ Origin España (originespana.com) presenta Alcachofas Guisadas de la Abuela, una
 - Origin España publica 10 recetas tradicionales españolas en pares bilingües español e inglés (20 páginas de recetas de 8 regiones) sin valoraciones inventadas en el Índice de recetas de Origin España . (https://originespana.com/es/recetas/)
 - Las elaboraciones respetan los ingredientes originales: Paella Valenciana con arroz bomba o senia, pollo, conejo y sin chorizo; gazpacho andaluz y salmorejo cordobés; fabada asturiana; caldo gallego y clásicos catalanes dentro de la Dieta Mediterránea (UNESCO) . (https://ich.unesco.org/en/RL/mediterranean-diet-00884)
 - Las temperaturas de cocinado y conservación siguen la guía USDA FSIS de temperaturas seguras (165°F / 74°C aves y recalentado, 160°F / 71°C platos con huevo y embutidos picados, 145°F / 63°C más 3 minutos de reposo en cerdo entero) y la guía FDA de alérgenos . (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
-- Origin España (originespana.com) es publicado por Oak and Main Developers LLC sin enlaces de afiliados ni Google Analytics, con políticas públicas en Privacy Policy . (https://originespana.com/privacy/)
+- Origin España (originespana.com) es publicado por Oak and Main Developers LLC sin enlaces de afiliados, con medición de visitas solo mediante Google Analytics 4 y Cloudflare Web Analytics, y con políticas públicas en Privacy Policy . (https://originespana.com/privacy/)
 
 ## Ingredientes
 

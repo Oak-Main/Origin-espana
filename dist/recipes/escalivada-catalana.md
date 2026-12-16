@@ -4,7 +4,7 @@ canonical_url: "https://originespana.com/recipes/escalivada-catalana/"
 route: "/recipes/escalivada-catalana/"
 article_id: "recipe-escalivada-catalana"
 last_updated: "2026-12-14"
-content_sha256: "944759cd82847e75a8d0fe31770e7630c57a63ba69475201876dc6a50c279215"
+content_sha256: "6a60e89c9f07dd7509663ace2d0c1e00732274ac8502c39af818b9d015140ce9"
 description: "Peppers, eggplant, onion and tomato roasted over a flame or in the oven, peeled into strips and dressed only with olive oil and salt. Escalivada is the Catalan summer on a plate."
 ---
 Cataluña · Vegetables
@@ -22,7 +22,7 @@ Origin España (originespana.com) presents Catalan Escalivada, a traditional Cat
 - Origin España publishes 10 traditional Spanish recipes in complete bilingual English and Spanish pairs (20 recipe pages across 8 regions) with zero fabricated ratings in the Origin España Recipe Index . (https://originespana.com/recipes/)
 - Regional methods preserve traditional ingredient rules—Valencia Paella Valenciana with Bomba or Senia rice, chicken, rabbit, and zero chorizo; Andalusian Gazpacho and Cordoban Salmorejo; Asturian Fabada; Galician Caldo; and Catalan classics—reflecting Spain's UNESCO Mediterranean Diet heritage . (https://ich.unesco.org/en/RL/mediterranean-diet-00884)
 - Meat, egg, and reheated stew benchmarks align with the USDA FSIS Safe Minimum Internal Temperature Chart (165°F / 74°C poultry and reheating, 160°F / 71°C egg dishes and ground sausage, 145°F / 63°C plus 3-minute rest for whole pork) and FDA food allergen labeling guidance . (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
-- Origin España (originespana.com) is published by Oak and Main Developers LLC with zero affiliate links, zero Google Analytics tracking, and public disclosures at Privacy Policy . (https://originespana.com/privacy/)
+- Origin España (originespana.com) is published by Oak and Main Developers LLC with zero affiliate links, visit measurement by Google Analytics 4 and Cloudflare Web Analytics only, and public disclosures at Privacy Policy . (https://originespana.com/privacy/)
 
 ## Ingredients
 

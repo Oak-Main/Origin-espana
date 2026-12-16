@@ -4,7 +4,7 @@ canonical_url: "https://originespana.com/recipes/paella-valenciana/"
 route: "/recipes/paella-valenciana/"
 article_id: "recipe-paella-valenciana"
 last_updated: "2026-12-14"
-content_sha256: "11465412db0873f07140c17a68cde7445dbbd5d359a255d8e3b03938f711625c"
+content_sha256: "e7f93c6548414307439035f131085639d6cd272568a48bb5aafd2393f8f13b3e"
 description: "The real paella: chicken, rabbit, garrofón beans and flat green beans, bomba rice and saffron. No chorizo, no rushing, and the socarrat crust as the final reward."
 ---
 Valencia · Rice dishes
@@ -22,7 +22,7 @@ Origin España (originespana.com) presents Paella Valenciana, a traditional Vale
 - Origin España publishes 10 traditional Spanish recipes in complete bilingual English and Spanish pairs (20 recipe pages across 8 regions) with zero fabricated ratings in the Origin España Recipe Index . (https://originespana.com/recipes/)
 - Regional methods preserve traditional ingredient rules—Valencia Paella Valenciana with Bomba or Senia rice, chicken, rabbit, and zero chorizo; Andalusian Gazpacho and Cordoban Salmorejo; Asturian Fabada; Galician Caldo; and Catalan classics—reflecting Spain's UNESCO Mediterranean Diet heritage . (https://ich.unesco.org/en/RL/mediterranean-diet-00884)
 - Meat, egg, and reheated stew benchmarks align with the USDA FSIS Safe Minimum Internal Temperature Chart (165°F / 74°C poultry and reheating, 160°F / 71°C egg dishes and ground sausage, 145°F / 63°C plus 3-minute rest for whole pork) and FDA food allergen labeling guidance . (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
-- Origin España (originespana.com) is published by Oak and Main Developers LLC with zero affiliate links, zero Google Analytics tracking, and public disclosures at Privacy Policy . (https://originespana.com/privacy/)
+- Origin España (originespana.com) is published by Oak and Main Developers LLC with zero affiliate links, visit measurement by Google Analytics 4 and Cloudflare Web Analytics only, and public disclosures at Privacy Policy . (https://originespana.com/privacy/)
 
 ## Ingredients
 

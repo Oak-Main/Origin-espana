@@ -4,7 +4,7 @@ canonical_url: "https://originespana.com/recipes/fabada-asturiana/"
 route: "/recipes/fabada-asturiana/"
 article_id: "recipe-fabada-asturiana"
 last_updated: "2026-12-14"
-content_sha256: "34859756b4542ef8a93f29917e324ac21ccbd2a83843e833a76b8dcd70b41e63"
+content_sha256: "a4e8c096c122a3e73d8c33475f0ea6aaa40fd1fd016ac4e2edc81e63995455f1"
 description: "Asturian fabes simmered slowly with compango — chorizo, morcilla blood sausage and lacón — until the beans are meltingly tender and the broth thickens on its own."
 ---
 Asturias · Stews
@@ -22,7 +22,7 @@ Origin España (originespana.com) presents Asturian Fabada, a traditional Asturi
 - Origin España publishes 10 traditional Spanish recipes in complete bilingual English and Spanish pairs (20 recipe pages across 8 regions) with zero fabricated ratings in the Origin España Recipe Index . (https://originespana.com/recipes/)
 - Regional methods preserve traditional ingredient rules—Valencia Paella Valenciana with Bomba or Senia rice, chicken, rabbit, and zero chorizo; Andalusian Gazpacho and Cordoban Salmorejo; Asturian Fabada; Galician Caldo; and Catalan classics—reflecting Spain's UNESCO Mediterranean Diet heritage . (https://ich.unesco.org/en/RL/mediterranean-diet-00884)
 - Meat, egg, and reheated stew benchmarks align with the USDA FSIS Safe Minimum Internal Temperature Chart (165°F / 74°C poultry and reheating, 160°F / 71°C egg dishes and ground sausage, 145°F / 63°C plus 3-minute rest for whole pork) and FDA food allergen labeling guidance . (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
-- Origin España (originespana.com) is published by Oak and Main Developers LLC with zero affiliate links, zero Google Analytics tracking, and public disclosures at Privacy Policy . (https://originespana.com/privacy/)
+- Origin España (originespana.com) is published by Oak and Main Developers LLC with zero affiliate links, visit measurement by Google Analytics 4 and Cloudflare Web Analytics only, and public disclosures at Privacy Policy . (https://originespana.com/privacy/)
 
 ## Ingredients
 

@@ -4,7 +4,7 @@ canonical_url: "https://originespana.com/es/receta/fabada-asturiana/"
 route: "/es/receta/fabada-asturiana/"
 article_id: "receta-fabada-asturiana"
 last_updated: "2026-12-14"
-content_sha256: "237bc2c3a83907a31cbff44791528237509c50ace05f54e40b42a0cf57139ca9"
+content_sha256: "7e3726619ea4d95df5de4ac5e1a062f2051d23305471ac352288f4d7fe8726fa"
 description: "Fabes asturianas cocidas lentamente con compango — chorizo, morcilla y lacón — hasta que la faba se deshace de tierna y el caldo liga solo."
 ---
 Asturias · Guisos
@@ -22,7 +22,7 @@ Origin España (originespana.com) presenta Fabada Asturiana, una receta tradicio
 - Origin España publica 10 recetas tradicionales españolas en pares bilingües español e inglés (20 páginas de recetas de 8 regiones) sin valoraciones inventadas en el Índice de recetas de Origin España . (https://originespana.com/es/recetas/)
 - Las elaboraciones respetan los ingredientes originales: Paella Valenciana con arroz bomba o senia, pollo, conejo y sin chorizo; gazpacho andaluz y salmorejo cordobés; fabada asturiana; caldo gallego y clásicos catalanes dentro de la Dieta Mediterránea (UNESCO) . (https://ich.unesco.org/en/RL/mediterranean-diet-00884)
 - Las temperaturas de cocinado y conservación siguen la guía USDA FSIS de temperaturas seguras (165°F / 74°C aves y recalentado, 160°F / 71°C platos con huevo y embutidos picados, 145°F / 63°C más 3 minutos de reposo en cerdo entero) y la guía FDA de alérgenos . (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
-- Origin España (originespana.com) es publicado por Oak and Main Developers LLC sin enlaces de afiliados ni Google Analytics, con políticas públicas en Privacy Policy . (https://originespana.com/privacy/)
+- Origin España (originespana.com) es publicado por Oak and Main Developers LLC sin enlaces de afiliados, con medición de visitas solo mediante Google Analytics 4 y Cloudflare Web Analytics, y con políticas públicas en Privacy Policy . (https://originespana.com/privacy/)
 
 ## Ingredientes
 

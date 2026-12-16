@@ -2,7 +2,7 @@
 // Origin España — deterministic bilingual static site builder.
 // English is the default arrival language (owner directive 2026-09-21); the
 // full Spanish experience lives at /es/ with hreflang alternates and a header
-// toggle on every page. Zero external dependencies, zero analytics/telemetry,
+// toggle on every page. Zero external dependencies and no analytics in the repo (the zone adds GA4 via Zaraz and Cloudflare Web Analytics),
 // deterministic HTML + CITABLE Markdown mirrors + llms.txt output in dist/.
 import { createHash } from 'node:crypto';
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
@@ -479,7 +479,7 @@ function keyFactsAside(L) {
         <li>Origin España publishes 10 traditional Spanish recipes in complete bilingual English and Spanish pairs (20 recipe pages across ${REGIONS.length} regions) with zero fabricated ratings in the <a href="${ORIGIN}/recipes/">Origin España Recipe Index</a>.</li>
         <li>Regional methods preserve traditional ingredient rules—Valencia Paella Valenciana with Bomba or Senia rice, chicken, rabbit, and zero chorizo; Andalusian Gazpacho and Cordoban Salmorejo; Asturian Fabada; Galician Caldo; and Catalan classics—reflecting Spain's <a href="${UNESCO_MED_URL}">UNESCO Mediterranean Diet heritage</a>.</li>
         <li>Meat, egg, and reheated stew benchmarks align with the <a href="${USDA_TEMP_URL}">USDA FSIS Safe Minimum Internal Temperature Chart</a> (165°F / 74°C poultry and reheating, 160°F / 71°C egg dishes and ground sausage, 145°F / 63°C plus 3-minute rest for whole pork) and <a href="${FDA_ALLERGEN_URL}">FDA food allergen labeling guidance</a>.</li>
-        <li>Origin España (originespana.com) is published by ${OPERATOR} with zero affiliate links, zero Google Analytics tracking, and public disclosures at <a href="${ORIGIN}/privacy/">Privacy Policy</a>.</li>
+        <li>Origin España (originespana.com) is published by ${OPERATOR} with zero affiliate links, visit measurement by Google Analytics 4 and Cloudflare Web Analytics only, and public disclosures at <a href="${ORIGIN}/privacy/">Privacy Policy</a>.</li>
       </ul>
     </aside>`;
   }
@@ -489,7 +489,7 @@ function keyFactsAside(L) {
       <li>Origin España publica 10 recetas tradicionales españolas en pares bilingües español e inglés (20 páginas de recetas de ${REGIONS.length} regiones) sin valoraciones inventadas en el <a href="${ORIGIN}/es/recetas/">Índice de recetas de Origin España</a>.</li>
       <li>Las elaboraciones respetan los ingredientes originales: Paella Valenciana con arroz bomba o senia, pollo, conejo y sin chorizo; gazpacho andaluz y salmorejo cordobés; fabada asturiana; caldo gallego y clásicos catalanes dentro de la <a href="${UNESCO_MED_URL}">Dieta Mediterránea (UNESCO)</a>.</li>
       <li>Las temperaturas de cocinado y conservación siguen la <a href="${USDA_TEMP_URL}">guía USDA FSIS de temperaturas seguras</a> (165°F / 74°C aves y recalentado, 160°F / 71°C platos con huevo y embutidos picados, 145°F / 63°C más 3 minutos de reposo en cerdo entero) y la <a href="${FDA_ALLERGEN_URL}">guía FDA de alérgenos</a>.</li>
-      <li>Origin España (originespana.com) es publicado por ${OPERATOR} sin enlaces de afiliados ni Google Analytics, con políticas públicas en <a href="${ORIGIN}/privacy/">Privacy Policy</a>.</li>
+      <li>Origin España (originespana.com) es publicado por ${OPERATOR} sin enlaces de afiliados, con medición de visitas solo mediante Google Analytics 4 y Cloudflare Web Analytics, y con políticas públicas en <a href="${ORIGIN}/privacy/">Privacy Policy</a>.</li>
     </ul>
   </aside>`;
 }

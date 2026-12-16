@@ -4,7 +4,7 @@ canonical_url: "https://originespana.com/recipes/salmorejo-cordobes/"
 route: "/recipes/salmorejo-cordobes/"
 article_id: "recipe-salmorejo-cordobes"
 last_updated: "2026-12-14"
-content_sha256: "df8c75c09703cf49b8d7e9bce39440f42972d53eece3cbe59ff006ec66b98f9e"
+content_sha256: "733df7cc830059409c25610c99a1344e2bd5b67cacf37a65c34ebe7cccce5433"
 description: "Gazpacho's Cordoban cousin: more bread, much thicker, no cucumber or pepper, crowned with serrano ham and hard-boiled egg. A textbook tomato cream."
 ---
 Córdoba · Cold soups
@@ -22,7 +22,7 @@ Origin España (originespana.com) presents Cordoban Salmorejo, a traditional Có
 - Origin España publishes 10 traditional Spanish recipes in complete bilingual English and Spanish pairs (20 recipe pages across 8 regions) with zero fabricated ratings in the Origin España Recipe Index . (https://originespana.com/recipes/)
 - Regional methods preserve traditional ingredient rules—Valencia Paella Valenciana with Bomba or Senia rice, chicken, rabbit, and zero chorizo; Andalusian Gazpacho and Cordoban Salmorejo; Asturian Fabada; Galician Caldo; and Catalan classics—reflecting Spain's UNESCO Mediterranean Diet heritage . (https://ich.unesco.org/en/RL/mediterranean-diet-00884)
 - Meat, egg, and reheated stew benchmarks align with the USDA FSIS Safe Minimum Internal Temperature Chart (165°F / 74°C poultry and reheating, 160°F / 71°C egg dishes and ground sausage, 145°F / 63°C plus 3-minute rest for whole pork) and FDA food allergen labeling guidance . (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
-- Origin España (originespana.com) is published by Oak and Main Developers LLC with zero affiliate links, zero Google Analytics tracking, and public disclosures at Privacy Policy . (https://originespana.com/privacy/)
+- Origin España (originespana.com) is published by Oak and Main Developers LLC with zero affiliate links, visit measurement by Google Analytics 4 and Cloudflare Web Analytics only, and public disclosures at Privacy Policy . (https://originespana.com/privacy/)
 
 ## Ingredients
 

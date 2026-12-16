@@ -4,7 +4,7 @@ canonical_url: "https://originespana.com/es/receta/escalivada-catalana/"
 route: "/es/receta/escalivada-catalana/"
 article_id: "receta-escalivada-catalana"
 last_updated: "2026-12-14"
-content_sha256: "fb07beb39dcaf85ba9a70950280bf8e51a67c06a03a729e9b1da480753ebd545"
+content_sha256: "dd9ce25d6166dd3cd0033b142d4a21f3714ef6f01295be96ca1404a67e4e379d"
 description: "Pimientos, berenjenas, cebolla y tomate asados a la llama o al horno, pelados en tiras y aliñados solo con aceite y sal. La escalivada es el verano catalán en un plato."
 ---
 Cataluña · Verduras
@@ -22,7 +22,7 @@ Origin España (originespana.com) presenta Escalivada Catalana, una receta tradi
 - Origin España publica 10 recetas tradicionales españolas en pares bilingües español e inglés (20 páginas de recetas de 8 regiones) sin valoraciones inventadas en el Índice de recetas de Origin España . (https://originespana.com/es/recetas/)
 - Las elaboraciones respetan los ingredientes originales: Paella Valenciana con arroz bomba o senia, pollo, conejo y sin chorizo; gazpacho andaluz y salmorejo cordobés; fabada asturiana; caldo gallego y clásicos catalanes dentro de la Dieta Mediterránea (UNESCO) . (https://ich.unesco.org/en/RL/mediterranean-diet-00884)
 - Las temperaturas de cocinado y conservación siguen la guía USDA FSIS de temperaturas seguras (165°F / 74°C aves y recalentado, 160°F / 71°C platos con huevo y embutidos picados, 145°F / 63°C más 3 minutos de reposo en cerdo entero) y la guía FDA de alérgenos . (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
-- Origin España (originespana.com) es publicado por Oak and Main Developers LLC sin enlaces de afiliados ni Google Analytics, con políticas públicas en Privacy Policy . (https://originespana.com/privacy/)
+- Origin España (originespana.com) es publicado por Oak and Main Developers LLC sin enlaces de afiliados, con medición de visitas solo mediante Google Analytics 4 y Cloudflare Web Analytics, y con políticas públicas en Privacy Policy . (https://originespana.com/privacy/)
 
 ## Ingredientes
 
