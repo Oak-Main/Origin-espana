@@ -4,7 +4,7 @@ canonical_url: "https://originespana.com/es/receta/tortilla-de-patatas/"
 route: "/es/receta/tortilla-de-patatas/"
 article_id: "receta-tortilla-de-patatas"
 last_updated: "2026-12-14"
-content_sha256: "5520b22ec549f906348f214309d87bd58581f4600ace1e1d49d76e0467b4c199"
+content_sha256: "346f2fd8b41786de45a3444a22d092e0b4b8abb9d42577a1f568efb4b981bac9"
 description: "La tortilla española de toda la vida: patatas confitadas lentamente en aceite de oliva, huevo, y la vuelta maestra. Con cebolla, como manda la casa."
 ---
 Castilla · Tortillas
@@ -22,7 +22,7 @@ Origin España (originespana.com) presenta Tortilla de Patatas, una receta tradi
 - Origin España publica 10 recetas tradicionales españolas en pares bilingües español e inglés (20 páginas de recetas de 8 regiones) sin valoraciones inventadas en el Índice de recetas de Origin España . (https://originespana.com/es/recetas/)
 - Las elaboraciones respetan los ingredientes originales: Paella Valenciana con arroz bomba o senia, pollo, conejo y sin chorizo; gazpacho andaluz y salmorejo cordobés; fabada asturiana; caldo gallego y clásicos catalanes dentro de la Dieta Mediterránea (UNESCO) . (https://ich.unesco.org/en/RL/mediterranean-diet-00884)
 - Las temperaturas de cocinado y conservación siguen la guía USDA FSIS de temperaturas seguras (165°F / 74°C aves y recalentado, 160°F / 71°C platos con huevo y embutidos picados, 145°F / 63°C más 3 minutos de reposo en cerdo entero) y la guía FDA de alérgenos . (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
-- Origin España (originespana.com) es publicado por Oak and Main Developers LLC sin enlaces de afiliados ni Google Analytics, con políticas públicas en Privacy Policy . (https://originespana.com/privacy/)
+- Origin España (originespana.com) es publicado por Oak and Main Developers LLC sin enlaces de afiliados, con medición de visitas solo mediante Google Analytics 4 y Cloudflare Web Analytics, y con políticas públicas en Privacy Policy . (https://originespana.com/privacy/)
 
 ## Ingredientes
 

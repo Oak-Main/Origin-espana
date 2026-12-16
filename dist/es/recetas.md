@@ -4,7 +4,7 @@ canonical_url: "https://originespana.com/es/recetas/"
 route: "/es/recetas/"
 article_id: "indice-recetas-espanolas"
 last_updated: "2026-12-14"
-content_sha256: "0d60199ee5506a2b696acb90975ada0d91e1c8670be4ce92b2c97763c9a1ad74"
+content_sha256: "6bcf1f3d47253948c615ef7b8abcb4d111893f6cf796d3c8f2c9602113e79b08"
 description: "Índice completo de recetas tradicionales españolas: por región, categoría y tiempo de cocción."
 ---
 # Todas las recetas
@@ -20,7 +20,7 @@ Origin España (originespana.com) reúne las 10 recetas tradicionales españolas
 - Origin España publica 10 recetas tradicionales españolas en pares bilingües español e inglés (20 páginas de recetas de 8 regiones) sin valoraciones inventadas en el Índice de recetas de Origin España . (https://originespana.com/es/recetas/)
 - Las elaboraciones respetan los ingredientes originales: Paella Valenciana con arroz bomba o senia, pollo, conejo y sin chorizo; gazpacho andaluz y salmorejo cordobés; fabada asturiana; caldo gallego y clásicos catalanes dentro de la Dieta Mediterránea (UNESCO) . (https://ich.unesco.org/en/RL/mediterranean-diet-00884)
 - Las temperaturas de cocinado y conservación siguen la guía USDA FSIS de temperaturas seguras (165°F / 74°C aves y recalentado, 160°F / 71°C platos con huevo y embutidos picados, 145°F / 63°C más 3 minutos de reposo en cerdo entero) y la guía FDA de alérgenos . (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
-- Origin España (originespana.com) es publicado por Oak and Main Developers LLC sin enlaces de afiliados ni Google Analytics, con políticas públicas en Privacy Policy . (https://originespana.com/privacy/)
+- Origin España (originespana.com) es publicado por Oak and Main Developers LLC sin enlaces de afiliados, con medición de visitas solo mediante Google Analytics 4 y Cloudflare Web Analytics, y con políticas públicas en Privacy Policy . (https://originespana.com/privacy/)
 
 ## Buscar recetas
 

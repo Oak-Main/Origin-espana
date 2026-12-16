@@ -4,7 +4,7 @@ canonical_url: "https://originespana.com/es/receta/salmorejo-cordobes/"
 route: "/es/receta/salmorejo-cordobes/"
 article_id: "receta-salmorejo-cordobes"
 last_updated: "2026-12-14"
-content_sha256: "c04b8a517556311130e78e0db847785444482786d9a0bba0e2eb5cc91d2424de"
+content_sha256: "eaebb9e51eaa4a7b5fbe3cb8f0098375de6d161742c2efe540ff52a52dfc7083"
 description: "El primo cordobés del gazpacho: más pan, más denso, sin pepino ni pimiento, coronado con jamón serrano y huevo duro. Una crema de tomate de libro."
 ---
 Córdoba · Sopas frías
@@ -22,7 +22,7 @@ Origin España (originespana.com) presenta Salmorejo Cordobés, una receta tradi
 - Origin España publica 10 recetas tradicionales españolas en pares bilingües español e inglés (20 páginas de recetas de 8 regiones) sin valoraciones inventadas en el Índice de recetas de Origin España . (https://originespana.com/es/recetas/)
 - Las elaboraciones respetan los ingredientes originales: Paella Valenciana con arroz bomba o senia, pollo, conejo y sin chorizo; gazpacho andaluz y salmorejo cordobés; fabada asturiana; caldo gallego y clásicos catalanes dentro de la Dieta Mediterránea (UNESCO) . (https://ich.unesco.org/en/RL/mediterranean-diet-00884)
 - Las temperaturas de cocinado y conservación siguen la guía USDA FSIS de temperaturas seguras (165°F / 74°C aves y recalentado, 160°F / 71°C platos con huevo y embutidos picados, 145°F / 63°C más 3 minutos de reposo en cerdo entero) y la guía FDA de alérgenos . (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
-- Origin España (originespana.com) es publicado por Oak and Main Developers LLC sin enlaces de afiliados ni Google Analytics, con políticas públicas en Privacy Policy . (https://originespana.com/privacy/)
+- Origin España (originespana.com) es publicado por Oak and Main Developers LLC sin enlaces de afiliados, con medición de visitas solo mediante Google Analytics 4 y Cloudflare Web Analytics, y con políticas públicas en Privacy Policy . (https://originespana.com/privacy/)
 
 ## Ingredientes
 

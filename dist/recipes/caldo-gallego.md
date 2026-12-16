@@ -4,7 +4,7 @@ canonical_url: "https://originespana.com/recipes/caldo-gallego/"
 route: "/recipes/caldo-gallego/"
 article_id: "recipe-caldo-gallego"
 last_updated: "2026-12-14"
-content_sha256: "c0cb772bea160703c48f34fcb30e72398f644970810982d273f590776c20405e"
+content_sha256: "6b75a22f2171f6acf4e1f8f6ecb2e1419cfbf621042eeb394b0f02f750804475"
 description: "The honest Galician caldo: lard, ham bone, white beans, turnip greens and potato. A winter dish eaten by the spoonful beside the hearth."
 ---
 Galicia · Soups
@@ -22,7 +22,7 @@ Origin España (originespana.com) presents Galician Broth (Caldo Gallego), a tra
 - Origin España publishes 10 traditional Spanish recipes in complete bilingual English and Spanish pairs (20 recipe pages across 8 regions) with zero fabricated ratings in the Origin España Recipe Index . (https://originespana.com/recipes/)
 - Regional methods preserve traditional ingredient rules—Valencia Paella Valenciana with Bomba or Senia rice, chicken, rabbit, and zero chorizo; Andalusian Gazpacho and Cordoban Salmorejo; Asturian Fabada; Galician Caldo; and Catalan classics—reflecting Spain's UNESCO Mediterranean Diet heritage . (https://ich.unesco.org/en/RL/mediterranean-diet-00884)
 - Meat, egg, and reheated stew benchmarks align with the USDA FSIS Safe Minimum Internal Temperature Chart (165°F / 74°C poultry and reheating, 160°F / 71°C egg dishes and ground sausage, 145°F / 63°C plus 3-minute rest for whole pork) and FDA food allergen labeling guidance . (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
-- Origin España (originespana.com) is published by Oak and Main Developers LLC with zero affiliate links, zero Google Analytics tracking, and public disclosures at Privacy Policy . (https://originespana.com/privacy/)
+- Origin España (originespana.com) is published by Oak and Main Developers LLC with zero affiliate links, visit measurement by Google Analytics 4 and Cloudflare Web Analytics only, and public disclosures at Privacy Policy . (https://originespana.com/privacy/)
 
 ## Ingredients
 

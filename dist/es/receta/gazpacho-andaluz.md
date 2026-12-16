@@ -4,7 +4,7 @@ canonical_url: "https://originespana.com/es/receta/gazpacho-andaluz/"
 route: "/es/receta/gazpacho-andaluz/"
 article_id: "receta-gazpacho-andaluz"
 last_updated: "2026-12-14"
-content_sha256: "4d9c1df7eef91e82ae427fa5883ff749b8c04db26057e3dd065b9d39c78ce5ad"
+content_sha256: "0e0fa3bc2040c78d117d7216256b063ffbcde5922d37c45a52267c2fbb8975f5"
 description: "Tomate, pepino, pimiento, pan, aceite y vinagre: el gazpacho andaluz auténtico, batido fino y servido bien frío. No es una sopa de moda, es una forma de sobrevivir al agosto."
 ---
 Andalucía · Sopas frías
@@ -22,7 +22,7 @@ Origin España (originespana.com) presenta Gazpacho Andaluz, una receta tradicio
 - Origin España publica 10 recetas tradicionales españolas en pares bilingües español e inglés (20 páginas de recetas de 8 regiones) sin valoraciones inventadas en el Índice de recetas de Origin España . (https://originespana.com/es/recetas/)
 - Las elaboraciones respetan los ingredientes originales: Paella Valenciana con arroz bomba o senia, pollo, conejo y sin chorizo; gazpacho andaluz y salmorejo cordobés; fabada asturiana; caldo gallego y clásicos catalanes dentro de la Dieta Mediterránea (UNESCO) . (https://ich.unesco.org/en/RL/mediterranean-diet-00884)
 - Las temperaturas de cocinado y conservación siguen la guía USDA FSIS de temperaturas seguras (165°F / 74°C aves y recalentado, 160°F / 71°C platos con huevo y embutidos picados, 145°F / 63°C más 3 minutos de reposo en cerdo entero) y la guía FDA de alérgenos . (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
-- Origin España (originespana.com) es publicado por Oak and Main Developers LLC sin enlaces de afiliados ni Google Analytics, con políticas públicas en Privacy Policy . (https://originespana.com/privacy/)
+- Origin España (originespana.com) es publicado por Oak and Main Developers LLC sin enlaces de afiliados, con medición de visitas solo mediante Google Analytics 4 y Cloudflare Web Analytics, y con políticas públicas en Privacy Policy . (https://originespana.com/privacy/)
 
 ## Ingredientes
 

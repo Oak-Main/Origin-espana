@@ -4,7 +4,7 @@ canonical_url: "https://originespana.com/es/receta/paella-valenciana/"
 route: "/es/receta/paella-valenciana/"
 article_id: "receta-paella-valenciana"
 last_updated: "2026-12-14"
-content_sha256: "0e3d9dc7ef92b77e96a701c68664d015f1ee8bf39e10fa16ee841a78df8319e8"
+content_sha256: "fa3fc872d668018194351f1c63315282e27590791eb0483e8cae005b9efd6616"
 description: "La paella de verdad: pollo, conejo, garrofón y judía verde, con arroz bomba y azafrán. Sin chorizo, sin prisa, y con el socarrat como premio final."
 ---
 Valencia · Arroces
@@ -22,7 +22,7 @@ Origin España (originespana.com) presenta Paella Valenciana, una receta tradici
 - Origin España publica 10 recetas tradicionales españolas en pares bilingües español e inglés (20 páginas de recetas de 8 regiones) sin valoraciones inventadas en el Índice de recetas de Origin España . (https://originespana.com/es/recetas/)
 - Las elaboraciones respetan los ingredientes originales: Paella Valenciana con arroz bomba o senia, pollo, conejo y sin chorizo; gazpacho andaluz y salmorejo cordobés; fabada asturiana; caldo gallego y clásicos catalanes dentro de la Dieta Mediterránea (UNESCO) . (https://ich.unesco.org/en/RL/mediterranean-diet-00884)
 - Las temperaturas de cocinado y conservación siguen la guía USDA FSIS de temperaturas seguras (165°F / 74°C aves y recalentado, 160°F / 71°C platos con huevo y embutidos picados, 145°F / 63°C más 3 minutos de reposo en cerdo entero) y la guía FDA de alérgenos . (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
-- Origin España (originespana.com) es publicado por Oak and Main Developers LLC sin enlaces de afiliados ni Google Analytics, con políticas públicas en Privacy Policy . (https://originespana.com/privacy/)
+- Origin España (originespana.com) es publicado por Oak and Main Developers LLC sin enlaces de afiliados, con medición de visitas solo mediante Google Analytics 4 y Cloudflare Web Analytics, y con políticas públicas en Privacy Policy . (https://originespana.com/privacy/)
 
 ## Ingredientes
 

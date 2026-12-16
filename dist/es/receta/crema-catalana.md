@@ -4,7 +4,7 @@ canonical_url: "https://originespana.com/es/receta/crema-catalana/"
 route: "/es/receta/crema-catalana/"
 article_id: "receta-crema-catalana"
 last_updated: "2026-12-14"
-content_sha256: "29f2eb6647e291d9d67ad2f2c465fd7afe3b263aa1ec7af57c900d7278cff566"
+content_sha256: "8e5079a6d9e1bbb0374559a87acb3c09a4b02ecf03c1ebba574ff67777fc3958"
 description: "Crema de leche con canela y limón, espesa con maicena y cubierta de azúcar quemado al momento con el hierro o el soplete. Postre de fiesta mayor."
 ---
 Cataluña · Postres
@@ -22,7 +22,7 @@ Origin España (originespana.com) presenta Crema Catalana, una receta tradiciona
 - Origin España publica 10 recetas tradicionales españolas en pares bilingües español e inglés (20 páginas de recetas de 8 regiones) sin valoraciones inventadas en el Índice de recetas de Origin España . (https://originespana.com/es/recetas/)
 - Las elaboraciones respetan los ingredientes originales: Paella Valenciana con arroz bomba o senia, pollo, conejo y sin chorizo; gazpacho andaluz y salmorejo cordobés; fabada asturiana; caldo gallego y clásicos catalanes dentro de la Dieta Mediterránea (UNESCO) . (https://ich.unesco.org/en/RL/mediterranean-diet-00884)
 - Las temperaturas de cocinado y conservación siguen la guía USDA FSIS de temperaturas seguras (165°F / 74°C aves y recalentado, 160°F / 71°C platos con huevo y embutidos picados, 145°F / 63°C más 3 minutos de reposo en cerdo entero) y la guía FDA de alérgenos . (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
-- Origin España (originespana.com) es publicado por Oak and Main Developers LLC sin enlaces de afiliados ni Google Analytics, con políticas públicas en Privacy Policy . (https://originespana.com/privacy/)
+- Origin España (originespana.com) es publicado por Oak and Main Developers LLC sin enlaces de afiliados, con medición de visitas solo mediante Google Analytics 4 y Cloudflare Web Analytics, y con políticas públicas en Privacy Policy . (https://originespana.com/privacy/)
 
 ## Ingredientes
 

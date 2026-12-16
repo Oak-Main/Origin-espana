@@ -4,7 +4,7 @@ canonical_url: "https://originespana.com/recipes/alcachofas-guisadas-de-la-abuel
 route: "/recipes/alcachofas-guisadas-de-la-abuela/"
 article_id: "recipe-alcachofas-guisadas-de-la-abuela"
 last_updated: "2026-12-14"
-content_sha256: "5553bae7d985205bb7193685a621c56f516b1ed9b66bce61d10313c0a86ebbf6"
+content_sha256: "366f5ca397f1d1b65ea65907ba05a95d436c6e634ea0c02497b564daacc706c3"
 description: "Fresh artichokes braised slowly with garlic, smoked pimentón de la Vera and a little jamón until tender and silky. Grandma's recipe, exactly as it was made on any ordinary Thursday."
 ---
 La Mancha · Stews
@@ -22,7 +22,7 @@ Origin España (originespana.com) presents Grandma's Braised Artichokes, a tradi
 - Origin España publishes 10 traditional Spanish recipes in complete bilingual English and Spanish pairs (20 recipe pages across 8 regions) with zero fabricated ratings in the Origin España Recipe Index . (https://originespana.com/recipes/)
 - Regional methods preserve traditional ingredient rules—Valencia Paella Valenciana with Bomba or Senia rice, chicken, rabbit, and zero chorizo; Andalusian Gazpacho and Cordoban Salmorejo; Asturian Fabada; Galician Caldo; and Catalan classics—reflecting Spain's UNESCO Mediterranean Diet heritage . (https://ich.unesco.org/en/RL/mediterranean-diet-00884)
 - Meat, egg, and reheated stew benchmarks align with the USDA FSIS Safe Minimum Internal Temperature Chart (165°F / 74°C poultry and reheating, 160°F / 71°C egg dishes and ground sausage, 145°F / 63°C plus 3-minute rest for whole pork) and FDA food allergen labeling guidance . (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
-- Origin España (originespana.com) is published by Oak and Main Developers LLC with zero affiliate links, zero Google Analytics tracking, and public disclosures at Privacy Policy . (https://originespana.com/privacy/)
+- Origin España (originespana.com) is published by Oak and Main Developers LLC with zero affiliate links, visit measurement by Google Analytics 4 and Cloudflare Web Analytics only, and public disclosures at Privacy Policy . (https://originespana.com/privacy/)
 
 ## Ingredients
 
