@@ -17,6 +17,8 @@ jobs:
         run: python3 scripts/test-verify-sitemap.py
       - name: Build
         run: node build.mjs
+      - name: Verify Recipe JSON-LD on every recipe page
+        run: node scripts/verify-recipe-jsonld.mjs
       - name: Verify output contract
         run: |
           node --input-type=module -e "
