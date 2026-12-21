@@ -30,7 +30,6 @@ const decode = (html) => html
   .replace(/&#(\d+);/g, (_, dec) => String.fromCodePoint(Number(dec)))
   .replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&amp;/g, '&');
 const squash = (value) => decode(value).replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
-const visibleText = (html) => squash(html.replace(/<script\b[\s\S]*?<\/script>/g, ' ').replace(/<style\b[\s\S]*?<\/style>/g, ' '));
 const nodesOf = (blocks) => blocks.flatMap((block) => (Array.isArray(block?.['@graph']) ? block['@graph'] : [block]));
 const toMinutes = (iso) => {
   const m = /^P(?:(\d+)D)?(?:T(?:(\d+)H)?(?:(\d+)M)?)?$/.exec(String(iso));
