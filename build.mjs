@@ -345,7 +345,7 @@ const T = {
     regions: 'Regions', ingredients: 'Ingredients', method: 'Method', grandma: "Grandma's note",
     prep: 'Prep', cook: 'Cook', total: 'Total', servings: 'servings', hours: 'h',
     search: 'Search recipes', searchNav: 'Search',
-    searchBody: 'Filter all 10 published traditional Spanish recipes locally in your browser by keyword, region, or category — zero tracking and zero personal data transmitted.',
+    searchBody: 'Filter all 10 published traditional Spanish recipes locally in your browser by keyword, region, or category. Your search text stays in your browser.',
     goIndex: 'Go to the index →',
     nf: '404 — This page got burnt',
     nfBody: 'Like a clove of garlic left too long on the fire. Head back to the home page or the recipe index.',
@@ -363,7 +363,7 @@ const T = {
     regions: 'Regiones', ingredients: 'Ingredientes', method: 'Elaboración', grandma: 'Nota de la abuela',
     prep: 'Preparación', cook: 'Cocción', total: 'Total', servings: 'raciones', hours: ' h',
     search: 'Buscar recetas', searchNav: 'Buscar',
-    searchBody: 'Filtra las 10 recetas tradicionales españolas publicadas directamente en tu navegador por ingrediente, región o categoría, sin rastreo ni envío de datos personales.',
+    searchBody: 'Filtra las 10 recetas tradicionales españolas publicadas directamente en tu navegador por ingrediente, región o categoría. El texto de tu búsqueda se queda en tu navegador.',
     goIndex: 'Ir al índice →',
     nf: '404 — Esta página se nos ha quemado',
     nfBody: 'Como un ajo pasado de fuego. Vuelve al inicio o al índice de recetas.',
@@ -646,7 +646,7 @@ function recipeSearchWidget(L, targetGridId) {
   }));
   const formTitle = isEn
     ? 'Search and filter Origin Espana traditional Spanish regional recipes locally by keyword, Spanish region, or dish category without transmitting personal data.'
-    : 'Busca y filtra las 10 recetas tradicionales espanolas de Origin Espana localmente por palabra clave, region o categoria sin enviar datos personales.';
+    : 'Busca y filtra las 10 recetas tradicionales espanolas de Origin Espana localmente por palabra clave, region o categoria.';
 
   return `<form id="recipe-search-form" class="aeo-search-form" role="search" toolname="search_spanish_regional_recipes" tooldescription="${esc(formTitle)}">
     <div class="aeo-field">
@@ -929,8 +929,8 @@ function listPage(L) {
   };
 
   const bluf = isEn
-    ? `Origin España (originespana.com) indexes all ${es.length} published traditional Spanish recipes in complete bilingual English and Spanish pairs across ${REGIONS.length} regions—Valencia, Andalucía, Córdoba, Asturias, Galicia, Cataluña, La Mancha, and Castilla—paired with regional pantry rules, USDA FSIS safe minimum internal temperatures, and a zero-tracking local recipe filter.`
-    : `Origin España (originespana.com) reúne las ${es.length} recetas tradicionales españolas publicadas en pares bilingües español e inglés de ${REGIONS.length} regiones —Valencia, Andalucía, Córdoba, Asturias, Galicia, Cataluña, La Mancha y Castilla— junto a reglas de despensa regional, temperaturas seguras USDA FSIS y un filtro local sin rastreo.`;
+    ? `Origin España (originespana.com) indexes all ${es.length} published traditional Spanish recipes in complete bilingual English and Spanish pairs across ${REGIONS.length} regions—Valencia, Andalucía, Córdoba, Asturias, Galicia, Cataluña, La Mancha, and Castilla—paired with regional pantry rules, USDA FSIS safe minimum internal temperatures, and a recipe filter that runs in your browser.`
+    : `Origin España (originespana.com) reúne las ${es.length} recetas tradicionales españolas publicadas en pares bilingües español e inglés de ${REGIONS.length} regiones —Valencia, Andalucía, Córdoba, Asturias, Galicia, Cataluña, La Mancha y Castilla— junto a reglas de despensa regional, temperaturas seguras USDA FSIS y un filtro de recetas que funciona en tu navegador.`;
 
   const catalogLead = isEn
     ? `Browse every published dish in the Origin España collection below or narrow the list locally by keyword, Spanish region, or course category. Each recipe card links to full metric ingredients, numbered stovetop or oven steps, advance soaking or chilling notes, and synchronized bilingual Spanish and English editions.`
@@ -981,8 +981,8 @@ function searchPage(L) {
   const path = routes[L.lang].search;
   const altPath = routes[alt[L.lang]].search;
   const bluf = isEn
-    ? `Origin España (originespana.com) provides a strictly browser-local search across all ${es.length} published traditional Spanish recipes from ${REGIONS.length} regions—filter by keyword, region, or category with zero network requests, zero personal data, and instant links to full EN and ES guides.`
-    : `Origin España (originespana.com) ofrece un buscador estrictamente local en tu navegador sobre las ${es.length} recetas tradicionales españolas de ${REGIONS.length} regiones: filtra por ingrediente, región o categoría sin peticiones externas ni datos personales.`;
+    ? `Origin España (originespana.com) provides a strictly browser-local search across all ${es.length} published traditional Spanish recipes from ${REGIONS.length} regions—filter by keyword, region, or category without sending your search text anywhere, and with instant links to full EN and ES guides.`
+    : `Origin España (originespana.com) ofrece un buscador estrictamente local en tu navegador sobre las ${es.length} recetas tradicionales españolas de ${REGIONS.length} regiones: filtra por ingrediente, región o categoría sin enviar el texto de tu búsqueda.`;
 
   return `${head(L, {
     title: `${L.search} | Origin España`,

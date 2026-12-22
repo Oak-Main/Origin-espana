@@ -4,7 +4,7 @@ canonical_url: "https://originespana.com/recipes/"
 route: "/recipes/"
 article_id: "spanish-recipes-index"
 last_updated: "2026-12-14"
-content_sha256: "734bbc1e581caab2a852ef2d9368fea672c73bca6315f7db8be72e743270d36b"
+content_sha256: "1d18d7c3bfcba544b17a9e899f509529a8361549038ac7190288fceab36bd1a0"
 description: "Complete index of traditional Spanish recipes: by region, category and cooking time."
 ---
 # All recipes
@@ -13,7 +13,7 @@ description: "Complete index of traditional Spanish recipes: by region, category
 
 Last updated: 2026-12-14 — Bilingual 10-recipe Spanish archive verified with USDA FSIS internal temperatures and FDA allergen checks; zero fabricated star ratings or unverified nutrition estimates.
 
-Origin España (originespana.com) indexes all 10 published traditional Spanish recipes in complete bilingual English and Spanish pairs across 8 regions—Valencia, Andalucía, Córdoba, Asturias, Galicia, Cataluña, La Mancha, and Castilla—paired with regional pantry rules, USDA FSIS safe minimum internal temperatures, and a zero-tracking local recipe filter.
+Origin España (originespana.com) indexes all 10 published traditional Spanish recipes in complete bilingual English and Spanish pairs across 8 regions—Valencia, Andalucía, Córdoba, Asturias, Galicia, Cataluña, La Mancha, and Castilla—paired with regional pantry rules, USDA FSIS safe minimum internal temperatures, and a recipe filter that runs in your browser.
 
 ### Key facts
 
