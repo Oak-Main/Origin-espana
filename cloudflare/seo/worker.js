@@ -22,6 +22,27 @@ const LIVE_SLUGS = new Set([
   'caldo-gallego', 'escalivada-catalana', 'crema-catalana',
 ]);
 
+// Old short or duplicate slugs whose dish is still published under another slug.
+const RENAMED_SLUGS = new Map([
+  ['alcachofas-guisadas', 'alcachofas-guisadas-de-la-abuela'],
+  ['crema-catalana-2', 'crema-catalana'],
+  ['salmorejo', 'salmorejo-cordobes'],
+]);
+
+// Old Spanish section pages that Google still lists as 404 and that have a live equivalent.
+// Pages with no equivalent (/estandares, /sobre-nosotros, /contacto, /regiones/*) stay 404.
+const LEGACY_PAGES = new Map([
+  ['/recetas', '/es/recetas/'],
+  ['/privacidad', '/privacy/'],
+  ['/cookies', '/privacy/'],
+  ['/aviso-legal', '/terms/'],
+]);
+
+function legacyPage(cleanPath) {
+  if (/^\/recetas\/[^/]+$/.test(cleanPath)) return '/es/recetas/';
+  return LEGACY_PAGES.get(cleanPath) || null;
+}
+
 const SEO_OVERRIDES = {
   '/es/receta/paella-valenciana/': {
     title: 'Paella Valenciana — Receta Tradicional (Arroz, Pollo y Conejo)',
@@ -217,9 +238,13 @@ export default {
     // 2) Dead /receta/* URLs from the pre-rebuild site: 301 to live equivalents.
     const m = p.match(/^\/receta\/([^/]+)\/?$/);
     if (m) {
-      const slug = m[1];
+      const slug = RENAMED_SLUGS.get(m[1]) || m[1];
       const dest = LIVE_SLUGS.has(slug) ? '/recipes/' + slug + '/' : '/recipes/';
       return Response.redirect(new URL(dest, url.origin).toString(), 301);
+    }
+    const legacyDest = legacyPage(cleanPath);
+    if (legacyDest) {
+      return Response.redirect(new URL(legacyDest, url.origin).toString(), 301);
     }
 
     const isRead = request.method === 'GET' || request.method === 'HEAD';

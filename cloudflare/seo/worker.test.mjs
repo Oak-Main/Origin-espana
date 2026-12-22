@@ -61,6 +61,23 @@ test('Legacy /receta/* 301 redirects preserved for live and retired slugs', asyn
   assert.equal(deadRes.headers.get('location'), 'https://originespana.com/recipes/');
 });
 
+test('Old Spanish addresses with a live equivalent redirect once', async () => {
+  for (const [from, to] of [
+    ['/receta/salmorejo', '/recipes/salmorejo-cordobes/'],
+    ['/receta/crema-catalana-2', '/recipes/crema-catalana/'],
+    ['/receta/alcachofas-guisadas/', '/recipes/alcachofas-guisadas-de-la-abuela/'],
+    ['/recetas', '/es/recetas/'],
+    ['/recetas/postres', '/es/recetas/'],
+    ['/privacidad', '/privacy/'],
+    ['/cookies/', '/privacy/'],
+    ['/aviso-legal', '/terms/'],
+  ]) {
+    const res = await worker.fetch(new Request('https://originespana.com' + from), { AEO_MD_KV: SAMPLE_KV });
+    assert.equal(res.status, 301, from);
+    assert.equal(res.headers.get('location'), 'https://originespana.com' + to);
+  }
+});
+
 test('Strict Zero-Telemetry Mode: /_aeo/attribution returns 405 with no-store and noindex', async () => {
   for (const method of ['POST', 'GET', 'OPTIONS', 'HEAD']) {
     const res = await worker.fetch(
