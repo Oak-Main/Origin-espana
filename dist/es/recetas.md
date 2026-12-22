@@ -4,7 +4,7 @@ canonical_url: "https://originespana.com/es/recetas/"
 route: "/es/recetas/"
 article_id: "indice-recetas-espanolas"
 last_updated: "2026-12-14"
-content_sha256: "6bcf1f3d47253948c615ef7b8abcb4d111893f6cf796d3c8f2c9602113e79b08"
+content_sha256: "5efe9d8fb23946cbeb8b8586c5a2ac207ea3bb71c0fc3835ee060f92833329b9"
 description: "Índice completo de recetas tradicionales españolas: por región, categoría y tiempo de cocción."
 ---
 # Todas las recetas
@@ -13,7 +13,7 @@ description: "Índice completo de recetas tradicionales españolas: por región,
 
 Última actualización (Last updated: 2026-12-14) — Archivo bilingüe de 10 recetas españolas verificado con temperaturas internas USDA FSIS y alérgenos FDA; sin puntuaciones inventadas ni nutrición estimada.
 
-Origin España (originespana.com) reúne las 10 recetas tradicionales españolas publicadas en pares bilingües español e inglés de 8 regiones —Valencia, Andalucía, Córdoba, Asturias, Galicia, Cataluña, La Mancha y Castilla— junto a reglas de despensa regional, temperaturas seguras USDA FSIS y un filtro local sin rastreo.
+Origin España (originespana.com) reúne las 10 recetas tradicionales españolas publicadas en pares bilingües español e inglés de 8 regiones —Valencia, Andalucía, Córdoba, Asturias, Galicia, Cataluña, La Mancha y Castilla— junto a reglas de despensa regional, temperaturas seguras USDA FSIS y un filtro de recetas que funciona en tu navegador.
 
 ### Datos clave
 
