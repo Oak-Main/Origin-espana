@@ -6,9 +6,10 @@
 - **Legal Kit (`scripts/legal-build.mjs`):** Fails closed if any `{{TOKEN}}` in `legal/legal.config.json` is unresolved. Preserve `legal/legal.config.json` and `legal/templates/*`.
 - **Cloudflare Zone Worker (`cloudflare/seo/worker.js` + `cloudflare/seo/wrangler.toml`):** Worker `originespana-seo` on `originespana.com/*` preserves legacy `/receta/*` 301 redirects and `SEO_OVERRIDES` (with EN override on `/recipes/paella-valenciana/` and ES override on `/es/receta/paella-valenciana/`), serves Agent Experience (AX) Markdown mirrors (`/llms.txt`, `/*.md`, `/aeo/*.md`) and RFC 9110 `Accept: text/markdown` negotiation from `AEO_MD_KV`, appends `Link` alternate Markdown and `Vary: Accept` headers on mirrored HTML responses, and disables `/_aeo/attribution` with HTTP `405`.
 
-## Privacy & Strict Zero-Telemetry Mode
+## Privacy: analytics and ads allowed, always named
+- **Analytics and ads allowed (Kevyn, Dec 22 2026):** the site may run analytics now and ads once it qualifies for an ad network. Name every tool on the privacy page the day it is turned on, and never write that the site runs no analytics, no tracking or no cookies. Prefer tools Cloudflare adds at the edge (Web Analytics, Zaraz) over scripts written into the build, and allow their hosts in any CSP. The rules on `/_aeo/attribution`, UTM parameters and fabricated ratings still hold.
 - `legal/legal.config.json` discloses only Cloudflare Web Analytics (`ga=False`, zero Google Analytics, zero affiliate links, zero custom D1 telemetry database).
-- NEVER add GA4, tracking pixels, affiliate tags, or UTM query parameters anywhere.
+- NEVER add affiliate tags or UTM query parameters anywhere.
 - `cloudflare/seo/wrangler.toml` MUST bind **ONLY `AEO_MD_KV`** (`id = "acdfe3e449874e9482758b647bac0559"`) and **ZERO `d1_databases` / ZERO `AEO_DB`**.
 - `cloudflare/seo/worker.js` MUST return HTTP `405 Method Not Allowed` (`Cache-Control: no-store`, `X-Robots-Tag: noindex`, `X-Content-Type-Options: nosniff`) on `/_aeo/attribution`.
 
