@@ -820,7 +820,7 @@ ${header(L, altPath)}
     <div><h2>${L.method}</h2><ol class="steps">${steps.map((s) => `<li><strong>${esc(s.name)}.</strong> ${esc(s.text)}</li>`).join('')}</ol>${note ? `<div class="note"><strong>${L.grandma}.</strong> ${esc(note)}</div>` : ''}</div>
   </div>
   ${recipeSafetySection(L, r)}
-${r.slug === 'tortilla-de-patatas' ? `<p><a href="https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-egg-safety">${isEn ? 'FDA egg safety guidance' : 'Guía de la FDA sobre seguridad del huevo'}</a></p>` : ''}
+${r.slug === 'tortilla-de-patatas' ? `<ul><li><a href="https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-to-know-about-egg-safety">${isEn ? 'FDA egg safety guidance' : 'FDA: seguridad del huevo (160°F, en inglés)'}</a></li>${isEn ? '' : '<li><a href="https://www.fda.gov/food/buy-store-serve-safe-food/seguridad-con-los-huevos">FDA: huevos pasteurizados (en español)</a></li>'}</ul>` : ''}
   ${faqSection(L, 'recipe-faq', isEn ? `${title} — Frequently Asked Questions` : `${title} — Preguntas frecuentes`, faqLead, faqs)}
   ${whenToUseSection(L)}
 </article>
@@ -893,8 +893,15 @@ ${header(L, altPath)}
   <section id="holiday-menu">
     <h2 class="section-title">${isEn ? 'Spanish holiday table' : 'Mesa festiva española'}</h2>
     <p class="aeo-lead">${isEn ? 'Madrid marks Preuvas on December 30 and the twelve-grape tradition on December 31; Three Kings’ Day follows on January 6. Plan a relaxed meal with our existing regional recipes. For young children, avoid whole grapes and rushed eating; offer age-appropriate pieces under supervision instead.' : 'Madrid celebra las Preuvas el 30 de diciembre y la tradición de las doce uvas el 31; el Día de Reyes llega el 6 de enero. Prepara una comida tranquila con nuestras recetas regionales. Para los niños pequeños, evita las uvas enteras y comer deprisa; ofrece trozos adecuados a su edad bajo supervisión.'}</p>
-    <p>${isEn ? 'Menu ideas:' : 'Ideas para el menú:'} <a href="${routes[L.lang].recipe('tortilla-de-patatas')}">${isEn ? 'Spanish Potato Tortilla' : 'Tortilla de Patatas'}</a> · <a href="${routes[L.lang].recipe('paella-valenciana')}">Paella Valenciana</a> · <a href="${routes[L.lang].recipe('crema-catalana')}">Crema Catalana</a>.</p>
-    <p><a href="https://www.spain.info/en/calendar/new-years-eve/">${isEn ? 'Spain tourism: New Year’s Eve' : 'Turismo de España: Nochevieja'}</a> · <a href="https://www.spain.info/en/calendar/three-kings-parade/">${isEn ? 'Three Kings’ Day' : 'Día de Reyes'}</a> · <a href="https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html">${isEn ? 'CDC choking prevention' : 'CDC: prevención de atragantamientos'}</a></p>
+    <p>${isEn ? 'Menu ideas:' : 'Ideas para el menú:'}</p>
+    <ul>
+      <li><a href="${ORIGIN}${routes[L.lang].recipe('tortilla-de-patatas')}">${isEn ? 'Spanish Potato Tortilla' : 'Tortilla de Patatas'}</a></li>
+      <li><a href="${ORIGIN}${routes[L.lang].recipe('paella-valenciana')}">Paella Valenciana</a></li>
+      <li><a href="${ORIGIN}${routes[L.lang].recipe('crema-catalana')}">Crema Catalana</a></li>
+      <li><a href="${isEn ? 'https://www.spain.info/en/calendar/new-years-eve/' : 'https://www.spain.info/es/agenda/nochevieja/'}">${isEn ? 'Spain tourism: New Year’s Eve' : 'Turismo de España: Nochevieja'}</a></li>
+      <li><a href="${isEn ? 'https://www.spain.info/en/calendar/three-kings-parade/' : 'https://www.spain.info/es/top/navidad-madrid/'}">${isEn ? 'Three Kings’ Day' : 'Día de Reyes'}</a></li>
+      <li><a href="https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html">${isEn ? 'CDC choking prevention' : 'CDC: prevención de atragantamientos (en inglés)'}</a></li>
+    </ul>
   </section>
   <section id="${isEn ? 'regions' : 'regiones'}">
     <h2 class="section-title">${L.byRegion}</h2>

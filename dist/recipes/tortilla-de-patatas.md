@@ -4,7 +4,7 @@ canonical_url: "https://originespana.com/recipes/tortilla-de-patatas/"
 route: "/recipes/tortilla-de-patatas/"
 article_id: "recipe-tortilla-de-patatas"
 last_updated: "2026-12-28"
-content_sha256: "86bd93e4cf191dec1264be9dbbcf6b63c730128d425f5f30b2dc36907e489881"
+content_sha256: "601b127bf33804be9bb64e98577f902d0e0888a95954213020b89725ed81e026"
 description: "The classic Spanish tortilla: potatoes confited slowly in olive oil, egg, and the confident flip. With onion, as this house rules."
 ---
 Castilla · Tortillas
@@ -53,7 +53,7 @@ Origin España documents Spanish Potato Tortilla from Castilla using authentic S
 | USDA FSIS Temp / Storage | The default is a center measured at 160°F (71°C). For the traditional softer, undercooked preparation, use pasteurized shell eggs or pasteurized egg products; pasteurization reduces risk but does not eliminate it. Fully cook for higher-risk diners. |
 | Allergen & Label Check | Contains eggs; naturally gluten-free and dairy-free when cooked in pure olive oil. |
 
-FDA egg safety guidance
+- FDA egg safety guidance (https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-to-know-about-egg-safety)
 
 ## Spanish Potato Tortilla — Frequently Asked Questions
 

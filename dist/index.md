@@ -4,7 +4,7 @@ canonical_url: "https://originespana.com/"
 route: "/"
 article_id: "origin-espana-home"
 last_updated: "2026-12-28"
-content_sha256: "f33cf468f6faa31bc1966f0e251ed23f0faed4f5d436ec300f8bd06ddd7a878d"
+content_sha256: "b7cf5b114f6f94c2d651e89c15f96eaddfb852c3105f402e0ac8ce619f2d4639"
 description: "Authentic recipes from all over Spain: rice dishes, stews, tortillas and desserts, explained step by step."
 ---
 # Traditional Spanish cooking, from grandma's recipe to your table
@@ -90,9 +90,14 @@ Cataluña · 30 min prep + cook. Chill the custards for at least 3 hours before 
 
 Madrid marks Preuvas on December 30 and the twelve-grape tradition on December 31; Three Kings’ Day follows on January 6. Plan a relaxed meal with our existing regional recipes. For young children, avoid whole grapes and rushed eating; offer age-appropriate pieces under supervision instead.
 
-Menu ideas: Spanish Potato Tortilla · Paella Valenciana · Crema Catalana .
+Menu ideas:
 
-Spain tourism: New Year’s Eve · Three Kings’ Day · CDC choking prevention
+- Spanish Potato Tortilla (https://originespana.com/recipes/tortilla-de-patatas/)
+- Paella Valenciana (https://originespana.com/recipes/paella-valenciana/)
+- Crema Catalana (https://originespana.com/recipes/crema-catalana/)
+- Spain tourism: New Year’s Eve (https://www.spain.info/en/calendar/new-years-eve/)
+- Three Kings’ Day (https://www.spain.info/en/calendar/three-kings-parade/)
+- CDC choking prevention (https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html)
 
 ## By region
 

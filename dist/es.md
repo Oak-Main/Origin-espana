@@ -4,7 +4,7 @@ canonical_url: "https://originespana.com/es/"
 route: "/es/"
 article_id: "origin-espana-inicio"
 last_updated: "2026-12-28"
-content_sha256: "7bc88a7f6573c3264354c9065b72068cfde7b23d0c705161feb9898bb6ef3cfe"
+content_sha256: "a31cc0d03d07a7b41159799cb5a4c023faac2062d2cc7cdd2123812653616bab"
 description: "Recetas auténticas de toda España: arroces, guisos, tortillas y postres, explicados paso a paso."
 ---
 # Cocina tradicional española, de la receta de la abuela a tu mesa
@@ -90,9 +90,14 @@ Cataluña · 30 min de preparación y cocción. Enfría la crema al menos 3 hora
 
 Madrid celebra las Preuvas el 30 de diciembre y la tradición de las doce uvas el 31; el Día de Reyes llega el 6 de enero. Prepara una comida tranquila con nuestras recetas regionales. Para los niños pequeños, evita las uvas enteras y comer deprisa; ofrece trozos adecuados a su edad bajo supervisión.
 
-Ideas para el menú: Tortilla de Patatas · Paella Valenciana · Crema Catalana .
+Ideas para el menú:
 
-Turismo de España: Nochevieja · Día de Reyes · CDC: prevención de atragantamientos
+- Tortilla de Patatas (https://originespana.com/es/receta/tortilla-de-patatas/)
+- Paella Valenciana (https://originespana.com/es/receta/paella-valenciana/)
+- Crema Catalana (https://originespana.com/es/receta/crema-catalana/)
+- Turismo de España: Nochevieja (https://www.spain.info/es/agenda/nochevieja/)
+- Día de Reyes (https://www.spain.info/es/top/navidad-madrid/)
+- CDC: prevención de atragantamientos (en inglés) (https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html)
 
 ## Por región
 

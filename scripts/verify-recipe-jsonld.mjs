@@ -191,3 +191,15 @@ else {
   const imageNote = withoutImage ? `; the required image is left out on ${withoutImage} of ${pages.length} pages because no recipe record holds one` : '';
   console.log(`PASS Recipe JSON-LD: ${pages.length} recipe pages (${es.length} recipes in English and Spanish) with one valid Recipe object each (required name equal to the visible h1, description, yield, category and cuisine, ${ingredientLines} ingredient lines and ${stepItems} HowToStep items that all equal the visible lists, every stated time equal to the page's own facts, each keyword listed once and taken only from the recipe's own title and tags with none repeating the cuisine or category, no ratings, reviews, nutrition or publish date)${imageNote}; no other page carries a Recipe object; ten deliberate breakages of a built page were each rejected.`);
 }
+
+const sources = [
+  ['index.md', ['https://www.spain.info/en/calendar/new-years-eve/', 'https://www.spain.info/en/calendar/three-kings-parade/', 'https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html', ORIGIN+'/recipes/tortilla-de-patatas/']],
+  ['es.md', ['https://www.spain.info/es/agenda/nochevieja/', 'https://www.spain.info/es/top/navidad-madrid/', 'https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html', ORIGIN+'/es/receta/tortilla-de-patatas/']],
+  ['recipes/tortilla-de-patatas.md', ['https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-to-know-about-egg-safety']],
+  ['es/receta/tortilla-de-patatas.md', ['https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-to-know-about-egg-safety', 'https://www.fda.gov/food/buy-store-serve-safe-food/seguridad-con-los-huevos']]
+];
+for (const [file, urls] of sources) {
+  const markdown = readFileSync(join(dist, file), 'utf8');
+  for (const url of urls) if (!markdown.includes(url)) throw new Error(file + ': missing source link ' + url);
+}
+console.log('PASS bilingual editorial source links in public Markdown');
