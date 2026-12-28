@@ -3,8 +3,8 @@ title: "Grandma's Braised Artichokes"
 canonical_url: "https://originespana.com/recipes/alcachofas-guisadas-de-la-abuela/"
 route: "/recipes/alcachofas-guisadas-de-la-abuela/"
 article_id: "recipe-alcachofas-guisadas-de-la-abuela"
-last_updated: "2026-12-14"
-content_sha256: "366f5ca397f1d1b65ea65907ba05a95d436c6e634ea0c02497b564daacc706c3"
+last_updated: "2026-12-28"
+content_sha256: "4dcc65c0a261897277111dd9462726105d530549fb1c369f00a31a5daa00e141"
 description: "Fresh artichokes braised slowly with garlic, smoked pimentón de la Vera and a little jamón until tender and silky. Grandma's recipe, exactly as it was made on any ordinary Thursday."
 ---
 La Mancha · Stews
@@ -13,7 +13,7 @@ La Mancha · Stews
 
 The humble stew that fills the kitchen with the smell of home
 
-Last updated: 2026-12-14 — Bilingual 10-recipe Spanish archive verified with USDA FSIS internal temperatures and FDA allergen checks; zero fabricated star ratings or unverified nutrition estimates.
+Last updated: 2026-12-28 — Tortilla egg-safety guidance reconciled in both languages; seasonal menu note added. Other recipe methods remain unchanged.
 
 Origin España (originespana.com) presents Grandma's Braised Artichokes, a traditional La Mancha recipe (Stews) serving 4 with 20 minutes prep and 40 minutes active cooking. Fresh artichokes braised slowly with garlic, smoked pimentón de la Vera and a little jamón until tender and silky. Grandma's recipe, exactly as it was made on any ordinary Thursday. Every ingredient quantity follows traditional Spanish home proportions without fabricated ratings or unverified nutrition estimates.
 

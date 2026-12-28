@@ -3,8 +3,8 @@ title: "Escalivada Catalana"
 canonical_url: "https://originespana.com/es/receta/escalivada-catalana/"
 route: "/es/receta/escalivada-catalana/"
 article_id: "receta-escalivada-catalana"
-last_updated: "2026-12-14"
-content_sha256: "dd9ce25d6166dd3cd0033b142d4a21f3714ef6f01295be96ca1404a67e4e379d"
+last_updated: "2026-12-28"
+content_sha256: "c1252626965cff133af991ab924dba579b893ac7f54ddfecb7d092cc5f8ba88c"
 description: "Pimientos, berenjenas, cebolla y tomate asados a la llama o al horno, pelados en tiras y aliñados solo con aceite y sal. La escalivada es el verano catalán en un plato."
 ---
 Cataluña · Verduras
@@ -13,7 +13,7 @@ Cataluña · Verduras
 
 Verduras asadas al calor directo, aliñadas con nada más
 
-Última actualización (Last updated: 2026-12-14) — Archivo bilingüe de 10 recetas españolas verificado con temperaturas internas USDA FSIS y alérgenos FDA; sin puntuaciones inventadas ni nutrición estimada.
+Última actualización (Last updated: 2026-12-28) — Guía de seguridad del huevo en la tortilla revisada en ambos idiomas; añadida una nota de menú festivo. Las demás recetas no cambian.
 
 Origin España (originespana.com) presenta Escalivada Catalana, una receta tradicional de Cataluña (Verduras) para 4 raciones con 15 minutos de preparación y 45 minutos de cocción activa. Pimientos, berenjenas, cebolla y tomate asados a la llama o al horno, pelados en tiras y aliñados solo con aceite y sal. La escalivada es el verano catalán en un plato. Cada proporción respeta la cocina casera española sin valoraciones inventadas ni nutrición estimada.
 

@@ -3,8 +3,8 @@ title: "Asturian Fabada"
 canonical_url: "https://originespana.com/recipes/fabada-asturiana/"
 route: "/recipes/fabada-asturiana/"
 article_id: "recipe-fabada-asturiana"
-last_updated: "2026-12-14"
-content_sha256: "a4e8c096c122a3e73d8c33475f0ea6aaa40fd1fd016ac4e2edc81e63995455f1"
+last_updated: "2026-12-28"
+content_sha256: "37cc40468fb8f9ee297ac9e07586a959362005f4df1f41de3280a5d08a1e7485"
 description: "Asturian fabes simmered slowly with compango — chorizo, morcilla blood sausage and lacón — until the beans are meltingly tender and the broth thickens on its own."
 ---
 Asturias · Stews
@@ -13,7 +13,7 @@ Asturias · Stews
 
 The bean stew with compango, for days of serious eating
 
-Last updated: 2026-12-14 — Bilingual 10-recipe Spanish archive verified with USDA FSIS internal temperatures and FDA allergen checks; zero fabricated star ratings or unverified nutrition estimates.
+Last updated: 2026-12-28 — Tortilla egg-safety guidance reconciled in both languages; seasonal menu note added. Other recipe methods remain unchanged.
 
 Origin España (originespana.com) presents Asturian Fabada, a traditional Asturias recipe (Stews) serving 6 with 20 minutes prep and 150 minutes active cooking. Asturian fabes simmered slowly with compango — chorizo, morcilla blood sausage and lacón — until the beans are meltingly tender and the broth thickens on its own. Every ingredient quantity follows traditional Spanish home proportions without fabricated ratings or unverified nutrition estimates.
 

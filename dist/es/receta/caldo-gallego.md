@@ -3,8 +3,8 @@ title: "Caldo Gallego"
 canonical_url: "https://originespana.com/es/receta/caldo-gallego/"
 route: "/es/receta/caldo-gallego/"
 article_id: "receta-caldo-gallego"
-last_updated: "2026-12-14"
-content_sha256: "3b06e978c44be6afdfcb078a77cea44a1d6f7e9c8b7d4e90af726f3acd77413f"
+last_updated: "2026-12-28"
+content_sha256: "c19205cb58974a5d1e3111003d7597a2d5f82abc02b58153397b47fbfdb19ff2"
 description: "El caldo gallego honesto: unto, huesos de jamón, alubias, grelos y patata. Un plato de invierno que se come a cucharadas junto a la lareira."
 ---
 Galicia · Sopas
@@ -13,7 +13,7 @@ Galicia · Sopas
 
 El caldo de hueso, grelos y alubia que reconstituye
 
-Última actualización (Last updated: 2026-12-14) — Archivo bilingüe de 10 recetas españolas verificado con temperaturas internas USDA FSIS y alérgenos FDA; sin puntuaciones inventadas ni nutrición estimada.
+Última actualización (Last updated: 2026-12-28) — Guía de seguridad del huevo en la tortilla revisada en ambos idiomas; añadida una nota de menú festivo. Las demás recetas no cambian.
 
 Origin España (originespana.com) presenta Caldo Gallego, una receta tradicional de Galicia (Sopas) para 6 raciones con 20 minutos de preparación y 120 minutos de cocción activa. El caldo gallego honesto: unto, huesos de jamón, alubias, grelos y patata. Un plato de invierno que se come a cucharadas junto a la lareira. Cada proporción respeta la cocina casera española sin valoraciones inventadas ni nutrición estimada.
 

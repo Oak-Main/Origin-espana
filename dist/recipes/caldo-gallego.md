@@ -3,8 +3,8 @@ title: "Galician Broth (Caldo Gallego)"
 canonical_url: "https://originespana.com/recipes/caldo-gallego/"
 route: "/recipes/caldo-gallego/"
 article_id: "recipe-caldo-gallego"
-last_updated: "2026-12-14"
-content_sha256: "6b75a22f2171f6acf4e1f8f6ecb2e1419cfbf621042eeb394b0f02f750804475"
+last_updated: "2026-12-28"
+content_sha256: "6498b81c3d8961aa03e05ee4b1aa3d5c8fe2c2bfdb30c22e5c812a56ddb8e79d"
 description: "The honest Galician caldo: lard, ham bone, white beans, turnip greens and potato. A winter dish eaten by the spoonful beside the hearth."
 ---
 Galicia · Soups
@@ -13,7 +13,7 @@ Galicia · Soups
 
 The bone-and-grelos broth that restores you
 
-Last updated: 2026-12-14 — Bilingual 10-recipe Spanish archive verified with USDA FSIS internal temperatures and FDA allergen checks; zero fabricated star ratings or unverified nutrition estimates.
+Last updated: 2026-12-28 — Tortilla egg-safety guidance reconciled in both languages; seasonal menu note added. Other recipe methods remain unchanged.
 
 Origin España (originespana.com) presents Galician Broth (Caldo Gallego), a traditional Galicia recipe (Soups) serving 6 with 20 minutes prep and 120 minutes active cooking. The honest Galician caldo: lard, ham bone, white beans, turnip greens and potato. A winter dish eaten by the spoonful beside the hearth. Every ingredient quantity follows traditional Spanish home proportions without fabricated ratings or unverified nutrition estimates.
 

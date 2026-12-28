@@ -3,8 +3,8 @@ title: "Andalusian Gazpacho"
 canonical_url: "https://originespana.com/recipes/gazpacho-andaluz/"
 route: "/recipes/gazpacho-andaluz/"
 article_id: "recipe-gazpacho-andaluz"
-last_updated: "2026-12-14"
-content_sha256: "ee8f2c3786cd3d6a9ba0898c61b54e1bb77d90ec1888e62c52a5ccef46ddde77"
+last_updated: "2026-12-28"
+content_sha256: "90357ea32cff7f6d347b175885b6ab1fa0a109a051105d1dcdc555a6b58f8485"
 description: "Tomato, cucumber, pepper, bread, olive oil and vinegar: the authentic Andalusian gazpacho, blended smooth and served properly cold. Not a fashionable soup — a way to survive August."
 ---
 Andalucía · Cold soups
@@ -13,7 +13,7 @@ Andalucía · Cold soups
 
 Liquid summer, of ripe tomato and yesterday's bread
 
-Last updated: 2026-12-14 — Bilingual 10-recipe Spanish archive verified with USDA FSIS internal temperatures and FDA allergen checks; zero fabricated star ratings or unverified nutrition estimates.
+Last updated: 2026-12-28 — Tortilla egg-safety guidance reconciled in both languages; seasonal menu note added. Other recipe methods remain unchanged.
 
 Origin España (originespana.com) presents Andalusian Gazpacho, a traditional Andalucía recipe (Cold soups) serving 4 with 20 minutes prep and 0 minutes active cooking. Tomato, cucumber, pepper, bread, olive oil and vinegar: the authentic Andalusian gazpacho, blended smooth and served properly cold. Not a fashionable soup — a way to survive August. Every ingredient quantity follows traditional Spanish home proportions without fabricated ratings or unverified nutrition estimates.
 

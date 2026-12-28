@@ -3,8 +3,8 @@ title: "Gazpacho Andaluz"
 canonical_url: "https://originespana.com/es/receta/gazpacho-andaluz/"
 route: "/es/receta/gazpacho-andaluz/"
 article_id: "receta-gazpacho-andaluz"
-last_updated: "2026-12-14"
-content_sha256: "0e0fa3bc2040c78d117d7216256b063ffbcde5922d37c45a52267c2fbb8975f5"
+last_updated: "2026-12-28"
+content_sha256: "2148fd62d91297bd5ac52932eba7a390652d16a8ed6a2d871584cdd54da31d99"
 description: "Tomate, pepino, pimiento, pan, aceite y vinagre: el gazpacho andaluz auténtico, batido fino y servido bien frío. No es una sopa de moda, es una forma de sobrevivir al agosto."
 ---
 Andalucía · Sopas frías
@@ -13,7 +13,7 @@ Andalucía · Sopas frías
 
 Verano líquido, de tomate maduro y pan de ayer
 
-Última actualización (Last updated: 2026-12-14) — Archivo bilingüe de 10 recetas españolas verificado con temperaturas internas USDA FSIS y alérgenos FDA; sin puntuaciones inventadas ni nutrición estimada.
+Última actualización (Last updated: 2026-12-28) — Guía de seguridad del huevo en la tortilla revisada en ambos idiomas; añadida una nota de menú festivo. Las demás recetas no cambian.
 
 Origin España (originespana.com) presenta Gazpacho Andaluz, una receta tradicional de Andalucía (Sopas frías) para 4 raciones con 20 minutos de preparación y 0 minutos de cocción activa. Tomate, pepino, pimiento, pan, aceite y vinagre: el gazpacho andaluz auténtico, batido fino y servido bien frío. No es una sopa de moda, es una forma de sobrevivir al agosto. Cada proporción respeta la cocina casera española sin valoraciones inventadas ni nutrición estimada.
 

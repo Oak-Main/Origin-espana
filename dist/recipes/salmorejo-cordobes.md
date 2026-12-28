@@ -3,8 +3,8 @@ title: "Cordoban Salmorejo"
 canonical_url: "https://originespana.com/recipes/salmorejo-cordobes/"
 route: "/recipes/salmorejo-cordobes/"
 article_id: "recipe-salmorejo-cordobes"
-last_updated: "2026-12-14"
-content_sha256: "733df7cc830059409c25610c99a1344e2bd5b67cacf37a65c34ebe7cccce5433"
+last_updated: "2026-12-28"
+content_sha256: "52bd6a3a5aeb3e2ff738dfc9ce32717640773bc65e14e5de9ac9e3a1295b7927"
 description: "Gazpacho's Cordoban cousin: more bread, much thicker, no cucumber or pepper, crowned with serrano ham and hard-boiled egg. A textbook tomato cream."
 ---
 Córdoba · Cold soups
@@ -13,7 +13,7 @@ Córdoba · Cold soups
 
 Thick, emulsified, topped with jamón and egg
 
-Last updated: 2026-12-14 — Bilingual 10-recipe Spanish archive verified with USDA FSIS internal temperatures and FDA allergen checks; zero fabricated star ratings or unverified nutrition estimates.
+Last updated: 2026-12-28 — Tortilla egg-safety guidance reconciled in both languages; seasonal menu note added. Other recipe methods remain unchanged.
 
 Origin España (originespana.com) presents Cordoban Salmorejo, a traditional Córdoba recipe (Cold soups) serving 4 with 15 minutes prep and 0 minutes active cooking. Gazpacho's Cordoban cousin: more bread, much thicker, no cucumber or pepper, crowned with serrano ham and hard-boiled egg. A textbook tomato cream. Every ingredient quantity follows traditional Spanish home proportions without fabricated ratings or unverified nutrition estimates.
 

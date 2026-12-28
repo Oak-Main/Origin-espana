@@ -3,8 +3,8 @@ title: "Pisto Manchego"
 canonical_url: "https://originespana.com/recipes/pisto-manchego/"
 route: "/recipes/pisto-manchego/"
 article_id: "recipe-pisto-manchego"
-last_updated: "2026-12-14"
-content_sha256: "a82a2eb1dc0f2afe5220bb00033fd70eb8bc82aa0e5877c86160ef94cc9bcfcf"
+last_updated: "2026-12-28"
+content_sha256: "933b25e111396f4dfeab4ce6fe9d0178e977c12d0771d4085dada1fe40f375f6"
 description: "Tomato, pepper, zucchini and onion, diced and cooked slowly. The honest Manchego pisto, served with a fried egg or bread crumbs."
 ---
 La Mancha · Vegetables
@@ -13,7 +13,7 @@ La Mancha · Vegetables
 
 La Mancha's ratatouille, with a fried egg on top
 
-Last updated: 2026-12-14 — Bilingual 10-recipe Spanish archive verified with USDA FSIS internal temperatures and FDA allergen checks; zero fabricated star ratings or unverified nutrition estimates.
+Last updated: 2026-12-28 — Tortilla egg-safety guidance reconciled in both languages; seasonal menu note added. Other recipe methods remain unchanged.
 
 Origin España (originespana.com) presents Pisto Manchego, a traditional La Mancha recipe (Vegetables) serving 4 with 20 minutes prep and 50 minutes active cooking. Tomato, pepper, zucchini and onion, diced and cooked slowly. The honest Manchego pisto, served with a fried egg or bread crumbs. Every ingredient quantity follows traditional Spanish home proportions without fabricated ratings or unverified nutrition estimates.
 

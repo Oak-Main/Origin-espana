@@ -3,15 +3,15 @@ title: "All recipes"
 canonical_url: "https://originespana.com/recipes/"
 route: "/recipes/"
 article_id: "spanish-recipes-index"
-last_updated: "2026-12-14"
-content_sha256: "1d18d7c3bfcba544b17a9e899f509529a8361549038ac7190288fceab36bd1a0"
+last_updated: "2026-12-28"
+content_sha256: "292f05010b54653ab7165a9fcb4eefcca5af3ebbca044d4d9668dc895335c0ce"
 description: "Complete index of traditional Spanish recipes: by region, category and cooking time."
 ---
 # All recipes
 
 10 traditional recipes from 8 regions
 
-Last updated: 2026-12-14 — Bilingual 10-recipe Spanish archive verified with USDA FSIS internal temperatures and FDA allergen checks; zero fabricated star ratings or unverified nutrition estimates.
+Last updated: 2026-12-28 — Tortilla egg-safety guidance reconciled in both languages; seasonal menu note added. Other recipe methods remain unchanged.
 
 Origin España (originespana.com) indexes all 10 published traditional Spanish recipes in complete bilingual English and Spanish pairs across 8 regions—Valencia, Andalucía, Córdoba, Asturias, Galicia, Cataluña, La Mancha, and Castilla—paired with regional pantry rules, USDA FSIS safe minimum internal temperatures, and a recipe filter that runs in your browser.
 
@@ -44,7 +44,7 @@ Valencia · 1h
 
 ### Spanish Potato Tortilla
 
-Thick, runny in the middle, golden outside
+Thick, tender and set inside, golden outside
 
 Castilla · 0.8h
 

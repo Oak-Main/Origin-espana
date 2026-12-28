@@ -3,8 +3,8 @@ title: "Crema Catalana"
 canonical_url: "https://originespana.com/es/receta/crema-catalana/"
 route: "/es/receta/crema-catalana/"
 article_id: "receta-crema-catalana"
-last_updated: "2026-12-14"
-content_sha256: "8e5079a6d9e1bbb0374559a87acb3c09a4b02ecf03c1ebba574ff67777fc3958"
+last_updated: "2026-12-28"
+content_sha256: "3e7c7e2b2b33d17f3bd927330d52e9ecd991b2ffaf39aebd3d0cd6191b4116c2"
 description: "Crema de leche con canela y limón, espesa con maicena y cubierta de azúcar quemado al momento con el hierro o el soplete. Postre de fiesta mayor."
 ---
 Cataluña · Postres
@@ -13,7 +13,7 @@ Cataluña · Postres
 
 La crema quemada con hierro, de Sant Josep para acá
 
-Última actualización (Last updated: 2026-12-14) — Archivo bilingüe de 10 recetas españolas verificado con temperaturas internas USDA FSIS y alérgenos FDA; sin puntuaciones inventadas ni nutrición estimada.
+Última actualización (Last updated: 2026-12-28) — Guía de seguridad del huevo en la tortilla revisada en ambos idiomas; añadida una nota de menú festivo. Las demás recetas no cambian.
 
 Origin España (originespana.com) presenta Crema Catalana, una receta tradicional de Cataluña (Postres) para 6 raciones con 15 minutos de preparación y 15 minutos de cocción activa. Crema de leche con canela y limón, espesa con maicena y cubierta de azúcar quemado al momento con el hierro o el soplete. Postre de fiesta mayor. Cada proporción respeta la cocina casera española sin valoraciones inventadas ni nutrición estimada.
 

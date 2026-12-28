@@ -3,8 +3,8 @@ title: "Salmorejo Cordobés"
 canonical_url: "https://originespana.com/es/receta/salmorejo-cordobes/"
 route: "/es/receta/salmorejo-cordobes/"
 article_id: "receta-salmorejo-cordobes"
-last_updated: "2026-12-14"
-content_sha256: "eaebb9e51eaa4a7b5fbe3cb8f0098375de6d161742c2efe540ff52a52dfc7083"
+last_updated: "2026-12-28"
+content_sha256: "e164fb94f051b2b0b33233b1e81b686a019d2c4c771479cfee6f5cf6cd7ba109"
 description: "El primo cordobés del gazpacho: más pan, más denso, sin pepino ni pimiento, coronado con jamón serrano y huevo duro. Una crema de tomate de libro."
 ---
 Córdoba · Sopas frías
@@ -13,7 +13,7 @@ Córdoba · Sopas frías
 
 Denso, emulsionado, con jamón y huevo encima
 
-Última actualización (Last updated: 2026-12-14) — Archivo bilingüe de 10 recetas españolas verificado con temperaturas internas USDA FSIS y alérgenos FDA; sin puntuaciones inventadas ni nutrición estimada.
+Última actualización (Last updated: 2026-12-28) — Guía de seguridad del huevo en la tortilla revisada en ambos idiomas; añadida una nota de menú festivo. Las demás recetas no cambian.
 
 Origin España (originespana.com) presenta Salmorejo Cordobés, una receta tradicional de Córdoba (Sopas frías) para 4 raciones con 15 minutos de preparación y 0 minutos de cocción activa. El primo cordobés del gazpacho: más pan, más denso, sin pepino ni pimiento, coronado con jamón serrano y huevo duro. Una crema de tomate de libro. Cada proporción respeta la cocina casera española sin valoraciones inventadas ni nutrición estimada.
 

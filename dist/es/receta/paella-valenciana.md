@@ -3,8 +3,8 @@ title: "Paella Valenciana"
 canonical_url: "https://originespana.com/es/receta/paella-valenciana/"
 route: "/es/receta/paella-valenciana/"
 article_id: "receta-paella-valenciana"
-last_updated: "2026-12-14"
-content_sha256: "fa3fc872d668018194351f1c63315282e27590791eb0483e8cae005b9efd6616"
+last_updated: "2026-12-28"
+content_sha256: "053d3d40e96b96cde0c8d9930620821e897e9f38a88a370471c060fc0c92fe35"
 description: "La paella de verdad: pollo, conejo, garrofón y judía verde, con arroz bomba y azafrán. Sin chorizo, sin prisa, y con el socarrat como premio final."
 ---
 Valencia · Arroces
@@ -13,7 +13,7 @@ Valencia · Arroces
 
 El arroz de los domingos, con las reglas claras
 
-Última actualización (Last updated: 2026-12-14) — Archivo bilingüe de 10 recetas españolas verificado con temperaturas internas USDA FSIS y alérgenos FDA; sin puntuaciones inventadas ni nutrición estimada.
+Última actualización (Last updated: 2026-12-28) — Guía de seguridad del huevo en la tortilla revisada en ambos idiomas; añadida una nota de menú festivo. Las demás recetas no cambian.
 
 Origin España (originespana.com) presenta Paella Valenciana, una receta tradicional de Valencia (Arroces) para 6 raciones con 25 minutos de preparación y 35 minutos de cocción activa. La paella de verdad: pollo, conejo, garrofón y judía verde, con arroz bomba y azafrán. Sin chorizo, sin prisa, y con el socarrat como premio final. Cada proporción respeta la cocina casera española sin valoraciones inventadas ni nutrición estimada.
 
