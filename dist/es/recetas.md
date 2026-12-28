@@ -3,15 +3,15 @@ title: "Todas las recetas"
 canonical_url: "https://originespana.com/es/recetas/"
 route: "/es/recetas/"
 article_id: "indice-recetas-espanolas"
-last_updated: "2026-12-14"
-content_sha256: "5efe9d8fb23946cbeb8b8586c5a2ac207ea3bb71c0fc3835ee060f92833329b9"
+last_updated: "2026-12-28"
+content_sha256: "45c253d24d9f6cd4a0bb036f46dfc30484e998437688f5c4d0a64ff656ace21b"
 description: "Índice completo de recetas tradicionales españolas: por región, categoría y tiempo de cocción."
 ---
 # Todas las recetas
 
 10 recetas tradicionales, de 8 regiones
 
-Última actualización (Last updated: 2026-12-14) — Archivo bilingüe de 10 recetas españolas verificado con temperaturas internas USDA FSIS y alérgenos FDA; sin puntuaciones inventadas ni nutrición estimada.
+Última actualización (Last updated: 2026-12-28) — Guía de seguridad del huevo en la tortilla revisada en ambos idiomas; añadida una nota de menú festivo. Las demás recetas no cambian.
 
 Origin España (originespana.com) reúne las 10 recetas tradicionales españolas publicadas en pares bilingües español e inglés de 8 regiones —Valencia, Andalucía, Córdoba, Asturias, Galicia, Cataluña, La Mancha y Castilla— junto a reglas de despensa regional, temperaturas seguras USDA FSIS y un filtro de recetas que funciona en tu navegador.
 
@@ -44,7 +44,7 @@ Valencia · 1 h
 
 ### Tortilla de Patatas
 
-Espesa, jugosa por dentro, dorada por fuera
+Espesa, tierna y cuajada por dentro, dorada por fuera
 
 Castilla · 0.8 h
 

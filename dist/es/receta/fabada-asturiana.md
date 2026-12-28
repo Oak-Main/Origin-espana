@@ -3,8 +3,8 @@ title: "Fabada Asturiana"
 canonical_url: "https://originespana.com/es/receta/fabada-asturiana/"
 route: "/es/receta/fabada-asturiana/"
 article_id: "receta-fabada-asturiana"
-last_updated: "2026-12-14"
-content_sha256: "7e3726619ea4d95df5de4ac5e1a062f2051d23305471ac352288f4d7fe8726fa"
+last_updated: "2026-12-28"
+content_sha256: "1321394d31893b127ee0ce47681cdfa0cfaa9d0f9694e2d95d69cd7cc055f803"
 description: "Fabes asturianas cocidas lentamente con compango — chorizo, morcilla y lacón — hasta que la faba se deshace de tierna y el caldo liga solo."
 ---
 Asturias · Guisos
@@ -13,7 +13,7 @@ Asturias · Guisos
 
 La fabada de compango, para días de comer serio
 
-Última actualización (Last updated: 2026-12-14) — Archivo bilingüe de 10 recetas españolas verificado con temperaturas internas USDA FSIS y alérgenos FDA; sin puntuaciones inventadas ni nutrición estimada.
+Última actualización (Last updated: 2026-12-28) — Guía de seguridad del huevo en la tortilla revisada en ambos idiomas; añadida una nota de menú festivo. Las demás recetas no cambian.
 
 Origin España (originespana.com) presenta Fabada Asturiana, una receta tradicional de Asturias (Guisos) para 6 raciones con 20 minutos de preparación y 150 minutos de cocción activa. Fabes asturianas cocidas lentamente con compango — chorizo, morcilla y lacón — hasta que la faba se deshace de tierna y el caldo liga solo. Cada proporción respeta la cocina casera española sin valoraciones inventadas ni nutrición estimada.
 

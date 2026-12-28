@@ -63,16 +63,16 @@
       "Coarse salt to taste"
     ],
     "title": "Spanish Potato Tortilla",
-    "subtitle": "Thick, runny in the middle, golden outside",
+    "subtitle": "Thick, tender and set inside, golden outside",
     "description": "The classic Spanish tortilla: potatoes confited slowly in olive oil, egg, and the confident flip. With onion, as this house rules.",
     "category": "Tortillas",
-    "note": "Better eggs, better tortilla. And resting the mixture before cooking is the trick almost nobody mentions.",
+    "note": "Resting the mixture before cooking is the house trick. The default is a center measured at 160°F (71°C). For the traditional softer, undercooked preparation, use pasteurized shell eggs or pasteurized egg products; pasteurization reduces risk but does not eliminate it. Fully cook for higher-risk diners.",
     "steps": [
       { "name": "Cut", "text": "Slice the potatoes thin (or small dice, as your household prefers) and julienne the onion." },
       { "name": "Confit", "text": "Put the potatoes and onion in a pan with the cold oil and salt. Cook over medium-low heat 20–25 minutes, without browning: they should soften like a confit." },
       { "name": "Mix", "text": "Drain the potatoes and onion (save the oil for another day) and fold them into the beaten, salted eggs in a large bowl. Rest 10 minutes — the potato drinks the egg." },
       { "name": "Set", "text": "Pour into a nonstick pan with two spoonfuls of the oil. Over medium-high heat, set the edges 2–3 minutes, pressing a flat plate on top to compact it." },
-      { "name": "The flip", "text": "Using the plate, turn it over with conviction and slide the tortilla back into the pan. Cook 2 more minutes: the center should stay runny." }
+      { "name": "The flip", "text": "Flip with the plate and slide the tortilla back into the pan. Cook gently until the center reaches 160°F (71°C), measured with a food thermometer; use two minutes only as an initial guide, not as a doneness test." }
     ]
   },
   "gazpacho-andaluz": {

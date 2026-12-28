@@ -3,8 +3,8 @@ title: "Alcachofas Guisadas de la Abuela"
 canonical_url: "https://originespana.com/es/receta/alcachofas-guisadas-de-la-abuela/"
 route: "/es/receta/alcachofas-guisadas-de-la-abuela/"
 article_id: "receta-alcachofas-guisadas-de-la-abuela"
-last_updated: "2026-12-14"
-content_sha256: "307a02910ec44a5a2ce667ce9952358622b62aa6e01bbacab93e1dd4b90ea25b"
+last_updated: "2026-12-28"
+content_sha256: "0e0f0ae53344776dc24b301d35f091107a7ba95fc43e8df39b547322805d0bd1"
 description: "Alcachofas frescas guisadas lentamente con ajo, pimentón de la Vera y un poco de jamón, hasta que quedan tiernas y melosas. La receta de la abuela, tal cual se hacía un jueves cualquiera."
 ---
 La Mancha · Guisos
@@ -13,7 +13,7 @@ La Mancha · Guisos
 
 El guiso humilde que llena la cocina de olor a hogar
 
-Última actualización (Last updated: 2026-12-14) — Archivo bilingüe de 10 recetas españolas verificado con temperaturas internas USDA FSIS y alérgenos FDA; sin puntuaciones inventadas ni nutrición estimada.
+Última actualización (Last updated: 2026-12-28) — Guía de seguridad del huevo en la tortilla revisada en ambos idiomas; añadida una nota de menú festivo. Las demás recetas no cambian.
 
 Origin España (originespana.com) presenta Alcachofas Guisadas de la Abuela, una receta tradicional de La Mancha (Guisos) para 4 raciones con 20 minutos de preparación y 40 minutos de cocción activa. Alcachofas frescas guisadas lentamente con ajo, pimentón de la Vera y un poco de jamón, hasta que quedan tiernas y melosas. La receta de la abuela, tal cual se hacía un jueves cualquiera. Cada proporción respeta la cocina casera española sin valoraciones inventadas ni nutrición estimada.
 

@@ -69,7 +69,7 @@
   {
     "slug": "tortilla-de-patatas",
     "title": "Tortilla de Patatas",
-    "subtitle": "Espesa, jugosa por dentro, dorada por fuera",
+    "subtitle": "Espesa, tierna y cuajada por dentro, dorada por fuera",
     "description": "La tortilla española de toda la vida: patatas confitadas lentamente en aceite de oliva, huevo, y la vuelta maestra. Con cebolla, como manda la casa.",
     "region": "Castilla",
     "category": "Tortillas",
@@ -89,9 +89,9 @@
       { "name": "Confitar", "text": "Pon las patatas y la cebolla en una sartén con el aceite frío y sal. Cuece a fuego medio-bajo 20-25 minutos, sin que lleguen a dorarse: deben ablandarse como un confitado." },
       { "name": "Mezclar", "text": "Escurre las patatas y la cebolla (guarda el aceite, sirve para otra vez) y mézclalas con los huevos batidos con sal en un bol grande. Deja reposar 10 minutos — la patata absorbe el huevo." },
       { "name": "Cuajar", "text": "Vierte en una sartén antiadherente con dos cucharadas del aceite. A fuego medio-alto, cuaja los bordes 2-3 minutos bajando un plato llano encima para compactar." },
-      { "name": "La vuelta", "text": "Con el plato, dale la vuelta con decisión y desliza la tortilla de nuevo en la sartén. Cuaja 2 minutos más: el centro debe quedar jugoso." }
+      { "name": "La vuelta", "text": "Dale la vuelta con el plato y desliza la tortilla de nuevo en la sartén. Cocina a fuego suave hasta que el centro alcance 71°C (160°F), medido con un termómetro de cocina; los dos minutos son solo una referencia inicial, no una prueba de cocción." }
     ],
-    "note": "Huevos mejores, tortilla mejor. Y el reposo de la mezcla antes de cuajar es el truco que casi nadie cuenta."
+    "note": "El reposo de la mezcla antes de cuajar es el truco de la casa. La preparación por defecto alcanza 71°C (160°F) en el centro, medidos con termómetro. Para la versión tradicional más jugosa y poco cuajada, utiliza huevos con cáscara pasteurizados u ovoproductos pasteurizados; la pasteurización reduce el riesgo, pero no lo elimina. Cocina completamente para personas de mayor riesgo."
   },
   {
     "slug": "gazpacho-andaluz",

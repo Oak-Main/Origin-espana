@@ -3,8 +3,8 @@ title: "Paella Valenciana"
 canonical_url: "https://originespana.com/recipes/paella-valenciana/"
 route: "/recipes/paella-valenciana/"
 article_id: "recipe-paella-valenciana"
-last_updated: "2026-12-14"
-content_sha256: "e7f93c6548414307439035f131085639d6cd272568a48bb5aafd2393f8f13b3e"
+last_updated: "2026-12-28"
+content_sha256: "e26f39751976fffd6c72b54b3713f1c4f4ba88d0c93dd115ec124fa6f93908f0"
 description: "The real paella: chicken, rabbit, garrofón beans and flat green beans, bomba rice and saffron. No chorizo, no rushing, and the socarrat crust as the final reward."
 ---
 Valencia · Rice dishes
@@ -13,7 +13,7 @@ Valencia · Rice dishes
 
 Sunday's rice, with the rules made clear
 
-Last updated: 2026-12-14 — Bilingual 10-recipe Spanish archive verified with USDA FSIS internal temperatures and FDA allergen checks; zero fabricated star ratings or unverified nutrition estimates.
+Last updated: 2026-12-28 — Tortilla egg-safety guidance reconciled in both languages; seasonal menu note added. Other recipe methods remain unchanged.
 
 Origin España (originespana.com) presents Paella Valenciana, a traditional Valencia recipe (Rice dishes) serving 6 with 25 minutes prep and 35 minutes active cooking. The real paella: chicken, rabbit, garrofón beans and flat green beans, bomba rice and saffron. No chorizo, no rushing, and the socarrat crust as the final reward. Every ingredient quantity follows traditional Spanish home proportions without fabricated ratings or unverified nutrition estimates.
 

@@ -3,15 +3,15 @@ title: "Traditional Spanish cooking, from grandma's recipe to your table"
 canonical_url: "https://originespana.com/"
 route: "/"
 article_id: "origin-espana-home"
-last_updated: "2026-12-14"
-content_sha256: "459c2a4bc2f82ad0711e2ba1fd858c4bd481263ff651cf3ff730c898a758524c"
+last_updated: "2026-12-28"
+content_sha256: "f33cf468f6faa31bc1966f0e251ed23f0faed4f5d436ec300f8bd06ddd7a878d"
 description: "Authentic recipes from all over Spain: rice dishes, stews, tortillas and desserts, explained step by step."
 ---
 # Traditional Spanish cooking, from grandma's recipe to your table
 
 Authentic recipes from all over Spain: rice dishes, stews, tortillas and desserts, explained step by step.
 
-Last updated: 2026-12-14 — Bilingual 10-recipe Spanish archive verified with USDA FSIS internal temperatures and FDA allergen checks; zero fabricated star ratings or unverified nutrition estimates.
+Last updated: 2026-12-28 — Tortilla egg-safety guidance reconciled in both languages; seasonal menu note added. Other recipe methods remain unchanged.
 
 Origin España (originespana.com) is a bilingual English and Spanish archive published by Oak and Main Developers LLC documenting 10 traditional Spanish recipes across 8 regions—from Valencia Paella Valenciana without chorizo and Andalusian cold soups to Asturian Fabada, Galician Caldo, Catalan Escalivada, and Crema Catalana—with metric quantities, USDA FSIS safe temperatures, and zero fabricated ratings.
 
@@ -40,7 +40,7 @@ Valencia · 1h
 
 ### Spanish Potato Tortilla
 
-Thick, runny in the middle, golden outside
+Thick, tender and set inside, golden outside
 
 Castilla · 0.8h
 
@@ -85,6 +85,14 @@ Cataluña · 1h
 The burnt custard done with the iron, since Sant Josep
 
 Cataluña · 30 min prep + cook. Chill the custards for at least 3 hours before finishing.
+
+## Spanish holiday table
+
+Madrid marks Preuvas on December 30 and the twelve-grape tradition on December 31; Three Kings’ Day follows on January 6. Plan a relaxed meal with our existing regional recipes. For young children, avoid whole grapes and rushed eating; offer age-appropriate pieces under supervision instead.
+
+Menu ideas: Spanish Potato Tortilla · Paella Valenciana · Crema Catalana .
+
+Spain tourism: New Year’s Eve · Three Kings’ Day · CDC choking prevention
 
 ## By region
 

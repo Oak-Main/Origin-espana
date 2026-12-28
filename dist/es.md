@@ -3,15 +3,15 @@ title: "Cocina tradicional española, de la receta de la abuela a tu mesa"
 canonical_url: "https://originespana.com/es/"
 route: "/es/"
 article_id: "origin-espana-inicio"
-last_updated: "2026-12-14"
-content_sha256: "2e41df47f61672314430f0e584b57dfef0284d40c063f3eccaf103a4a93c8335"
+last_updated: "2026-12-28"
+content_sha256: "7bc88a7f6573c3264354c9065b72068cfde7b23d0c705161feb9898bb6ef3cfe"
 description: "Recetas auténticas de toda España: arroces, guisos, tortillas y postres, explicados paso a paso."
 ---
 # Cocina tradicional española, de la receta de la abuela a tu mesa
 
 Recetas auténticas de toda España: arroces, guisos, tortillas y postres, explicados paso a paso.
 
-Última actualización (Last updated: 2026-12-14) — Archivo bilingüe de 10 recetas españolas verificado con temperaturas internas USDA FSIS y alérgenos FDA; sin puntuaciones inventadas ni nutrición estimada.
+Última actualización (Last updated: 2026-12-28) — Guía de seguridad del huevo en la tortilla revisada en ambos idiomas; añadida una nota de menú festivo. Las demás recetas no cambian.
 
 Origin España (originespana.com) es un archivo bilingüe en español e inglés publicado por Oak and Main Developers LLC que reúne 10 recetas tradicionales españolas de 8 regiones —desde la Paella Valenciana sin chorizo y las sopas frías andaluzas hasta la Fabada Asturiana, el Caldo Gallego, la Escalivada y la Crema Catalana— con pesos métricos, temperaturas seguras USDA FSIS y cero valoraciones inventadas.
 
@@ -40,7 +40,7 @@ Valencia · 1 h
 
 ### Tortilla de Patatas
 
-Espesa, jugosa por dentro, dorada por fuera
+Espesa, tierna y cuajada por dentro, dorada por fuera
 
 Castilla · 0.8 h
 
@@ -85,6 +85,14 @@ Cataluña · 1 h
 La crema quemada con hierro, de Sant Josep para acá
 
 Cataluña · 30 min de preparación y cocción. Enfría la crema al menos 3 horas antes de terminarla.
+
+## Mesa festiva española
+
+Madrid celebra las Preuvas el 30 de diciembre y la tradición de las doce uvas el 31; el Día de Reyes llega el 6 de enero. Prepara una comida tranquila con nuestras recetas regionales. Para los niños pequeños, evita las uvas enteras y comer deprisa; ofrece trozos adecuados a su edad bajo supervisión.
+
+Ideas para el menú: Tortilla de Patatas · Paella Valenciana · Crema Catalana .
+
+Turismo de España: Nochevieja · Día de Reyes · CDC: prevención de atragantamientos
 
 ## Por región
 

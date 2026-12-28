@@ -19,7 +19,7 @@ const UNESCO_MED_URL = 'https://ich.unesco.org/en/RL/mediterranean-diet-00884';
 
 // Pin the publication date so unchanged sources rebuild byte-for-byte on later days.
 // Advance this default with a material source release; BUILD_DATE supports reviewed snapshots.
-const TODAY = process.env.BUILD_DATE ?? '2026-12-14';
+const TODAY = process.env.BUILD_DATE ?? '2026-12-28';
 const buildDate = new Date(`${TODAY}T00:00:00Z`);
 if (!/^\d{4}-\d{2}-\d{2}$/.test(TODAY) || !Number.isFinite(buildDate.getTime()) || buildDate.toISOString().slice(0, 10) !== TODAY) {
   throw new Error('BUILD_DATE must be a valid YYYY-MM-DD calendar date');
@@ -107,24 +107,24 @@ const RECIPE_AEO = {
   'tortilla-de-patatas': {
     en: {
       staple: '700 g frying potatoes, 1 medium onion, 5 large eggs, mild or virgin olive oil, and coarse salt.',
-      benchmark: 'Confit thinly sliced potatoes and onion slowly in olive oil for 20–25 min without browning, rest 10 min in beaten salted eggs, then set and flip once.',
-      safety: 'USDA FSIS recommends cooking egg dishes to 160°F / 71°C internal temperature; use pasteurized shell eggs if preparing a softly set center for higher-risk diners.',
+      benchmark: 'Confit thinly sliced potatoes and onion slowly in olive oil for 20–25 min without browning, rest 10 min in beaten salted eggs, then set and flip once; verify the center reaches 160°F (71°C).',
+      safety: 'The default is a center measured at 160°F (71°C). For the traditional softer, undercooked preparation, use pasteurized shell eggs or pasteurized egg products; pasteurization reduces risk but does not eliminate it. Fully cook for higher-risk diners.',
       allergens: 'Contains eggs; naturally gluten-free and dairy-free when cooked in pure olive oil.',
       faqs: [
         { q: 'Does traditional Spanish tortilla de patatas include onion?', a: 'Both versions exist across Spain, and Origin España documents the widely preferred Castilian home style with slowly confited onion for balanced sweetness.' },
         { q: 'Why rest the hot potatoes in beaten egg for 10 minutes before cooking?', a: 'Resting the drained confited potatoes and onion in salted beaten eggs lets the starch absorb egg evenly so the tortilla holds a cohesive slice after flipping.' },
-        { q: 'How do you handle egg safety in a juicy Spanish potato tortilla?', a: 'USDA FSIS sets 160°F (71°C) for cooked egg dishes; if serving young children, pregnant people, older adults, or immunocompromised guests, cook to 160°F (71°C) or use pasteurized eggs.' },
+        { q: 'How do you handle egg safety in a juicy Spanish potato tortilla?', a: 'The default is a center measured at 160°F (71°C). For the traditional softer, undercooked preparation, use pasteurized shell eggs or pasteurized egg products; pasteurization reduces risk but does not eliminate it. Fully cook for higher-risk diners.' },
       ],
     },
     es: {
       staple: '700 g de patatas para freír, 1 cebolla mediana, 5 huevos grandes, aceite de oliva suave o virgen y sal gorda.',
-      benchmark: 'Confita patata y cebolla en aceite a fuego medio-bajo 20–25 min sin dorar, reposa 10 min en huevo batido y cuaja dando una vuelta limpia con plato.',
-      safety: 'USDA FSIS recomienda 160°F / 71°C en platos de huevo; emplea huevos pasteurizados o cuaja hasta 160°F / 71°C para población vulnerable.',
+      benchmark: 'Confita patata y cebolla en aceite a fuego medio-bajo 20–25 min sin dorar, reposa 10 min en huevo batido y cuaja dando una vuelta limpia con plato y comprueba que el centro alcance 71°C (160°F).',
+      safety: 'La preparación por defecto alcanza 71°C (160°F) en el centro, medidos con termómetro. Para la versión tradicional más jugosa y poco cuajada, utiliza huevos con cáscara pasteurizados u ovoproductos pasteurizados; la pasteurización reduce el riesgo, pero no lo elimina. Cocina completamente para personas de mayor riesgo.',
       allergens: 'Contiene huevo; receta naturalmente sin gluten ni lácteos al emplear solo aceite de oliva.',
       faqs: [
         { q: '¿Lleva cebolla la tortilla de patatas tradicional?', a: 'Existen versiones con y sin cebolla en toda España; en Origin España recogemos la receta clásica casera con cebolla confitada lentamente junto a la patata.' },
         { q: '¿Por qué conviene reposar la mezcla de patata y huevo 10 minutos?', a: 'El reposo permite que la patata tibia absorba el huevo batido y ligue mejor la tortilla antes de entrar en la sartén.' },
-        { q: '¿Qué precaución alimentaria requiere el huevo en una tortilla jugosa?', a: 'La guía USDA FSIS fija 160°F (71°C) para platos con huevo; si cocinas para niños pequeños, embarazadas o personas mayores, cuaja a 160°F (71°C) o usa huevo pasteurizado.' },
+        { q: '¿Qué precaución alimentaria requiere el huevo en una tortilla jugosa?', a: 'La preparación por defecto alcanza 71°C (160°F) en el centro, medidos con termómetro. Para la versión tradicional más jugosa y poco cuajada, utiliza huevos con cáscara pasteurizados u ovoproductos pasteurizados; la pasteurización reduce el riesgo, pero no lo elimina. Cocina completamente para personas de mayor riesgo.' },
       ],
     },
   },
@@ -483,8 +483,8 @@ const footer = (L) => `<footer class="site"><div class="wrap"><span>© ${TODAY.s
 
 function freshnessStamp(L) {
   return L.lang === 'en'
-    ? `<p class="aeo-freshness"><strong>Last updated: ${TODAY}</strong> — Bilingual 10-recipe Spanish archive verified with USDA FSIS internal temperatures and FDA allergen checks; zero fabricated star ratings or unverified nutrition estimates.</p>`
-    : `<p class="aeo-freshness"><strong>Última actualización (Last updated: ${TODAY})</strong> — Archivo bilingüe de 10 recetas españolas verificado con temperaturas internas USDA FSIS y alérgenos FDA; sin puntuaciones inventadas ni nutrición estimada.</p>`;
+    ? `<p class="aeo-freshness"><strong>Last updated: ${TODAY}</strong> — Tortilla egg-safety guidance reconciled in both languages; seasonal menu note added. Other recipe methods remain unchanged.</p>`
+    : `<p class="aeo-freshness"><strong>Última actualización (Last updated: ${TODAY})</strong> — Guía de seguridad del huevo en la tortilla revisada en ambos idiomas; añadida una nota de menú festivo. Las demás recetas no cambian.</p>`;
 }
 
 function keyFactsAside(L) {
@@ -820,6 +820,7 @@ ${header(L, altPath)}
     <div><h2>${L.method}</h2><ol class="steps">${steps.map((s) => `<li><strong>${esc(s.name)}.</strong> ${esc(s.text)}</li>`).join('')}</ol>${note ? `<div class="note"><strong>${L.grandma}.</strong> ${esc(note)}</div>` : ''}</div>
   </div>
   ${recipeSafetySection(L, r)}
+${r.slug === 'tortilla-de-patatas' ? `<p><a href="https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-egg-safety">${isEn ? 'FDA egg safety guidance' : 'Guía de la FDA sobre seguridad del huevo'}</a></p>` : ''}
   ${faqSection(L, 'recipe-faq', isEn ? `${title} — Frequently Asked Questions` : `${title} — Preguntas frecuentes`, faqLead, faqs)}
   ${whenToUseSection(L)}
 </article>
@@ -888,6 +889,12 @@ ${header(L, altPath)}
     <h2 class="section-title">${L.fundamentals}</h2>
     <p class="aeo-lead">${esc(cardsLead)}</p>
     <div class="cards">${es.map((r) => card(L, r)).join('')}</div>
+  </section>
+  <section id="holiday-menu">
+    <h2 class="section-title">${isEn ? 'Spanish holiday table' : 'Mesa festiva española'}</h2>
+    <p class="aeo-lead">${isEn ? 'Madrid marks Preuvas on December 30 and the twelve-grape tradition on December 31; Three Kings’ Day follows on January 6. Plan a relaxed meal with our existing regional recipes. For young children, avoid whole grapes and rushed eating; offer age-appropriate pieces under supervision instead.' : 'Madrid celebra las Preuvas el 30 de diciembre y la tradición de las doce uvas el 31; el Día de Reyes llega el 6 de enero. Prepara una comida tranquila con nuestras recetas regionales. Para los niños pequeños, evita las uvas enteras y comer deprisa; ofrece trozos adecuados a su edad bajo supervisión.'}</p>
+    <p>${isEn ? 'Menu ideas:' : 'Ideas para el menú:'} <a href="${routes[L.lang].recipe('tortilla-de-patatas')}">${isEn ? 'Spanish Potato Tortilla' : 'Tortilla de Patatas'}</a> · <a href="${routes[L.lang].recipe('paella-valenciana')}">Paella Valenciana</a> · <a href="${routes[L.lang].recipe('crema-catalana')}">Crema Catalana</a>.</p>
+    <p><a href="https://www.spain.info/en/calendar/new-years-eve/">${isEn ? 'Spain tourism: New Year’s Eve' : 'Turismo de España: Nochevieja'}</a> · <a href="https://www.spain.info/en/calendar/three-kings-parade/">${isEn ? 'Three Kings’ Day' : 'Día de Reyes'}</a> · <a href="https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html">${isEn ? 'CDC choking prevention' : 'CDC: prevención de atragantamientos'}</a></p>
   </section>
   <section id="${isEn ? 'regions' : 'regiones'}">
     <h2 class="section-title">${L.byRegion}</h2>

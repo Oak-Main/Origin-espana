@@ -3,8 +3,8 @@ title: "Catalan Escalivada"
 canonical_url: "https://originespana.com/recipes/escalivada-catalana/"
 route: "/recipes/escalivada-catalana/"
 article_id: "recipe-escalivada-catalana"
-last_updated: "2026-12-14"
-content_sha256: "6a60e89c9f07dd7509663ace2d0c1e00732274ac8502c39af818b9d015140ce9"
+last_updated: "2026-12-28"
+content_sha256: "a81ea4401091ea9500b9edec44f7b3000aef9182c1b005b690d0893d2f57e796"
 description: "Peppers, eggplant, onion and tomato roasted over a flame or in the oven, peeled into strips and dressed only with olive oil and salt. Escalivada is the Catalan summer on a plate."
 ---
 Cataluña · Vegetables
@@ -13,7 +13,7 @@ Cataluña · Vegetables
 
 Vegetables roasted over direct heat, dressed with nothing else
 
-Last updated: 2026-12-14 — Bilingual 10-recipe Spanish archive verified with USDA FSIS internal temperatures and FDA allergen checks; zero fabricated star ratings or unverified nutrition estimates.
+Last updated: 2026-12-28 — Tortilla egg-safety guidance reconciled in both languages; seasonal menu note added. Other recipe methods remain unchanged.
 
 Origin España (originespana.com) presents Catalan Escalivada, a traditional Cataluña recipe (Vegetables) serving 4 with 15 minutes prep and 45 minutes active cooking. Peppers, eggplant, onion and tomato roasted over a flame or in the oven, peeled into strips and dressed only with olive oil and salt. Escalivada is the Catalan summer on a plate. Every ingredient quantity follows traditional Spanish home proportions without fabricated ratings or unverified nutrition estimates.
 

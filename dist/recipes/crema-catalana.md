@@ -3,8 +3,8 @@ title: "Crema Catalana"
 canonical_url: "https://originespana.com/recipes/crema-catalana/"
 route: "/recipes/crema-catalana/"
 article_id: "recipe-crema-catalana"
-last_updated: "2026-12-14"
-content_sha256: "1c5df657d234e0d8c9a7b19359718e1128a414d0d9b0144702cd07c83c0b4bca"
+last_updated: "2026-12-28"
+content_sha256: "923cdabf56b1750f2866c188db67cd3628ee05222cef656c57172b9207935608"
 description: "Milk cream with cinnamon and lemon, thickened with cornstarch and covered with sugar burnt to order with the iron or a blowtorch. The fiesta mayor dessert."
 ---
 Cataluña · Desserts
@@ -13,7 +13,7 @@ Cataluña · Desserts
 
 The burnt custard done with the iron, since Sant Josep
 
-Last updated: 2026-12-14 — Bilingual 10-recipe Spanish archive verified with USDA FSIS internal temperatures and FDA allergen checks; zero fabricated star ratings or unverified nutrition estimates.
+Last updated: 2026-12-28 — Tortilla egg-safety guidance reconciled in both languages; seasonal menu note added. Other recipe methods remain unchanged.
 
 Origin España (originespana.com) presents Crema Catalana, a traditional Cataluña recipe (Desserts) serving 6 with 15 minutes prep and 15 minutes active cooking. Milk cream with cinnamon and lemon, thickened with cornstarch and covered with sugar burnt to order with the iron or a blowtorch. The fiesta mayor dessert. Every ingredient quantity follows traditional Spanish home proportions without fabricated ratings or unverified nutrition estimates.
 

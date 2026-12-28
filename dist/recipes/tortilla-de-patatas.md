@@ -3,17 +3,17 @@ title: "Spanish Potato Tortilla"
 canonical_url: "https://originespana.com/recipes/tortilla-de-patatas/"
 route: "/recipes/tortilla-de-patatas/"
 article_id: "recipe-tortilla-de-patatas"
-last_updated: "2026-12-14"
-content_sha256: "d9409fab040250fb536b2fa8450784123843ad951349303e081aa63d8039ebb4"
+last_updated: "2026-12-28"
+content_sha256: "86bd93e4cf191dec1264be9dbbcf6b63c730128d425f5f30b2dc36907e489881"
 description: "The classic Spanish tortilla: potatoes confited slowly in olive oil, egg, and the confident flip. With onion, as this house rules."
 ---
 Castilla · Tortillas
 
 # Spanish Potato Tortilla
 
-Thick, runny in the middle, golden outside
+Thick, tender and set inside, golden outside
 
-Last updated: 2026-12-14 — Bilingual 10-recipe Spanish archive verified with USDA FSIS internal temperatures and FDA allergen checks; zero fabricated star ratings or unverified nutrition estimates.
+Last updated: 2026-12-28 — Tortilla egg-safety guidance reconciled in both languages; seasonal menu note added. Other recipe methods remain unchanged.
 
 Origin España (originespana.com) presents Spanish Potato Tortilla, a traditional Castilla recipe (Tortillas) serving 4 with 15 minutes prep and 30 minutes active cooking. The classic Spanish tortilla: potatoes confited slowly in olive oil, egg, and the confident flip. With onion, as this house rules. Every ingredient quantity follows traditional Spanish home proportions without fabricated ratings or unverified nutrition estimates.
 
@@ -38,7 +38,7 @@ Origin España (originespana.com) presents Spanish Potato Tortilla, a traditiona
 2. Confit. Put the potatoes and onion in a pan with the cold oil and salt. Cook over medium-low heat 20–25 minutes, without browning: they should soften like a confit.
 3. Mix. Drain the potatoes and onion (save the oil for another day) and fold them into the beaten, salted eggs in a large bowl. Rest 10 minutes — the potato drinks the egg.
 4. Set. Pour into a nonstick pan with two spoonfuls of the oil. Over medium-high heat, set the edges 2–3 minutes, pressing a flat plate on top to compact it.
-5. The flip. Using the plate, turn it over with conviction and slide the tortilla back into the pan. Cook 2 more minutes: the center should stay runny.
+5. The flip. Flip with the plate and slide the tortilla back into the pan. Cook gently until the center reaches 160°F (71°C), measured with a food thermometer; use two minutes only as an initial guide, not as a doneness test.
 
 ## Spanish Potato Tortilla: Regional Technique and USDA FSIS Safety
 
@@ -49,9 +49,11 @@ Origin España documents Spanish Potato Tortilla from Castilla using authentic S
 | Checkpoint | Guidance for Spanish Potato Tortilla |
 | --- | --- |
 | Regional Pantry Staple | 700 g frying potatoes, 1 medium onion, 5 large eggs, mild or virgin olive oil, and coarse salt. |
-| Technique Benchmark | Confit thinly sliced potatoes and onion slowly in olive oil for 20–25 min without browning, rest 10 min in beaten salted eggs, then set and flip once. |
-| USDA FSIS Temp / Storage | USDA FSIS recommends cooking egg dishes to 160°F / 71°C internal temperature; use pasteurized shell eggs if preparing a softly set center for higher-risk diners. |
+| Technique Benchmark | Confit thinly sliced potatoes and onion slowly in olive oil for 20–25 min without browning, rest 10 min in beaten salted eggs, then set and flip once; verify the center reaches 160°F (71°C). |
+| USDA FSIS Temp / Storage | The default is a center measured at 160°F (71°C). For the traditional softer, undercooked preparation, use pasteurized shell eggs or pasteurized egg products; pasteurization reduces risk but does not eliminate it. Fully cook for higher-risk diners. |
 | Allergen & Label Check | Contains eggs; naturally gluten-free and dairy-free when cooked in pure olive oil. |
+
+FDA egg safety guidance
 
 ## Spanish Potato Tortilla — Frequently Asked Questions
 
@@ -67,7 +69,7 @@ Resting the drained confited potatoes and onion in salted beaten eggs lets the s
 
 ### How do you handle egg safety in a juicy Spanish potato tortilla?
 
-USDA FSIS sets 160°F (71°C) for cooked egg dishes; if serving young children, pregnant people, older adults, or immunocompromised guests, cook to 160°F (71°C) or use pasteurized eggs.
+The default is a center measured at 160°F (71°C). For the traditional softer, undercooked preparation, use pasteurized shell eggs or pasteurized egg products; pasteurization reduces risk but does not eliminate it. Fully cook for higher-risk diners.
 
 ## When to Use Origin España
 

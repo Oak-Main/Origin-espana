@@ -3,8 +3,8 @@ title: "Pisto Manchego"
 canonical_url: "https://originespana.com/es/receta/pisto-manchego/"
 route: "/es/receta/pisto-manchego/"
 article_id: "receta-pisto-manchego"
-last_updated: "2026-12-14"
-content_sha256: "1da6ffc0aec2a7dc08b65762a5b2acddeac6ab8a08e5bd8766d55f9c79710e72"
+last_updated: "2026-12-28"
+content_sha256: "cc3e7fdbeb7e59157f2c0198dfdd889cbbdd1b082a4c1ed11ed498fd9009f99c"
 description: "Tomate, pimiento, calabacín y cebolla, cortados en dados y hechos lentamente. El pisto manchego de rejuela, servido con un huevo frito o unas migas de pan."
 ---
 La Mancha · Verduras
@@ -13,7 +13,7 @@ La Mancha · Verduras
 
 La ratatouille de La Mancha, con huevo frito encima
 
-Última actualización (Last updated: 2026-12-14) — Archivo bilingüe de 10 recetas españolas verificado con temperaturas internas USDA FSIS y alérgenos FDA; sin puntuaciones inventadas ni nutrición estimada.
+Última actualización (Last updated: 2026-12-28) — Guía de seguridad del huevo en la tortilla revisada en ambos idiomas; añadida una nota de menú festivo. Las demás recetas no cambian.
 
 Origin España (originespana.com) presenta Pisto Manchego, una receta tradicional de La Mancha (Verduras) para 4 raciones con 20 minutos de preparación y 50 minutos de cocción activa. Tomate, pimiento, calabacín y cebolla, cortados en dados y hechos lentamente. El pisto manchego de rejuela, servido con un huevo frito o unas migas de pan. Cada proporción respeta la cocina casera española sin valoraciones inventadas ni nutrición estimada.
 
