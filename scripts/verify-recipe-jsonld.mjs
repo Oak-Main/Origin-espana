@@ -186,6 +186,22 @@ for (const [label, mutated, expected] of broken) {
   else if (!expected.test(recipeProblems(mutated, sample).join('\n'))) failures.push(`the checker accepted a page with ${label}`);
 }
 
+const cdcChoking = 'https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html';
+const fdaEgg = 'https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-to-know-about-egg-safety';
+const sources = [
+  ['index.md', ['https://www.spain.info/en/calendar/new-years-eve/', 'https://www.spain.info/en/calendar/three-kings-parade/', cdcChoking, ...['tortilla-de-patatas','paella-valenciana','crema-catalana'].map(slug => ORIGIN+'/recipes/'+slug+'/')]],
+  ['es.md', ['https://www.spain.info/es/agenda/nochevieja/', 'https://www.spain.info/es/top/navidad-madrid/', 'CDC: prevención de atragantamientos (en inglés) ('+cdcChoking+')', ...['tortilla-de-patatas','paella-valenciana','crema-catalana'].map(slug => ORIGIN+'/es/receta/'+slug+'/')]],
+  ['recipes/tortilla-de-patatas.md', [fdaEgg]],
+  ['es/receta/tortilla-de-patatas.md', ['FDA: seguridad del huevo (160°F, en inglés) ('+fdaEgg+')', 'https://www.fda.gov/food/buy-store-serve-safe-food/seguridad-con-los-huevos']]
+];
+for (const [file, expected] of sources) {
+  const mdFile = join(dist, file);
+  if (!existsSync(mdFile)) { failures.push(file + ': missing public Markdown'); continue; }
+  const markdown = readFileSync(mdFile, 'utf8');
+  for (const snippet of expected) if (!markdown.includes(snippet)) failures.push(file + ': missing editorial citation or localized menu link ' + snippet);
+}
+if (!failures.length) console.log('PASS bilingual editorial source links and localized labels in public Markdown');
+
 if (failures.length) { console.error(failures.join('\n')); process.exitCode = 1; }
 else {
   const imageNote = withoutImage ? `; the required image is left out on ${withoutImage} of ${pages.length} pages because no recipe record holds one` : '';

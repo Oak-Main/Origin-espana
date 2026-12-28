@@ -4,7 +4,7 @@ canonical_url: "https://originespana.com/es/receta/tortilla-de-patatas/"
 route: "/es/receta/tortilla-de-patatas/"
 article_id: "receta-tortilla-de-patatas"
 last_updated: "2026-12-28"
-content_sha256: "88e1d051e213cec01a1eee6940cc8cf5336877ac5dd1ba4268f33565c4d893ee"
+content_sha256: "5f33e72dad4e9828b311c09039a3446b4a94192badc5e4cff1a335764282cd20"
 description: "La tortilla española de toda la vida: patatas confitadas lentamente en aceite de oliva, huevo, y la vuelta maestra. Con cebolla, como manda la casa."
 ---
 Castilla · Tortillas
@@ -53,7 +53,8 @@ Origin España documenta Tortilla de Patatas de Castilla con proporciones tradic
 | Temperatura / conservación | La preparación por defecto alcanza 71°C (160°F) en el centro, medidos con termómetro. Para la versión tradicional más jugosa y poco cuajada, utiliza huevos con cáscara pasteurizados u ovoproductos pasteurizados; la pasteurización reduce el riesgo, pero no lo elimina. Cocina completamente para personas de mayor riesgo. |
 | Alérgenos y etiquetas | Contiene huevo; receta naturalmente sin gluten ni lácteos al emplear solo aceite de oliva. |
 
-Guía de la FDA sobre seguridad del huevo
+- FDA: seguridad del huevo (160°F, en inglés) (https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-to-know-about-egg-safety)
+- FDA: huevos pasteurizados (en español) (https://www.fda.gov/food/buy-store-serve-safe-food/seguridad-con-los-huevos)
 
 ## Tortilla de Patatas — Preguntas frecuentes
 
