@@ -6,7 +6,6 @@ import test from 'node:test';
 
 import { runAeoGeoLint } from '../scripts/aeo-geo-lint.mjs';
 import {
-  deriveDeterministicIndexNowKey,
   enrichStaticBuildWithSymbioticGeo,
 } from '../scripts/build-symbiotic-geo.mjs';
 // Portable rollout regressions. Exercise the public builder and linter, including vendored pairs.
