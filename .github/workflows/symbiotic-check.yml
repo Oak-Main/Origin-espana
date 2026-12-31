@@ -1,0 +1,49 @@
+name: Symbiotic AEO + GEO Lint
+
+on:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  symbiotic-aeo-geo-lint:
+    name: Symbiotic AEO + GEO Lint (AGL-001..AGL-006)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Build static site
+        run: node build.mjs
+
+      - name: Capture PR diff
+        run: |
+          BASE_SHA="${{ github.event.pull_request.base.sha }}"
+          if [ -n "$BASE_SHA" ]; then
+            git diff "$BASE_SHA"...HEAD -- > /tmp/caller-pr.diff || git diff HEAD~1..HEAD -- > /tmp/caller-pr.diff
+          else
+            git diff HEAD~1..HEAD -- > /tmp/caller-pr.diff
+          fi
+
+      - name: Run Symbiotic AEO + GEO Linter
+        run: |
+          node scripts/aeo-geo-lint.mjs \
+            --workspace-dir . \
+            --dist-dir dist \
+            --domain-id dom_originespana \
+            --canonical-origin https://originespana.com \
+            --vertical CULINARY_RECIPE \
+            --layout-lock-status STANDARD \
+            --diff-file /tmp/caller-pr.diff \
+            --report-out /tmp/aeo-geo-lint-report.json
