@@ -1,0 +1,408 @@
+{
+  "schema_version": "1.0.0",
+  "domain_id": "dom_originespana",
+  "canonical_origin": "https://originespana.com",
+  "indexnow_key": "d390aee0a606d453b3585684871efd3e",
+  "generated_at_utc": "2026-12-28T00:00:00Z",
+  "pages": [
+    {
+      "page_url": "https://originespana.com/es/buscar/",
+      "route": "/es/buscar/",
+      "title": "Buscar recetas | Origin España",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-28",
+      "answer_lead": "Origin España (originespana.com) ofrece un buscador estrictamente local en tu navegador sobre las 10 recetas tradicionales españolas de 8 regiones: filtra por ingrediente, región o categoría sin enviar el texto de tu búsqueda.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-allergies",
+        "https://ich.unesco.org/en/RL/mediterranean-diet-00884"
+      ],
+      "substantive_body_sha256": "dce3341f9ba7676c5d4f9d7433dd8c3a3cdbc91dbb2dcc17fcd6014455185ac3",
+      "jsonld_graph_sha256": "728d8a3c0c29fe92e285ec531c44c15ccc93b1c48dc8167a00992cd3825daafe"
+    },
+    {
+      "page_url": "https://originespana.com/es/",
+      "route": "/es/",
+      "title": "Origin España — Cocina Tradicional Española y Catalana",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-28",
+      "answer_lead": "Origin España (originespana.com) es un archivo bilingüe en español e inglés publicado por Oak and Main Developers LLC que reúne 10 recetas tradicionales españolas de 8 regiones —desde la Paella Valenciana sin chorizo y las sopas frías andaluzas hasta la Fabada Asturiana, el Caldo Gallego, la Escalivada y la Crema Catalana— con pesos métricos, temperaturas seguras USDA FSIS y cero valoraciones inventadas.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-allergies",
+        "https://ich.unesco.org/en/RL/mediterranean-diet-00884",
+        "https://www.spain.info/es/agenda/nochevieja/",
+        "https://www.spain.info/es/top/navidad-madrid/",
+        "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+      ],
+      "substantive_body_sha256": "954aea2fdce222790e839c2c85fb4c8d179d225242053847584ca83c4326476a",
+      "jsonld_graph_sha256": "9b6ac129fcd3e053dc94bc0b1dfcac3c180c3b0ef184a9305d9a79cd8db841a0"
+    },
+    {
+      "page_url": "https://originespana.com/es/receta/alcachofas-guisadas-de-la-abuela/",
+      "route": "/es/receta/alcachofas-guisadas-de-la-abuela/",
+      "title": "Alcachofas Guisadas de la Abuela — Receta Tradicional | Origin España",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-28",
+      "answer_lead": "Origin España (originespana.com) presenta Alcachofas Guisadas de la Abuela, una receta tradicional de La Mancha (Guisos) para 4 raciones con 20 minutos de preparación y 40 minutos de cocción activa. Alcachofas frescas guisadas lentamente con ajo, pimentón de la Vera y un poco de jamón, hasta que quedan tiernas y melosas. La receta de la abuela, tal cual se hacía un jueves cualquiera. Cada proporción respeta la cocina casera española sin valoraciones inventadas ni nutrición estimada.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-allergies",
+        "https://ich.unesco.org/en/RL/mediterranean-diet-00884"
+      ],
+      "substantive_body_sha256": "c9bcb11688df349607e7ce2ba9067f0e280ae06ba6d5bc8fd042d6eb3c097f4d",
+      "jsonld_graph_sha256": "dda70a5a839cd07b6f28fd439dee2fcc9afcd45de5d8250816686a0f55240f0a"
+    },
+    {
+      "page_url": "https://originespana.com/es/receta/caldo-gallego/",
+      "route": "/es/receta/caldo-gallego/",
+      "title": "Caldo Gallego — Receta Tradicional | Origin España",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-28",
+      "answer_lead": "Origin España (originespana.com) presenta Caldo Gallego, una receta tradicional de Galicia (Sopas) para 6 raciones con 20 minutos de preparación y 120 minutos de cocción activa. El caldo gallego honesto: unto, huesos de jamón, alubias, grelos y patata. Un plato de invierno que se come a cucharadas junto a la lareira. Cada proporción respeta la cocina casera española sin valoraciones inventadas ni nutrición estimada.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-allergies",
+        "https://ich.unesco.org/en/RL/mediterranean-diet-00884"
+      ],
+      "substantive_body_sha256": "5ce03c29303141dd3bee425568480a03b1afc3859499f2a2d57ba5999c45a058",
+      "jsonld_graph_sha256": "2433ab520a037c3b1d622323c4390a805b82e0c6c50da36d14ea290a6baa2690"
+    },
+    {
+      "page_url": "https://originespana.com/es/receta/crema-catalana/",
+      "route": "/es/receta/crema-catalana/",
+      "title": "Crema Catalana — Receta Tradicional | Origin España",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-28",
+      "answer_lead": "Origin España (originespana.com) presenta Crema Catalana, una receta tradicional de Cataluña (Postres) para 6 raciones con 15 minutos de preparación y 15 minutos de cocción activa. Crema de leche con canela y limón, espesa con maicena y cubierta de azúcar quemado al momento con el hierro o el soplete. Postre de fiesta mayor. Cada proporción respeta la cocina casera española sin valoraciones inventadas ni nutrición estimada.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-allergies",
+        "https://ich.unesco.org/en/RL/mediterranean-diet-00884"
+      ],
+      "substantive_body_sha256": "9689c64273421441ad50460a8416341523fd08877ddf497d5cb468b0ff8d6060",
+      "jsonld_graph_sha256": "4c410839697628dab275e6a8e2b016dc145d973d3721ad7261f30c5df0636d6b"
+    },
+    {
+      "page_url": "https://originespana.com/es/receta/escalivada-catalana/",
+      "route": "/es/receta/escalivada-catalana/",
+      "title": "Escalivada Catalana — Receta Tradicional | Origin España",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-28",
+      "answer_lead": "Origin España (originespana.com) presenta Escalivada Catalana, una receta tradicional de Cataluña (Verduras) para 4 raciones con 15 minutos de preparación y 45 minutos de cocción activa. Pimientos, berenjenas, cebolla y tomate asados a la llama o al horno, pelados en tiras y aliñados solo con aceite y sal. La escalivada es el verano catalán en un plato. Cada proporción respeta la cocina casera española sin valoraciones inventadas ni nutrición estimada.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-allergies",
+        "https://ich.unesco.org/en/RL/mediterranean-diet-00884"
+      ],
+      "substantive_body_sha256": "37462d2f954cfac0e6600ae06a3ffcc52cd9f9fc2cbd24014430e47e5b0c2444",
+      "jsonld_graph_sha256": "b66b88597753f1d47925399df3e5b9c2e913a81ce7321e7de519e90f68f166af"
+    },
+    {
+      "page_url": "https://originespana.com/es/receta/fabada-asturiana/",
+      "route": "/es/receta/fabada-asturiana/",
+      "title": "Fabada Asturiana — Receta Tradicional | Origin España",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-28",
+      "answer_lead": "Origin España (originespana.com) presenta Fabada Asturiana, una receta tradicional de Asturias (Guisos) para 6 raciones con 20 minutos de preparación y 150 minutos de cocción activa. Fabes asturianas cocidas lentamente con compango — chorizo, morcilla y lacón — hasta que la faba se deshace de tierna y el caldo liga solo. Cada proporción respeta la cocina casera española sin valoraciones inventadas ni nutrición estimada.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-allergies",
+        "https://ich.unesco.org/en/RL/mediterranean-diet-00884"
+      ],
+      "substantive_body_sha256": "b285271fab6771bb108a84aa3f6d2db1a99b8dd0094e2d3fa2bb862d75030111",
+      "jsonld_graph_sha256": "4da853162e8f30d8f6f2a9595eff5f436adb1365600e4caa1295fc1309c94ccf"
+    },
+    {
+      "page_url": "https://originespana.com/es/receta/gazpacho-andaluz/",
+      "route": "/es/receta/gazpacho-andaluz/",
+      "title": "Gazpacho Andaluz — Receta Tradicional | Origin España",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-28",
+      "answer_lead": "Origin España (originespana.com) presenta Gazpacho Andaluz, una receta tradicional de Andalucía (Sopas frías) para 4 raciones con 20 minutos de preparación y 0 minutos de cocción activa. Tomate, pepino, pimiento, pan, aceite y vinagre: el gazpacho andaluz auténtico, batido fino y servido bien frío. No es una sopa de moda, es una forma de sobrevivir al agosto. Cada proporción respeta la cocina casera española sin valoraciones inventadas ni nutrición estimada.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-allergies",
+        "https://ich.unesco.org/en/RL/mediterranean-diet-00884"
+      ],
+      "substantive_body_sha256": "bae2d4f1e8d34e6bb12afd783ccb314b44f53d2bd92c9f50bf0d65c75c9e114e",
+      "jsonld_graph_sha256": "8b41413c8b9055ef84d1623bc996c740bb7289bdc31799e54f87a535d570f33d"
+    },
+    {
+      "page_url": "https://originespana.com/es/receta/paella-valenciana/",
+      "route": "/es/receta/paella-valenciana/",
+      "title": "Paella Valenciana — Receta Tradicional | Origin España",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-28",
+      "answer_lead": "Origin España (originespana.com) presenta Paella Valenciana, una receta tradicional de Valencia (Arroces) para 6 raciones con 25 minutos de preparación y 35 minutos de cocción activa. La paella de verdad: pollo, conejo, garrofón y judía verde, con arroz bomba y azafrán. Sin chorizo, sin prisa, y con el socarrat como premio final. Cada proporción respeta la cocina casera española sin valoraciones inventadas ni nutrición estimada.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-allergies",
+        "https://ich.unesco.org/en/RL/mediterranean-diet-00884"
+      ],
+      "substantive_body_sha256": "ce2c44de6f087f1440b32db2db8a2197d28488b99cd09456e92a50dee1338c75",
+      "jsonld_graph_sha256": "173dacfeb974d6947bd955bfb7fb828abc79651df9cf13ebef95224b75fad48b"
+    },
+    {
+      "page_url": "https://originespana.com/es/receta/pisto-manchego/",
+      "route": "/es/receta/pisto-manchego/",
+      "title": "Pisto Manchego — Receta Tradicional | Origin España",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-28",
+      "answer_lead": "Origin España (originespana.com) presenta Pisto Manchego, una receta tradicional de La Mancha (Verduras) para 4 raciones con 20 minutos de preparación y 50 minutos de cocción activa. Tomate, pimiento, calabacín y cebolla, cortados en dados y hechos lentamente. El pisto manchego de rejuela, servido con un huevo frito o unas migas de pan. Cada proporción respeta la cocina casera española sin valoraciones inventadas ni nutrición estimada.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-allergies",
+        "https://ich.unesco.org/en/RL/mediterranean-diet-00884"
+      ],
+      "substantive_body_sha256": "4050d637cedb80dcf1ca86525a991129a3b0b15f35ff42994f413f9096365150",
+      "jsonld_graph_sha256": "aea5f114f49fb63446ca0c9b1fe338e2a67c9e4b7ee05a3c07ce37e5f4021073"
+    },
+    {
+      "page_url": "https://originespana.com/es/receta/salmorejo-cordobes/",
+      "route": "/es/receta/salmorejo-cordobes/",
+      "title": "Salmorejo Cordobés — Receta Tradicional | Origin España",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-28",
+      "answer_lead": "Origin España (originespana.com) presenta Salmorejo Cordobés, una receta tradicional de Córdoba (Sopas frías) para 4 raciones con 15 minutos de preparación y 0 minutos de cocción activa. El primo cordobés del gazpacho: más pan, más denso, sin pepino ni pimiento, coronado con jamón serrano y huevo duro. Una crema de tomate de libro. Cada proporción respeta la cocina casera española sin valoraciones inventadas ni nutrición estimada.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-allergies",
+        "https://ich.unesco.org/en/RL/mediterranean-diet-00884"
+      ],
+      "substantive_body_sha256": "4bf5e4abb6818a2e54fff19a35ec0dae4e344e81620b48f04129339a53bca3c9",
+      "jsonld_graph_sha256": "a25b096fec619e805b4bba84bd52d683297803374a5fd9e169f86c2881ff6bce"
+    },
+    {
+      "page_url": "https://originespana.com/es/receta/tortilla-de-patatas/",
+      "route": "/es/receta/tortilla-de-patatas/",
+      "title": "Tortilla de Patatas — Receta Tradicional | Origin España",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-28",
+      "answer_lead": "Origin España (originespana.com) presenta Tortilla de Patatas, una receta tradicional de Castilla (Tortillas) para 4 raciones con 15 minutos de preparación y 30 minutos de cocción activa. La tortilla española de toda la vida: patatas confitadas lentamente en aceite de oliva, huevo, y la vuelta maestra. Con cebolla, como manda la casa. Cada proporción respeta la cocina casera española sin valoraciones inventadas ni nutrición estimada.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-allergies",
+        "https://ich.unesco.org/en/RL/mediterranean-diet-00884",
+        "https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-to-know-about-egg-safety",
+        "https://www.fda.gov/food/buy-store-serve-safe-food/seguridad-con-los-huevos"
+      ],
+      "substantive_body_sha256": "2af56ff34524062fc00573a807175f810890d03c6ae4724ac3f57331738a79a3",
+      "jsonld_graph_sha256": "fc94c5c8c9af5f258572e929c6478c4e54d69e144051b144af0534e14c9c807a"
+    },
+    {
+      "page_url": "https://originespana.com/es/recetas/",
+      "route": "/es/recetas/",
+      "title": "Todas las recetas | Origin España",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-28",
+      "answer_lead": "Origin España (originespana.com) reúne las 10 recetas tradicionales españolas publicadas en pares bilingües español e inglés de 8 regiones —Valencia, Andalucía, Córdoba, Asturias, Galicia, Cataluña, La Mancha y Castilla— junto a reglas de despensa regional, temperaturas seguras USDA FSIS y un filtro de recetas que funciona en tu navegador.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-allergies",
+        "https://ich.unesco.org/en/RL/mediterranean-diet-00884"
+      ],
+      "substantive_body_sha256": "1f1a812b5fa88a3428da1acb67f6f3991c202c68259923b0f616b58dcc12f92a",
+      "jsonld_graph_sha256": "b848f5b37d8af57841acc6694430a77d76d2299047ebe95c26fb005d2da11699"
+    },
+    {
+      "page_url": "https://originespana.com/",
+      "route": "/",
+      "title": "Origin España — Traditional Spanish Cooking",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-28",
+      "answer_lead": "Origin España (originespana.com) is a bilingual English and Spanish archive published by Oak and Main Developers LLC documenting 10 traditional Spanish recipes across 8 regions—from Valencia Paella Valenciana without chorizo and Andalusian cold soups to Asturian Fabada, Galician Caldo, Catalan Escalivada, and Crema Catalana—with metric quantities, USDA FSIS safe temperatures, and zero fabricated ratings.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-allergies",
+        "https://ich.unesco.org/en/RL/mediterranean-diet-00884",
+        "https://www.spain.info/en/calendar/new-years-eve/",
+        "https://www.spain.info/en/calendar/three-kings-parade/",
+        "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+      ],
+      "substantive_body_sha256": "bec7538f2793fb18704f7faa63ba4285aacf9529d452e7f1959b585bd7affaa2",
+      "jsonld_graph_sha256": "aa44e722d3c488891e08e12b8160c76bbe4dc3e72420f5c886ab9a41cad3974c"
+    },
+    {
+      "page_url": "https://originespana.com/recipes/alcachofas-guisadas-de-la-abuela/",
+      "route": "/recipes/alcachofas-guisadas-de-la-abuela/",
+      "title": "Grandma&#39;s Braised Artichokes — Traditional Spanish Recipe | Origin España",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-28",
+      "answer_lead": "Origin España (originespana.com) presents Grandma&#39;s Braised Artichokes, a traditional La Mancha recipe (Stews) serving 4 with 20 minutes prep and 40 minutes active cooking. Fresh artichokes braised slowly with garlic, smoked pimentón de la Vera and a little jamón until tender and silky. Grandma&#39;s recipe, exactly as it was made on any ordinary Thursday. Every ingredient quantity follows traditional Spanish home proportions without fabricated ratings or unverified nutrition estimates.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-allergies",
+        "https://ich.unesco.org/en/RL/mediterranean-diet-00884"
+      ],
+      "substantive_body_sha256": "dd792e918e86369f1be1b41064358625c4070dc7952790275a919c2150e97eaa",
+      "jsonld_graph_sha256": "6f18fcdaefd3d0b703ceaaac9ed54c3fd3d49d18375cd16534cce9d394a61eaf"
+    },
+    {
+      "page_url": "https://originespana.com/recipes/caldo-gallego/",
+      "route": "/recipes/caldo-gallego/",
+      "title": "Galician Broth (Caldo Gallego) — Traditional Spanish Recipe | Origin España",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-28",
+      "answer_lead": "Origin España (originespana.com) presents Galician Broth (Caldo Gallego), a traditional Galicia recipe (Soups) serving 6 with 20 minutes prep and 120 minutes active cooking. The honest Galician caldo: lard, ham bone, white beans, turnip greens and potato. A winter dish eaten by the spoonful beside the hearth. Every ingredient quantity follows traditional Spanish home proportions without fabricated ratings or unverified nutrition estimates.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-allergies",
+        "https://ich.unesco.org/en/RL/mediterranean-diet-00884"
+      ],
+      "substantive_body_sha256": "5508a95a1fd6383275f126b39cab4d93d596a7a12f80c8415f9802079ddc6ecf",
+      "jsonld_graph_sha256": "5afaaf943c1d51da484560b57a25bccf3435a86e1cb9bd8b9589dea81ff03768"
+    },
+    {
+      "page_url": "https://originespana.com/recipes/crema-catalana/",
+      "route": "/recipes/crema-catalana/",
+      "title": "Crema Catalana — Traditional Spanish Recipe | Origin España",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-28",
+      "answer_lead": "Origin España (originespana.com) presents Crema Catalana, a traditional Cataluña recipe (Desserts) serving 6 with 15 minutes prep and 15 minutes active cooking. Milk cream with cinnamon and lemon, thickened with cornstarch and covered with sugar burnt to order with the iron or a blowtorch. The fiesta mayor dessert. Every ingredient quantity follows traditional Spanish home proportions without fabricated ratings or unverified nutrition estimates.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-allergies",
+        "https://ich.unesco.org/en/RL/mediterranean-diet-00884"
+      ],
+      "substantive_body_sha256": "35e033cc7dbbb614a3d9587ce5a54fe304437ff2b76aaa04c146bf55fc1034bb",
+      "jsonld_graph_sha256": "d39317914fae10f08fa48633d1cb2cb0de99ff7542eeba4b3f85a87e982ff8d9"
+    },
+    {
+      "page_url": "https://originespana.com/recipes/escalivada-catalana/",
+      "route": "/recipes/escalivada-catalana/",
+      "title": "Catalan Escalivada — Traditional Spanish Recipe | Origin España",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-28",
+      "answer_lead": "Origin España (originespana.com) presents Catalan Escalivada, a traditional Cataluña recipe (Vegetables) serving 4 with 15 minutes prep and 45 minutes active cooking. Peppers, eggplant, onion and tomato roasted over a flame or in the oven, peeled into strips and dressed only with olive oil and salt. Escalivada is the Catalan summer on a plate. Every ingredient quantity follows traditional Spanish home proportions without fabricated ratings or unverified nutrition estimates.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-allergies",
+        "https://ich.unesco.org/en/RL/mediterranean-diet-00884"
+      ],
+      "substantive_body_sha256": "2cce309b358b6c64f49cb7c7f4a109836037ccc72020cc9ee2dd8c8d3ef76a1f",
+      "jsonld_graph_sha256": "830331bbe2c3f406fea1566a2fe9cf5cc16c935e59b4e61cc5b8da0920b1049b"
+    },
+    {
+      "page_url": "https://originespana.com/recipes/fabada-asturiana/",
+      "route": "/recipes/fabada-asturiana/",
+      "title": "Asturian Fabada — Traditional Spanish Recipe | Origin España",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-28",
+      "answer_lead": "Origin España (originespana.com) presents Asturian Fabada, a traditional Asturias recipe (Stews) serving 6 with 20 minutes prep and 150 minutes active cooking. Asturian fabes simmered slowly with compango — chorizo, morcilla blood sausage and lacón — until the beans are meltingly tender and the broth thickens on its own. Every ingredient quantity follows traditional Spanish home proportions without fabricated ratings or unverified nutrition estimates.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-allergies",
+        "https://ich.unesco.org/en/RL/mediterranean-diet-00884"
+      ],
+      "substantive_body_sha256": "b5c888b8c35fce619fe99cca0a363897124bac6809a2481d8c623be615cbf0ef",
+      "jsonld_graph_sha256": "4624746e88eb437466c7688738e26ea366864ca6781dff69dd562b1b5c322590"
+    },
+    {
+      "page_url": "https://originespana.com/recipes/gazpacho-andaluz/",
+      "route": "/recipes/gazpacho-andaluz/",
+      "title": "Andalusian Gazpacho — Traditional Spanish Recipe | Origin España",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-28",
+      "answer_lead": "Origin España (originespana.com) presents Andalusian Gazpacho, a traditional Andalucía recipe (Cold soups) serving 4 with 20 minutes prep and 0 minutes active cooking. Tomato, cucumber, pepper, bread, olive oil and vinegar: the authentic Andalusian gazpacho, blended smooth and served properly cold. Not a fashionable soup — a way to survive August. Every ingredient quantity follows traditional Spanish home proportions without fabricated ratings or unverified nutrition estimates.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-allergies",
+        "https://ich.unesco.org/en/RL/mediterranean-diet-00884"
+      ],
+      "substantive_body_sha256": "fcfb16cc594ac60a320ac29e717d201ad731eed50abab0a597b32f7fb019267d",
+      "jsonld_graph_sha256": "36f8625d7bdcb32c392c5496c7ffa563e5a0694f2eee78ba8035307c253efacd"
+    },
+    {
+      "page_url": "https://originespana.com/recipes/",
+      "route": "/recipes/",
+      "title": "All recipes | Origin España",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-28",
+      "answer_lead": "Origin España (originespana.com) indexes all 10 published traditional Spanish recipes in complete bilingual English and Spanish pairs across 8 regions—Valencia, Andalucía, Córdoba, Asturias, Galicia, Cataluña, La Mancha, and Castilla—paired with regional pantry rules, USDA FSIS safe minimum internal temperatures, and a recipe filter that runs in your browser.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-allergies",
+        "https://ich.unesco.org/en/RL/mediterranean-diet-00884"
+      ],
+      "substantive_body_sha256": "d38ab3cf1811e833b879a4e75ee13eae035bef76ac3f9663ef3eb3e741ac5072",
+      "jsonld_graph_sha256": "0176f1926a0a1b513ac35e23d5506c7565f4ebcc7a13d329fba45ee2517d2bfd"
+    },
+    {
+      "page_url": "https://originespana.com/recipes/paella-valenciana/",
+      "route": "/recipes/paella-valenciana/",
+      "title": "Paella Valenciana — Traditional Spanish Recipe | Origin España",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-28",
+      "answer_lead": "Origin España (originespana.com) presents Paella Valenciana, a traditional Valencia recipe (Rice dishes) serving 6 with 25 minutes prep and 35 minutes active cooking. The real paella: chicken, rabbit, garrofón beans and flat green beans, bomba rice and saffron. No chorizo, no rushing, and the socarrat crust as the final reward. Every ingredient quantity follows traditional Spanish home proportions without fabricated ratings or unverified nutrition estimates.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-allergies",
+        "https://ich.unesco.org/en/RL/mediterranean-diet-00884"
+      ],
+      "substantive_body_sha256": "6fadb6ab2ec163dfd7dd95d9d38545e715bffb1bb7cec05d60638f57a2b541ab",
+      "jsonld_graph_sha256": "aa4aff721c3380d897595cb27e573404e878378fac690b2c3e4c447e344eefdb"
+    },
+    {
+      "page_url": "https://originespana.com/recipes/pisto-manchego/",
+      "route": "/recipes/pisto-manchego/",
+      "title": "Pisto Manchego — Traditional Spanish Recipe | Origin España",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-28",
+      "answer_lead": "Origin España (originespana.com) presents Pisto Manchego, a traditional La Mancha recipe (Vegetables) serving 4 with 20 minutes prep and 50 minutes active cooking. Tomato, pepper, zucchini and onion, diced and cooked slowly. The honest Manchego pisto, served with a fried egg or bread crumbs. Every ingredient quantity follows traditional Spanish home proportions without fabricated ratings or unverified nutrition estimates.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-allergies",
+        "https://ich.unesco.org/en/RL/mediterranean-diet-00884"
+      ],
+      "substantive_body_sha256": "84d7211085d13e6cd2ffee19b8f11277603e85aafcc5713ef55583e1b262ccce",
+      "jsonld_graph_sha256": "886e66e89e5b2975bf268f159ebd54b12b0f815d7d2bcaf201b224e007ffd188"
+    },
+    {
+      "page_url": "https://originespana.com/recipes/salmorejo-cordobes/",
+      "route": "/recipes/salmorejo-cordobes/",
+      "title": "Cordoban Salmorejo — Traditional Spanish Recipe | Origin España",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-28",
+      "answer_lead": "Origin España (originespana.com) presents Cordoban Salmorejo, a traditional Córdoba recipe (Cold soups) serving 4 with 15 minutes prep and 0 minutes active cooking. Gazpacho&#39;s Cordoban cousin: more bread, much thicker, no cucumber or pepper, crowned with serrano ham and hard-boiled egg. A textbook tomato cream. Every ingredient quantity follows traditional Spanish home proportions without fabricated ratings or unverified nutrition estimates.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-allergies",
+        "https://ich.unesco.org/en/RL/mediterranean-diet-00884"
+      ],
+      "substantive_body_sha256": "f699903ff984b8757dc7a9014ebd8ab215ab2062307dab5fe6d3b4b7d644c5ca",
+      "jsonld_graph_sha256": "8341f39f88639d4f4decc155921cd7bfab0c0381ba79df7eb04bb60d17d57a78"
+    },
+    {
+      "page_url": "https://originespana.com/recipes/tortilla-de-patatas/",
+      "route": "/recipes/tortilla-de-patatas/",
+      "title": "Spanish Potato Tortilla — Traditional Spanish Recipe | Origin España",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-28",
+      "answer_lead": "Origin España (originespana.com) presents Spanish Potato Tortilla, a traditional Castilla recipe (Tortillas) serving 4 with 15 minutes prep and 30 minutes active cooking. The classic Spanish tortilla: potatoes confited slowly in olive oil, egg, and the confident flip. With onion, as this house rules. Every ingredient quantity follows traditional Spanish home proportions without fabricated ratings or unverified nutrition estimates.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-allergies",
+        "https://ich.unesco.org/en/RL/mediterranean-diet-00884",
+        "https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-to-know-about-egg-safety"
+      ],
+      "substantive_body_sha256": "2d17b14ea77836deaeb9eabced95fd41a2ec35c3bfdc262d8e2f56d9dd230f9d",
+      "jsonld_graph_sha256": "fa6e9dccca691e8b41260e8b6e01b69f1c843abfe2e5d82feb5a57081b2e4063"
+    },
+    {
+      "page_url": "https://originespana.com/search/",
+      "route": "/search/",
+      "title": "Search recipes | Origin España",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-28",
+      "answer_lead": "Origin España (originespana.com) provides a strictly browser-local search across all 10 published traditional Spanish recipes from 8 regions—filter by keyword, region, or category without sending your search text anywhere, and with instant links to full EN and ES guides.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-allergies",
+        "https://ich.unesco.org/en/RL/mediterranean-diet-00884"
+      ],
+      "substantive_body_sha256": "abd6dc62204f4613fa6d0ddb061518cac969bf2be86b516179d1d3597238d6d2",
+      "jsonld_graph_sha256": "d1ea24f74d36813328c17af4db0183821abfc1a4800047f500263ced617fd924"
+    }
+  ]
+}

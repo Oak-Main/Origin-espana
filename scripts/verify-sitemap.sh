@@ -82,6 +82,10 @@ with tempfile.TemporaryDirectory(prefix='origin-sitemap-') as temporary:
     temp = Path(temporary)
     for name in ['build.mjs', 'recipes.json', 'recipes.en.json']:
         shutil.copyfile(name, temp / name)
+    (temp / 'scripts').mkdir()
+    for script_name in ['build-symbiotic-geo.mjs', 'aeo-geo-lint.mjs']:
+        if (Path('scripts') / script_name).is_file():
+            shutil.copyfile(Path('scripts') / script_name, temp / 'scripts' / script_name)
     subprocess.run(['node', 'build.mjs'], cwd=str(temp), check=True)
     rebuilt = temp / 'dist'
     original_files = {p.relative_to(out).as_posix(): p.read_bytes() for p in out.rglob('*') if p.is_file()}

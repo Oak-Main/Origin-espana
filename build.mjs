@@ -5,7 +5,7 @@
 // toggle on every page. Zero external dependencies and no analytics in the repo (the zone adds GA4 via Zaraz and Cloudflare Web Analytics),
 // deterministic HTML + CITABLE Markdown mirrors + llms.txt output in dist/.
 import { createHash } from 'node:crypto';
-import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
+import { existsSync, readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -1013,6 +1013,7 @@ ${header(L, altPath)}
     <p class="lede" style="margin:12px 0 10px">${L.searchBody}</p>
     ${freshnessStamp(L)}
     <p class="aeo-bluf">${esc(bluf)}</p>
+    ${keyFactsAside(L)}
   </header>
   <section id="${isEn ? 'recipe-search' : 'buscar-recetas'}" data-aeo-interactive="true" style="padding:12px 0 36px">
     ${recipeSearchWidget(L, 'search-results-grid')}
@@ -1388,7 +1389,41 @@ writeFileSync(join(dist, 'llms.txt'), llmsTxt, 'utf8');
 
 writeFileSync(join(dist, '404.html'), notFound, 'utf8');
 writeFileSync(join(dist, IN_KEY + '.txt'), IN_KEY, 'utf8');
-writeFileSync(join(dist, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${ORIGIN}/sitemap.xml\n`, 'utf8');
+writeFileSync(
+  join(dist, 'robots.txt'),
+  [
+    'User-agent: Googlebot',
+    'User-agent: Bingbot',
+    'User-agent: OAI-SearchBot',
+    'User-agent: ChatGPT-User',
+    'User-agent: PerplexityBot',
+    'User-agent: ClaudeBot',
+    'Allow: /',
+    '',
+    'User-agent: *',
+    'Allow: /',
+    '',
+    `Sitemap: ${ORIGIN}/sitemap.xml`,
+    '',
+  ].join('\n'),
+  'utf8',
+);
 const urls = ['.', 'recipes/', 'search/', 'es/', 'es/recetas/', 'es/buscar/', ...es.map((r) => `recipes/${r.slug}/`), ...es.map((r) => `es/receta/${r.slug}/`)];
 writeFileSync(join(dist, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `  <url><loc>${ORIGIN}/${u === '.' ? '' : u}</loc><lastmod>${TODAY}</lastmod></url>`).join('\n')}\n</urlset>\n`, 'utf8');
-console.log(`Origin España: built ${urls.length} URLs (${es.length} recipes × en/es) + ${pagesMeta.length} AX mirrors + llms.txt (${Buffer.byteLength(llmsTxt, 'utf8')} bytes) -> dist/`);
+const geoScriptUrl = new URL('./scripts/build-symbiotic-geo.mjs', import.meta.url);
+if (existsSync(fileURLToPath(geoScriptUrl))) {
+  const { enrichStaticBuildWithSymbioticGeo } = await import(geoScriptUrl.href);
+  const geoSummary = enrichStaticBuildWithSymbioticGeo({
+    distDir: dist,
+    domainId: 'dom_originespana',
+    canonicalOrigin: ORIGIN,
+    brandName: SITE_NAME,
+    vertical: 'CULINARY_RECIPE',
+    dateModifiedUtc: `${TODAY}T00:00:00Z`,
+    indexNowKey: IN_KEY,
+    defaultCitations: [USDA_TEMP_URL, FDA_ALLERGEN_URL, UNESCO_MED_URL],
+  });
+  console.log(`Origin España: built ${urls.length} URLs (${es.length} recipes × en/es) + ${pagesMeta.length} AX mirrors + llms.txt (${Buffer.byteLength(llmsTxt, 'utf8')} bytes) + Symbiotic GEO (${geoSummary.pages_enriched} pages, ${geoSummary.facts_route}) -> dist/`);
+} else {
+  console.log(`Origin España: built ${urls.length} URLs (${es.length} recipes × en/es) + ${pagesMeta.length} AX mirrors + llms.txt (${Buffer.byteLength(llmsTxt, 'utf8')} bytes) -> dist/`);
+}

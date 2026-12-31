@@ -20,7 +20,8 @@ class SitemapVerifierTests(unittest.TestCase):
             shutil.copyfile(ROOT / name, self.root / name)
         shutil.copytree(ROOT / 'dist', self.root / 'dist')
         (self.root / 'scripts').mkdir()
-        shutil.copyfile(ROOT / 'scripts/verify-sitemap.sh', self.root / 'scripts/verify-sitemap.sh')
+        for script_name in ['verify-sitemap.sh', 'build-symbiotic-geo.mjs', 'aeo-geo-lint.mjs']:
+            shutil.copyfile(ROOT / 'scripts' / script_name, self.root / 'scripts' / script_name)
 
     def snapshot(self):
         return {p.relative_to(self.root).as_posix(): p.read_bytes()
