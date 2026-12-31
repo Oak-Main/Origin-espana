@@ -820,7 +820,7 @@ ${header(L, altPath)}
     <div><h2>${L.method}</h2><ol class="steps">${steps.map((s) => `<li><strong>${esc(s.name)}.</strong> ${esc(s.text)}</li>`).join('')}</ol>${note ? `<div class="note"><strong>${L.grandma}.</strong> ${esc(note)}</div>` : ''}</div>
   </div>
   ${recipeSafetySection(L, r)}
-${r.slug === 'tortilla-de-patatas' ? `<ul><li><a href="https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-to-know-about-egg-safety">${isEn ? 'FDA egg safety guidance' : 'FDA: seguridad del huevo (160°F, en inglés)'}</a></li>${isEn ? '' : '<li><a href="https://www.fda.gov/food/buy-store-serve-safe-food/seguridad-con-los-huevos">FDA: huevos pasteurizados (en español)</a></li>'}</ul>` : ''}
+${r.slug === 'tortilla-de-patatas' ? `<ul data-geo-provenance><li><a href="https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-to-know-about-egg-safety">${isEn ? 'FDA egg safety guidance' : 'FDA: seguridad del huevo (160°F, en inglés)'}</a></li>${isEn ? '' : '<li><a href="https://www.fda.gov/food/buy-store-serve-safe-food/seguridad-con-los-huevos">FDA: huevos pasteurizados (en español)</a></li>'}</ul>` : ''}
   ${faqSection(L, 'recipe-faq', isEn ? `${title} — Frequently Asked Questions` : `${title} — Preguntas frecuentes`, faqLead, faqs)}
   ${whenToUseSection(L)}
 </article>
@@ -898,9 +898,9 @@ ${header(L, altPath)}
       <li><a href="${ORIGIN}${routes[L.lang].recipe('tortilla-de-patatas')}">${isEn ? 'Spanish Potato Tortilla' : 'Tortilla de Patatas'}</a></li>
       <li><a href="${ORIGIN}${routes[L.lang].recipe('paella-valenciana')}">Paella Valenciana</a></li>
       <li><a href="${ORIGIN}${routes[L.lang].recipe('crema-catalana')}">Crema Catalana</a></li>
-      <li><a href="${isEn ? 'https://www.spain.info/en/calendar/new-years-eve/' : 'https://www.spain.info/es/agenda/nochevieja/'}">${isEn ? 'Spain tourism: New Year’s Eve' : 'Turismo de España: Nochevieja'}</a></li>
-      <li><a href="${isEn ? 'https://www.spain.info/en/calendar/three-kings-parade/' : 'https://www.spain.info/es/top/navidad-madrid/'}">${isEn ? 'Three Kings’ Day' : 'Día de Reyes'}</a></li>
-      <li><a href="https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html">${isEn ? 'CDC choking prevention' : 'CDC: prevención de atragantamientos (en inglés)'}</a></li>
+      <li><a data-geo-provenance href="${isEn ? 'https://www.spain.info/en/calendar/new-years-eve/' : 'https://www.spain.info/es/agenda/nochevieja/'}">${isEn ? 'Spain tourism: New Year’s Eve' : 'Turismo de España: Nochevieja'}</a></li>
+      <li><a data-geo-provenance href="${isEn ? 'https://www.spain.info/en/calendar/three-kings-parade/' : 'https://www.spain.info/es/top/navidad-madrid/'}">${isEn ? 'Three Kings’ Day' : 'Día de Reyes'}</a></li>
+      <li><a data-geo-provenance href="https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html">${isEn ? 'CDC choking prevention' : 'CDC: prevención de atragantamientos (en inglés)'}</a></li>
     </ul>
   </section>
   <section id="${isEn ? 'regions' : 'regiones'}">
