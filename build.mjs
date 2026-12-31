@@ -5,10 +5,9 @@
 // toggle on every page. Zero external dependencies and no analytics in the repo (the zone adds GA4 via Zaraz and Cloudflare Web Analytics),
 // deterministic HTML + CITABLE Markdown mirrors + llms.txt output in dist/.
 import { createHash } from 'node:crypto';
-import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
+import { existsSync, readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { enrichStaticBuildWithSymbioticGeo } from './scripts/build-symbiotic-geo.mjs';
 
 const ORIGIN = 'https://originespana.com';
 const SITE_NAME = 'Origin España';
@@ -1411,14 +1410,20 @@ writeFileSync(
 );
 const urls = ['.', 'recipes/', 'search/', 'es/', 'es/recetas/', 'es/buscar/', ...es.map((r) => `recipes/${r.slug}/`), ...es.map((r) => `es/receta/${r.slug}/`)];
 writeFileSync(join(dist, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `  <url><loc>${ORIGIN}/${u === '.' ? '' : u}</loc><lastmod>${TODAY}</lastmod></url>`).join('\n')}\n</urlset>\n`, 'utf8');
-const geoSummary = enrichStaticBuildWithSymbioticGeo({
-  distDir: dist,
-  domainId: 'dom_originespana',
-  canonicalOrigin: ORIGIN,
-  brandName: SITE_NAME,
-  vertical: 'CULINARY_RECIPE',
-  dateModifiedUtc: `${TODAY}T00:00:00Z`,
-  indexNowKey: IN_KEY,
-  defaultCitations: [USDA_TEMP_URL, FDA_ALLERGEN_URL, UNESCO_MED_URL],
-});
-console.log(`Origin España: built ${urls.length} URLs (${es.length} recipes × en/es) + ${pagesMeta.length} AX mirrors + llms.txt (${Buffer.byteLength(llmsTxt, 'utf8')} bytes) + Symbiotic GEO (${geoSummary.pages_enriched} pages, ${geoSummary.facts_route}) -> dist/`);
+const geoScriptUrl = new URL('./scripts/build-symbiotic-geo.mjs', import.meta.url);
+if (existsSync(fileURLToPath(geoScriptUrl))) {
+  const { enrichStaticBuildWithSymbioticGeo } = await import(geoScriptUrl.href);
+  const geoSummary = enrichStaticBuildWithSymbioticGeo({
+    distDir: dist,
+    domainId: 'dom_originespana',
+    canonicalOrigin: ORIGIN,
+    brandName: SITE_NAME,
+    vertical: 'CULINARY_RECIPE',
+    dateModifiedUtc: `${TODAY}T00:00:00Z`,
+    indexNowKey: IN_KEY,
+    defaultCitations: [USDA_TEMP_URL, FDA_ALLERGEN_URL, UNESCO_MED_URL],
+  });
+  console.log(`Origin España: built ${urls.length} URLs (${es.length} recipes × en/es) + ${pagesMeta.length} AX mirrors + llms.txt (${Buffer.byteLength(llmsTxt, 'utf8')} bytes) + Symbiotic GEO (${geoSummary.pages_enriched} pages, ${geoSummary.facts_route}) -> dist/`);
+} else {
+  console.log(`Origin España: built ${urls.length} URLs (${es.length} recipes × en/es) + ${pagesMeta.length} AX mirrors + llms.txt (${Buffer.byteLength(llmsTxt, 'utf8')} bytes) -> dist/`);
+}
